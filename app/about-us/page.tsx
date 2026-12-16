@@ -144,7 +144,7 @@ function getSections(locale: "el" | "en"): LocalizedSection[] {
 }
 
 export const metadata: Metadata = {
-  title: "Haunted.gr - Σχετικά με εμάς",
+  title: "Σχετικά με εμάς",
   description:
     "Διαβάστε για την αποστολή, το περιεχόμενο και τους στόχους του Haunted.gr.",
   alternates: {

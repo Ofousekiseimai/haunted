@@ -59,7 +59,7 @@ const sections: TermsSection[] = [
 ];
 
 export const metadata: Metadata = {
-  title: "Haunted.gr - Όροι Χρήσης",
+  title: "Όροι Χρήσης",
   description: "Διαβάστε τους όρους χρήσης και τις προϋποθέσεις του Haunted.gr.",
   alternates: {
     canonical: "https://haunted.gr/terms",

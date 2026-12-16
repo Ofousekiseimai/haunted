@@ -89,7 +89,7 @@ const sections: PrivacySection[] = [
 ];
 
 export const metadata: Metadata = {
-  title: "Haunted.gr - Πολιτική Απορρήτου",
+  title: "Πολιτική Απορρήτου",
   description: "Διαβάστε την πολιτική απορρήτου και προστασίας δεδομένων του Haunted.gr.",
   alternates: {
     canonical: "https://haunted.gr/privacy",

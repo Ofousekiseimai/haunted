@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
 import { notFound } from "next/navigation";
 
 import { Section } from "@/components/section";
@@ -38,8 +39,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     subcategory.articles.length,
     `Συλλογή ιστοριών για την ενότητα ${subcategory.subcategory}.`,
   );
-  const canonical =
-    subcategory.seo?.canonical ?? `/laografia/${subcategory.subcategorySlug}`;
+  // Always the served URL: stored seo.canonical values were stale (e.g. /laografia/nerades).
+  const canonical = `/laografia/${subcategory.subcategorySlug}`;
 
   return {
     title,
@@ -118,6 +119,22 @@ export default async function LaografiaSubcategoryPage({ params }: PageProps) {
 
   return (
     <Section className="container space-y-12">
+      <JsonLd
+        data={collectionJsonLd({
+          path: `/laografia/${subcategory.subcategorySlug}`,
+          name: subcategory.subcategory,
+          description: subcategory.seo?.metaDescription,
+          crumbs: [
+            { name: "Λαογραφία", path: "/laografia" },
+            { name: subcategory.subcategory, path: `/laografia/${subcategory.subcategorySlug}` },
+          ],
+          items: subcategory.articles.map((entry) => ({
+            name: entry.title,
+            path: `/laografia/${subcategory.subcategorySlug}/${entry.slug}`,
+            image: entry.image?.src,
+          })),
+        })}
+      />
       <SectionHeader
         eyebrow={localizedCategory}
         title={localizedSubcategory}

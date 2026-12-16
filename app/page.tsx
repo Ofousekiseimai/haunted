@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { JsonLd, siteJsonLd } from "@/components/seo/json-ld";
 import { HomeHero, type ArchiveStats } from "@/components/home/hero";
 import { SanSimeraSection } from "@/components/home/san-simera-section";
 import {
@@ -16,14 +17,17 @@ import { getRequestLocale } from "@/lib/locale-server";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "Haunted Greece",
+  title: {
+    absolute:
+      "haunted.gr – Ελληνική λαογραφία: νεράιδες, βρυκόλακες, στοιχειά, καλικάντζαροι",
+  },
   description:
-    "Εξερευνήστε την ελληνική λαογραφία, ιστορίες από εφημερίδες και τα αρχεία της Εταιρείας Ψυχικών Ερευνών.",
+    "Αρχείο ελληνικής λαογραφίας με πηγές: παραδόσεις για νεράιδες, βρυκόλακες, στοιχειά και καλικάντζαρους, παλιές εφημερίδες για παράξενα φαινόμενα και η Εταιρεία Ψυχικών Ερευνών.",
   alternates: {
     canonical: "https://haunted.gr",
   },
   openGraph: {
-    title: "Haunted Greece",
+    title: "haunted.gr – Ελληνική λαογραφία και παράξενα φαινόμενα",
     description:
       "Παραδόσεις, παραφυσικές μαρτυρίες και ιστορικά αρχεία από όλη την Ελλάδα.",
     url: "https://haunted.gr",
@@ -199,6 +203,11 @@ export default async function HomePage() {
 
   return (
     <>
+      <JsonLd
+        data={siteJsonLd(
+          "Αρχείο ελληνικής λαογραφίας με πηγές: νεράιδες, βρυκόλακες, στοιχειά, καλικάντζαροι, παλιές εφημερίδες για παράξενα φαινόμενα και η Εταιρεία Ψυχικών Ερευνών.",
+        )}
+      />
       <HomeHero stats={stats} locale={locale} />
 
       {strip.length > 0 && (

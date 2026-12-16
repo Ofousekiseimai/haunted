@@ -1,0 +1,51 @@
+# haunted.gr
+
+> Ελληνικό αρχείο για τη λαογραφία του υπερφυσικού: παραδόσεις για νεράιδες, στοιχειά, βρυκόλακες, καλικάτζαρους και άλλα όντα, μεταγραφές από παλιές ελληνικές εφημερίδες (1850–1950) και η ιστορία της Εταιρείας Ψυχικών Ερευνών. Τα περισσότερα κείμενα είναι στα ελληνικά· πολλά άρθρα έχουν και αγγλική μετάφραση.
+
+Greek archive of supernatural folklore, transcribed historical Greek newspaper articles about strange phenomena, magic and crime, and the history of the Greek Society for Psychical Research (Ε.Ψ.Ε.). Each article page gives its source (book or newspaper and date) and the place it refers to.
+
+## Λαογραφία (Greek folklore)
+
+- [Λαογραφία](https://haunted.gr/laografia): όλες οι κατηγορίες λαογραφίας
+- [Νεράιδες](https://haunted.gr/laografia/neraides)
+- [Στοιχειά](https://haunted.gr/laografia/stoixeia)
+- [Βρυκόλακες](https://haunted.gr/laografia/vrikolakes)
+- [Καλικάτζαροι](https://haunted.gr/laografia/kalikatzaroi)
+- [Δαίμονες](https://haunted.gr/laografia/daimones)
+- [Λάμιες](https://haunted.gr/laografia/lamies)
+- [Φαντάσματα](https://haunted.gr/laografia/fantasmata)
+- [Χαμοδράκια – Σμερδάκι](https://haunted.gr/laografia/xamodrakia)
+- [Δράκοντες](https://haunted.gr/laografia/drakontes)
+- [Αερικά](https://haunted.gr/laografia/aerika)
+- [Λίμνες – Ποτάμια](https://haunted.gr/laografia/limnes)
+- [Ζουδιάρηδες – Γητευτές](https://haunted.gr/laografia/zoudiaredes)
+- [Μοίρες](https://haunted.gr/laografia/moires)
+- [Τελώνια](https://haunted.gr/laografia/telonia)
+- [Γίγαντες](https://haunted.gr/laografia/gigantes)
+- [Ξωτικά](https://haunted.gr/laografia/ksotika)
+- [Δρακόσπιτα](https://haunted.gr/laografia/drakospita)
+- [Χάρτης λαογραφίας](https://haunted.gr/chartis-laografia): οι ιστορίες πάνω στον χάρτη της Ελλάδας
+
+## Εφημερίδες (historical newspaper articles)
+
+- [Εφημερίδες](https://haunted.gr/efimerides): μεταγραφές άρθρων από ελληνικές εφημερίδες
+- [Παράξενα Φαινόμενα](https://haunted.gr/efimerides/fainomena)
+- [Μαγεία – Τελετές](https://haunted.gr/efimerides/mageia)
+- [Εγκληματικές Υποθέσεις](https://haunted.gr/efimerides/egklimata)
+- [Πνευματισμός](https://haunted.gr/efimerides/pnevmatismos)
+- [Χάρτης εφημερίδων](https://haunted.gr/chartis-efimerides): τα δημοσιεύματα πάνω στον χάρτη
+
+## Εταιρεία Ψυχικών Ερευνών (Greek Society for Psychical Research)
+
+- [Εταιρεία Ψυχικών Ερευνών](https://haunted.gr/etaireia-psychikon-ereynon)
+- [Άρθρα & Διαλέξεις](https://haunted.gr/etaireia-psychikon-ereynon/arthra-dialexeis)
+- [Τηλεκινητικά Φαινόμενα](https://haunted.gr/etaireia-psychikon-ereynon/erevnes-fainomena)
+- [Τα Μέντιουμ της Ε.Ψ.Ε.](https://haunted.gr/etaireia-psychikon-ereynon/medium-etaireias)
+- [Πειράματα](https://haunted.gr/etaireia-psychikon-ereynon/peiramata)
+
+## Optional
+
+- [Βιβλία](https://haunted.gr/vivlia): προτάσεις βιβλίων (έρευνα, λαογραφικά μυθιστορήματα, σκοτεινή φαντασία)
+- [Χρονολόγιο](https://haunted.gr/chronologia)
+- [Σχετικά με εμάς](https://haunted.gr/about-us)
+- [Χάρτης ιστότοπου](https://haunted.gr/sitemap.xml)

@@ -26,5 +26,5 @@ export async function SameAreaArticles({ mainArea, currentArticleId }: SameAreaA
     return null;
   }
 
-  return <MoreArticles heading={`Άρθρα από την περιοχή «{mainArea}»`} articles={articles} />;
+  return <MoreArticles heading={`Άρθρα από την περιοχή «${mainArea}»`} articles={articles} />;
 }

@@ -1,3 +1,6 @@
+import { promises as fs } from "node:fs";
+import path from "node:path";
+
 import type { MetadataRoute } from "next";
 
 import { getAllSubcategories } from "@/lib/content";
@@ -41,18 +44,46 @@ function toAbsoluteUrl(pathname: string) {
   return `${BASE_URL}${normalized.replace(/\/{2,}/g, "/")}`;
 }
 
+// <lastmod> is when the PAGE last changed, not the date the story happened.
+// Articles only carry their historical date (e.g. 1903), which search engines
+// reject as an invalid lastmod. Anything before the site existed is ignored.
+const EARLIEST_LASTMOD = new Date("2020-01-01T00:00:00Z");
+
+const DATA_ROOT = path.join(process.cwd(), "public", "data");
+
+async function getFileModified(
+  categoryKey: string,
+  subcategorySlug: string,
+): Promise<Date | undefined> {
+  if (!subcategorySlug) {
+    return undefined;
+  }
+  try {
+    const stat = await fs.stat(
+      path.join(DATA_ROOT, categoryKey, `${subcategorySlug}.json`),
+    );
+    return stat.mtime;
+  } catch {
+    return undefined;
+  }
+}
+
 function parseDate(value: unknown): Date | undefined {
   if (!value) {
     return undefined;
   }
 
-  if (value instanceof Date && !Number.isNaN(value.getTime())) {
+  if (
+    value instanceof Date &&
+    !Number.isNaN(value.getTime()) &&
+    value >= EARLIEST_LASTMOD
+  ) {
     return value;
   }
 
   if (typeof value === "string" || typeof value === "number") {
     const parsed = new Date(value);
-    if (!Number.isNaN(parsed.getTime())) {
+    if (!Number.isNaN(parsed.getTime()) && parsed >= EARLIEST_LASTMOD) {
       return parsed;
     }
   }
@@ -66,7 +97,7 @@ function getLatestArticleDate(
   let latest: Date | undefined;
 
   for (const article of articles) {
-    const candidates = [article.updatedAt, article.date];
+    const candidates = [article.updatedAt];
 
     for (const candidate of candidates) {
       const parsed = parseDate(candidate);
@@ -95,7 +126,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const categoryKey of CATEGORY_KEYS) {
     const subcategories = await getAllSubcategories(categoryKey);
 
-    subcategories.forEach((subcategory) => {
+    for (const subcategory of subcategories) {
       const subcategorySlug =
         subcategory.subcategorySlug ?? subcategory.slug ?? "";
       const subcategoryPath =
@@ -104,7 +135,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           : `/${categoryKey}/${subcategorySlug}`;
 
       const subcategoryLastModified =
-        getLatestArticleDate(subcategory.articles) ?? today;
+        getLatestArticleDate(subcategory.articles) ??
+        (await getFileModified(categoryKey, subcategorySlug)) ??
+        today;
 
       items.push({
         url: toAbsoluteUrl(subcategoryPath),
@@ -120,9 +153,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
         const articlePath = `/${categoryKey}/${subcategorySlug}/${articleSlug}`;
         const articleLastModified =
-          parseDate(article.updatedAt) ??
-          parseDate(article.date) ??
-          subcategoryLastModified;
+          parseDate(article.updatedAt) ?? subcategoryLastModified;
 
         const imageSrc =
           article.image && typeof article.image.src === "string"
@@ -136,7 +167,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           images: imageSrc ? [imageSrc] : undefined,
         });
       });
-    });
+    }
   }
 
   return items;

@@ -1,5 +1,7 @@
+import { cleanMetaTitle } from "@/lib/content";
 import type { Metadata } from "next";
 
+import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
 import { CollectionPreview } from "@/components/category/collection-preview";
 import {
   getAllEtaireiaSubcategories,
@@ -24,7 +26,7 @@ function toMetadata(overview: EtaireiaOverview | null): Metadata {
   const { seo } = overview;
 
   return {
-    title: seo.metaTitle,
+    title: cleanMetaTitle(seo.metaTitle),
     description: seo.metaDescription,
     keywords: seo.keywords,
     alternates: seo.canonical
@@ -71,6 +73,18 @@ export default async function EtaireiaIndexPage() {
 
   return (
     <>
+      <JsonLd
+        data={collectionJsonLd({
+          path: "/etaireia-psychikon-ereynon",
+          name: "Εταιρεία Ψυχικών Ερευνών",
+          description: "Η ιστορία της Ελληνικής Εταιρείας Ψυχικών Ερευνών: μέντιουμ, πειράματα, διαλέξεις και έρευνες φαινομένων.",
+          crumbs: [{ name: "Εταιρεία Ψυχικών Ερευνών", path: "/etaireia-psychikon-ereynon" }],
+          items: subcategories.map((entry) => ({
+            name: entry.subcategory,
+            path: `/etaireia-psychikon-ereynon/${entry.subcategorySlug ?? entry.slug}`,
+          })),
+        })}
+      />
       <div className="frame page-head">
         <div className="shead">
           <div>

@@ -51,6 +51,11 @@ function toAbsoluteUrl(url?: string | null) {
 }
 
 
+// The root layout reads the locale from cookies/headers, so render per
+// request; as a static route, unknown paths (e.g. /.well-known/ard.json)
+// crashed with a 500 (DYNAMIC_SERVER_USAGE) instead of a 404.
+export const dynamic = "force-dynamic";
+
 export async function generateStaticParams() {
   return getAllGenericCategoryArticleParams();
 }

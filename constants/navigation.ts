@@ -18,13 +18,13 @@ export type NavigationItem = {
 const navigationBase: NavigationItem[] = [
   {
     id: "0",
-    title: "Αρχικη",
+    title: "Αρχική",
     url: "/",
     onlyMobile: true,
   },
   {
     id: "1",
-    title: "Παραδοσεις",
+    title: "Παραδόσεις",
     url: "/laografia",
     subitems: [
       { slug: "all", title: "Όλα", url: "/laografia" },
@@ -49,7 +49,7 @@ const navigationBase: NavigationItem[] = [
   },
   {
     id: "2",
-    title: "Εταιρια Ψυχικων Ερευνων",
+    title: "Εταιρεία Ψυχικών Ερευνών",
     url: "/etaireia-psychikon-ereynon",
     subitems: [
       { slug: "all", title: "Όλα", url: "/etaireia-psychikon-ereynon" },
@@ -73,7 +73,7 @@ const navigationBase: NavigationItem[] = [
   },
   {
     id: "3",
-    title: "Εφημεριδες",
+    title: "Εφημερίδες",
     url: "/efimerides",
     subitems: [
       { slug: "all", title: "Όλα", url: "/efimerides" },
@@ -85,7 +85,7 @@ const navigationBase: NavigationItem[] = [
   },
   {
     id: "7",
-    title: "Χρονολογια",
+    title: "Χρονολογία",
     url: "/chronologia",
     subitems: [
       { slug: "all", title: "Όλα", url: "/chronologia" },
@@ -96,7 +96,7 @@ const navigationBase: NavigationItem[] = [
   },
   {
     id: "4",
-    title: "Χαρτες",
+    title: "Χάρτες",
     url: "/chartis-laografia",
     subitems: [
       { slug: "laografia-map", title: "Χάρτης Λαογραφίας", url: "/chartis-laografia" },
@@ -107,7 +107,7 @@ const navigationBase: NavigationItem[] = [
   
   {
     id: "5",
-    title: "Σχετικα",
+    title: "Σχετικά",
     url: "/about-us",
   },
   {

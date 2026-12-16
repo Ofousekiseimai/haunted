@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
 import { CollectionPreview } from "@/components/category/collection-preview";
 import { getAllEfimeridesSubcategories } from "@/lib/efimerides";
 import { getRequestLocale } from "@/lib/locale-server";
@@ -39,6 +40,18 @@ export default async function EfimeridesIndexPage() {
 
   return (
     <>
+      <JsonLd
+        data={collectionJsonLd({
+          path: "/efimerides",
+          name: "Αρχείο Εφημερίδων",
+          description: "Μεταγραφές δημοσιευμάτων από ελληνικές εφημερίδες για παράξενα φαινόμενα, μαγεία, πνευματισμό και εγκλήματα.",
+          crumbs: [{ name: "Εφημερίδες", path: "/efimerides" }],
+          items: subcategories.map((entry) => ({
+            name: entry.subcategory,
+            path: `/efimerides/${entry.subcategorySlug ?? entry.slug}`,
+          })),
+        })}
+      />
       <div className="frame page-head">
         <div className="shead">
           <div>

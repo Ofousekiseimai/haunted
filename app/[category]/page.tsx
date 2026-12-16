@@ -24,6 +24,11 @@ type PageProps = {
 
 const SITE_BASE_URL = "https://haunted.gr";
 
+// The root layout reads the locale from cookies/headers, so this route must
+// render per request. As a static route, any unknown top-level path
+// (e.g. /xyz) crashed with a 500 (DYNAMIC_SERVER_USAGE) instead of a 404.
+export const dynamic = "force-dynamic";
+
 export async function generateStaticParams() {
   const categories = await listAvailableGenericCategoryKeys();
   return categories.map((category) => ({

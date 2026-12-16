@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
 import { CollectionPreview } from "@/components/category/collection-preview";
 import { getAllLaografiaSubcategories } from "@/lib/laografia";
 import { getRequestLocale } from "@/lib/locale-server";
@@ -9,11 +10,18 @@ import { translateSubcategoryLabel } from "@/lib/translations";
 const PREVIEW = 3;
 
 export const metadata: Metadata = {
-  title: "Λαογραφικές παραδόσεις",
+  title: "Λαογραφικές παραδόσεις της Ελλάδας",
   description:
-    "Εξερεύνησε κατηγορίες λαογραφικών ιστοριών από όλη την Ελλάδα: στοιχειά, νεράιδες, βρικόλακες και πολλά ακόμη.",
+    "Εξερεύνησε κατηγορίες λαογραφικών ιστοριών από όλη την Ελλάδα: στοιχειά, νεράιδες, βρυκόλακες, καλικάντζαροι και πολλά ακόμη.",
   alternates: {
     canonical: "https://haunted.gr/laografia",
+  },
+  openGraph: {
+    type: "website",
+    title: "Λαογραφικές παραδόσεις της Ελλάδας",
+    description:
+      "Στοιχειά, νεράιδες, βρυκόλακες, καλικάντζαροι και άλλα όντα της ελληνικής παράδοσης, με πηγές και τόπους.",
+    url: "https://haunted.gr/laografia",
   },
 };
 
@@ -27,6 +35,18 @@ export default async function LaografiaIndexPage() {
 
   return (
     <>
+      <JsonLd
+        data={collectionJsonLd({
+          path: "/laografia",
+          name: "Λαογραφικές παραδόσεις της Ελλάδας",
+          description: "Στοιχειά, νεράιδες, βρυκόλακες, καλικάντζαροι και άλλα όντα της ελληνικής παράδοσης, με πηγές και τόπους.",
+          crumbs: [{ name: "Λαογραφία", path: "/laografia" }],
+          items: subcategories.map((entry) => ({
+            name: entry.subcategory,
+            path: `/laografia/${entry.subcategorySlug ?? entry.slug}`,
+          })),
+        })}
+      />
       <div className="frame page-head">
         <div className="shead">
           <div>

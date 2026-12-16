@@ -49,6 +49,18 @@ export const metadata: Metadata = {
     template: "%s | haunted.gr",
   },
   description: "Λαογραφία, μύθοι και στοιχειωμένες ιστορίες από κάθε γωνιά της Ελλάδας.",
+  // Large image previews in Search, Discover and Images; full snippets.
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
     type: "website",
     siteName: "haunted.gr",

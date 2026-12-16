@@ -136,7 +136,10 @@ async function normalizeArticleImage(image: unknown): Promise<ArticleImage | und
     return undefined;
   }
 
-  const alt = typeof (image as { alt?: string }).alt === "string" ? (image as { alt?: string }).alt : undefined;
+  const rawAlt = (image as { alt?: string }).alt;
+  // An empty alt marks an image as decorative; these are the article's main
+  // picture, so fall through to the title (components use `alt ?? title`).
+  const alt = typeof rawAlt === "string" && rawAlt.trim() ? rawAlt : undefined;
   return {
     ...(image as { alt?: string }),
     src,
@@ -189,7 +192,10 @@ async function _getSubcategoryData(
     data.subcategory ?? subcategorySlug,
   );
 
-  const canonicalBasePath = resolveCanonicalBasePath(data.slug, categoryKey, sanitizedSubcategorySlug);
+  // The canonical is always the URL the article is actually served at. The
+  // stored seo.canonical / data.slug values were often stale (old /arthra/
+  // paths, Greek-script slugs) and pointed search engines at 404 pages.
+  const canonicalBasePath = `/${categoryKey}/${sanitizedSubcategorySlug}`;
   const fallbackKeywords = data.seo?.keywords;
 
   const articles = Array.isArray(data.articles)
@@ -217,6 +223,11 @@ async function _getSubcategoryData(
   return {
     ...data,
     subcategorySlug: sanitizedSubcategorySlug,
+    seo: {
+      ...(data.seo ?? {}),
+      metaTitle: cleanMetaTitle(data.seo?.metaTitle),
+      canonical: `${SITE_BASE_URL}${canonicalBasePath}`,
+    },
     articles,
   };
 }
@@ -332,28 +343,17 @@ export async function getAllArticleParamsForCategory(categoryKey: string, locale
   return params;
 }
 
-function resolveCanonicalBasePath(
-  dataSlug: JsonValue | undefined,
-  categoryKey: string,
-  subcategorySlug: string,
-) {
-  const fallback = `/${[categoryKey, subcategorySlug].map(trimSlashes).join("/")}`;
-
-  if (typeof dataSlug !== "string") {
-    return fallback;
+// Stored titles mostly end in "| haunted.gr"; the root layout's title template
+// adds the site name again, which gave "… | haunted.gr | haunted.gr".
+export function cleanMetaTitle(title: string | undefined): string | undefined {
+  if (typeof title !== "string") {
+    return title;
   }
-
-  const trimmed = dataSlug.trim();
-  if (!trimmed) {
-    return fallback;
+  const stripped = title.replace(/(\s*\|\s*haunted\.gr\s*)+$/i, "").trim();
+  if (!stripped) {
+    return undefined;
   }
-
-  if (/^https?:\/\//.test(trimmed)) {
-    return trimmed.replace(/\/+$/, "");
-  }
-
-  const normalized = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
-  return normalized.replace(/\/+$/, "");
+  return stripped.charAt(0).toLocaleUpperCase("el") + stripped.slice(1);
 }
 
 function buildArticleCanonicalUrl(basePath: string, articleSlug: string) {
@@ -408,8 +408,15 @@ function applyArticleSeoDefaults(
   const normalizedSeo: ArticleSeo = rawSeo ? { ...rawSeo } : {};
   let changed = false;
 
-  if (!normalizedSeo.canonical) {
-    normalizedSeo.canonical = buildArticleCanonicalUrl(options.canonicalBasePath, article.slug);
+  const cleanedTitle = cleanMetaTitle(normalizedSeo.metaTitle);
+  if (cleanedTitle !== normalizedSeo.metaTitle) {
+    normalizedSeo.metaTitle = cleanedTitle;
+    changed = true;
+  }
+
+  const canonical = buildArticleCanonicalUrl(options.canonicalBasePath, article.slug);
+  if (normalizedSeo.canonical !== canonical) {
+    normalizedSeo.canonical = canonical;
     changed = true;
   }
 

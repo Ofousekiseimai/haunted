@@ -24,6 +24,11 @@ type PageProps = {
 
 const SITE_BASE_URL = "https://haunted.gr";
 
+// The root layout reads the locale from cookies/headers, so render per
+// request; as a static route, unknown paths (e.g. /.well-known/ard.json)
+// crashed with a 500 (DYNAMIC_SERVER_USAGE) instead of a 404.
+export const dynamic = "force-dynamic";
+
 export async function generateStaticParams() {
   return getAllGenericCategorySubcategoryParams();
 }
@@ -46,8 +51,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const description =
     data.seo?.metaDescription ??
     `Δες ${data.articles.length} τεκμήρια από την ενότητα ${data.subcategory}.`;
-  const canonical =
-    data.seo?.canonical ?? `${SITE_BASE_URL}/${category}/${data.subcategorySlug ?? subcategory}`;
+  // Always the served URL: stored seo.canonical values were stale (e.g. /egklimata).
+  const canonical = `${SITE_BASE_URL}/${category}/${data.subcategorySlug ?? subcategory}`;
   const keywords = data.seo?.keywords;
 
   return {

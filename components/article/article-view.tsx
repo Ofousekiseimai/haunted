@@ -84,7 +84,7 @@ function ContentBlock({ block }: { block: ArticleContentBlock }) {
           <div className="article__mat">
             <PlateImage
               src={payload.src}
-              alt={payload.alt ?? ""}
+              alt={payload.alt || payload.caption || ""}
               width={1200}
               height={900}
               sizes="(min-width: 64rem) 720px, 100vw"

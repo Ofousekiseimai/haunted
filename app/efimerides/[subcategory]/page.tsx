@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
 import { notFound } from "next/navigation";
 
 import { CategoryArticleCard } from "@/components/category/article-card";
@@ -111,6 +112,22 @@ export default async function EfimeridesSubcategoryPage({ params }: PageProps) {
 
   return (
     <Section className="container space-y-12" customPaddings="py-12 lg:py-20">
+      <JsonLd
+        data={collectionJsonLd({
+          path: `/efimerides/${subcategory.subcategorySlug}`,
+          name: subcategory.subcategory,
+          description: subcategory.seo?.metaDescription,
+          crumbs: [
+            { name: "Εφημερίδες", path: "/efimerides" },
+            { name: subcategory.subcategory, path: `/efimerides/${subcategory.subcategorySlug}` },
+          ],
+          items: subcategory.articles.map((entry) => ({
+            name: entry.title,
+            path: `/efimerides/${subcategory.subcategorySlug}/${entry.slug}`,
+            image: entry.image?.src,
+          })),
+        })}
+      />
       <SectionHeader
         eyebrow={categoryLabel}
         title={subLabel}
