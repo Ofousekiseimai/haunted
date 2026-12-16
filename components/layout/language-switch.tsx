@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useTransition } from "react";
+import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 
 import { LOCALE_COOKIE_KEY, getNextLocale, type Locale } from "@/lib/locale";
@@ -17,9 +17,12 @@ export function LanguageSwitch({ initialLocale, variant = "desktop" }: LanguageS
   const [isPending, startTransition] = useTransition();
   const router = useRouter();
 
-  useEffect(() => {
+  // Re-sync when the server sends a new locale (adjust state during render, not in an effect).
+  const [prevInitialLocale, setPrevInitialLocale] = useState<Locale>(initialLocale);
+  if (initialLocale !== prevInitialLocale) {
+    setPrevInitialLocale(initialLocale);
     setLocale(initialLocale);
-  }, [initialLocale]);
+  }
 
   const handleToggle = () => {
     const nextLocale = getNextLocale(locale);
