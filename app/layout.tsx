@@ -106,9 +106,9 @@ export default async function RootLayout({
 
           <Script
             src="https://www.googletagmanager.com/gtag/js?id=G-FXJ30XVLMD"
-            strategy="afterInteractive"
+            strategy="lazyOnload"
           />
-          <Script id="ga-gtag" strategy="afterInteractive">
+          <Script id="ga-gtag" strategy="lazyOnload">
             {`
 window.dataLayer = window.dataLayer || [];
 function gtag(){window.dataLayer.push(arguments);}

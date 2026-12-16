@@ -13,7 +13,13 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: process.cwd(),
   },
+  experimental: {
+    // Inline the (small) global stylesheet so it no longer blocks first paint.
+    inlineCss: true,
+  },
   images: {
+    // AVIF is ~30–50% smaller than WebP at the same quality.
+    formats: ["image/avif", "image/webp"],
     remotePatterns: [
       {
         protocol: "https",
