@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
 import { GuideLead, GuideSections } from "@/components/category/collection-guide";
 import { getCollectionGuide } from "@/lib/collection-guides";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
 
 import { CategoryArticleCard } from "@/components/category/article-card";
@@ -22,10 +22,6 @@ type PageProps = {
     subcategory: string;
   }>;
 };
-
-function getCanonicalSlug(subcategory: EfimeridesSubcategory) {
-  return subcategory.seo?.canonical ?? `/efimerides/${subcategory.subcategorySlug ?? subcategory.slug}`;
-}
 
 function getLocationLabel(article: EfimeridesSubcategory["articles"][number]) {
   if (Array.isArray(article.locationTags)) {
@@ -81,28 +77,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         )}.`
       : `Αρχειακά τεκμήρια και άρθρα από τον ελληνικό Τύπο για την ενότητα ${subcategory.subcategory}.`,
   );
-  const canonical = getCanonicalSlug(subcategory);
-
-  return {
+  return pageMetadata({
+    path: `/efimerides/${subcategory.subcategorySlug ?? subcategory.slug}`,
+    locale,
     title,
     description,
+    image: subcategory.articles.find((entry) => entry.image?.src)?.image?.src,
     keywords: subcategory.seo?.keywords,
-    alternates: {
-      canonical,
-    },
-    openGraph: {
-      type: "website",
-      title,
-      description,
-      url: canonical,
-      images: [subcategory.articles.find((entry) => entry.image?.src)?.image?.src ?? DEFAULT_OG_IMAGE],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-    },
-  };
+  });
 }
 
 export default async function EfimeridesSubcategoryPage({ params }: PageProps) {
@@ -134,11 +116,12 @@ export default async function EfimeridesSubcategoryPage({ params }: PageProps) {
       <JsonLd
         data={collectionJsonLd({
           path: `/efimerides/${subcategory.subcategorySlug}`,
-          name: subcategory.subcategory,
+          locale,
+          name: subLabel,
           description: guide?.description ?? subcategory.seo?.metaDescription,
           crumbs: [
-            { name: "Εφημερίδες", path: "/efimerides" },
-            { name: subcategory.subcategory, path: `/efimerides/${subcategory.subcategorySlug}` },
+            { name: categoryLabel, path: "/efimerides" },
+            { name: subLabel, path: `/efimerides/${subcategory.subcategorySlug}` },
           ],
           items: subcategory.articles.map((entry) => ({
             name: entry.title,
@@ -164,7 +147,7 @@ export default async function EfimeridesSubcategoryPage({ params }: PageProps) {
       )}
 
       <div className="clips">
-        {subcategory.articles.map((article) => {
+        {subcategory.articles.map((article, index) => {
           const location = getLocationLabel(article);
           const tags = Array.isArray(article.tags)
             ? article.tags.filter((tag): tag is string => typeof tag === "string")
@@ -173,6 +156,7 @@ export default async function EfimeridesSubcategoryPage({ params }: PageProps) {
           return (
             <CategoryArticleCard
               key={`${article.id}-${article.slug}`}
+              eager={index === 0}
               href={`/efimerides/${subcategory.subcategorySlug ?? subcategory.slug}/${article.slug}`}
               title={article.title}
               excerpt={article.excerpt}

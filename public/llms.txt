@@ -1,6 +1,6 @@
 # haunted.gr
 
-> Ελληνικό αρχείο για τη λαογραφία του υπερφυσικού: παραδόσεις για νεράιδες, στοιχειά, βρυκόλακες, καλικάτζαρους και άλλα όντα, μεταγραφές από παλιές ελληνικές εφημερίδες (1850–1950) και η ιστορία της Εταιρείας Ψυχικών Ερευνών. Τα περισσότερα κείμενα είναι στα ελληνικά· πολλά άρθρα έχουν και αγγλική μετάφραση.
+> Ελληνικό αρχείο για τη λαογραφία του υπερφυσικού: παραδόσεις για νεράιδες, στοιχειά, βρυκόλακες, καλικάτζαρους και άλλα όντα, μεταγραφές από παλιές ελληνικές εφημερίδες (1850–1950) και η ιστορία της Εταιρείας Ψυχικών Ερευνών. Όλα τα άρθρα υπάρχουν στα ελληνικά και σε αγγλική μετάφραση.
 
 Greek archive of supernatural folklore, transcribed historical Greek newspaper articles about strange phenomena, magic and crime, and the history of the Greek Society for Psychical Research (Ε.Ψ.Ε.). Each article page gives its source (book or newspaper and date) and the place it refers to.
 
@@ -43,6 +43,42 @@ Greek archive of supernatural folklore, transcribed historical Greek newspaper a
 - [Τηλεκινητικά Φαινόμενα](https://haunted.gr/etaireia-psychikon-ereynon/erevnes-fainomena): Τηλεκινητικά φαινόμενα, τηλεπάθεια και στοιχειωμένα σπίτια στην Ελλάδα: 31 υποθέσεις που ερεύνησε η Εταιρεία Ψυχικών Ερευνών, με πηγή και ημερομηνία.
 - [Τα Μέντιουμ της Ε.Ψ.Ε.](https://haunted.gr/etaireia-psychikon-ereynon/medium-etaireias): Τα μέντιουμ της Ε.Ψ.Ε. (1925–1964): Κωνσταντία Νικολαΐδου, Κλειώ Γεωργίου, Ελένη Κικίδου, Ελένη Ζακυνθινού. 30 δημοσιεύματα με πηγή και ημερομηνία.
 - [Πειράματα](https://haunted.gr/etaireia-psychikon-ereynon/peiramata): Πειράματα τηλεπάθειας ανάμεσα στην Αθήνα και το Λονδίνο, τη Βιέννη και την Τυβίγγη, ψυχομετρία και υποβολή: 11 δημοσιεύματα για την Ε.Ψ.Ε., με πηγή.
+
+## English edition
+
+Every article is also available in English under https://haunted.gr/en, at the same path as the Greek page.
+
+- [Haunted Greece](https://haunted.gr/en): home page in English
+- [Greek Society for Psychical Research](https://haunted.gr/en/etaireia-psychikon-ereynon): the society founded in Athens in 1923 by Angelos Tanagras, with its mediums, telepathy experiments and poltergeist cases
+- [Angelos Tanagras](https://haunted.gr/en/aggelos-tanagras): naval physician, author and president of the society
+- [Greek mediums of the Society for Psychical Research](https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias): The mediums of the Greek Society for Psychical Research, 1925–1964: Konstantia Nikolaidou, Kleio Georgiou, Eleni Kikidou, Eleni Zakynthinou. 30 records.
+- [Greek poltergeist, telekinesis and telepathy cases](https://haunted.gr/en/etaireia-psychikon-ereynon/erevnes-fainomena): Poltergeists, telekinesis, telepathy and haunted houses in Greece: 31 cases examined by the Greek Society for Psychical Research, with source and date.
+- [Greek psychical research: articles and lectures](https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis): Telepathy, clairvoyance, psychometry, suggestion: 51 articles, lectures and interviews of Angelos Tanagras and the Greek Society for Psychical Research.
+- [Greek telepathy experiments, 1925–1948](https://haunted.gr/en/etaireia-psychikon-ereynon/peiramata): Telepathy experiments between Athens and London, Vienna and Tübingen, psychometry and suggestion: 11 reports on the Greek Society for Psychical Research.
+- [Greek folklore of the supernatural](https://haunted.gr/en/laografia): all folklore collections
+- [Greek vampires: 66 vrykolakas legends](https://haunted.gr/en/laografia/vrikolakes): Vampires in Greece: 66 folklore records of the vrykolakas, with source and place. How the dead became vampires, how they were stopped, local names.
+- [Nereids: 54 Greek fairy legends (neraides)](https://haunted.gr/en/laografia/neraides): The fairies of Greece: 54 folklore records of nereids (neraides), with source and place. Where they live, what they do to people, the fairy's kerchief.
+- [Haunted places in Greece: the stoicheia legends](https://haunted.gr/en/laografia/stoixeia): 55 legends of haunted places in Greece: spirits (stoicheia) bound to houses, bridges, wells and trees, spirit battles and hidden treasure, with sources.
+- [Kallikantzaroi: 36 legends of Greek goblins](https://haunted.gr/en/laografia/kalikatzaroi): Kallikantzaroi, the Christmas goblins of Greece: 36 folklore records with source and place. When they come, the tree of the earth, how to drive them away.
+- [Lamia and strigles in modern Greek folklore](https://haunted.gr/en/laografia/lamies): Lamias and strigles, the man-eaters and witches of Greek folklore: 14 records with source and place. Who they are, what they do and where they appear.
+- [Greek ghost stories: legends from the villages](https://haunted.gr/en/laografia/fantasmata): Ghost stories from Greece: 11 folklore records from Arcadia, Messenia, Ioannina and Evros, with source and place.
+- [Greek demons: spirits of wind, water and sleep](https://haunted.gr/en/laografia/daimones): Demons of Greek folklore: 24 records of Vrachnas and Mora, the demons of nightmares, wind spirits, whirlwind demons and house demons, with sources.
+- [Aerika: the air spirits of Greek folklore](https://haunted.gr/en/laografia/aerika): What are the aerika, the air spirits of Greek folklore? 6 records from Euboea, Serres, Giannitsa, Chalkidiki and Evros, with source and place.
+- [Greek dragons: legends of dragons and slayers](https://haunted.gr/en/laografia/drakontes): Dragons in Greek folklore: 7 legends from Kefalonia, Boeotia, Syros, Rhodes and Epirus, with source and place. Dragons, dragon slayers and dragon caves.
+- [Dragon houses of Euboea: the legend of Mount Ochi](https://haunted.gr/en/laografia/drakospita): The dragon houses (drakospita) of Euboea in local legend: villagers' tales of the stone building on Mount Ochi, the dragon's footprint and two mighty brothers.
+- [Giants of Greek folklore: the Sarantapichoi](https://haunted.gr/en/laografia/gigantes): Legends of giants in Greece: the forty-cubit Sarantapichoi of Crete and Rhodes and the Giants' Nest of Zakynthos, with source and place.
+- [Xotika: sprites and spirits of rural Greece](https://haunted.gr/en/laografia/ksotika): Xotika, the sprites of Greek folklore: records from Euboea, Zakynthos and Lidoriki, with source and place. What people feared and how they protected themselves.
+- [Lake monsters of Greece: legends of lakes and rivers](https://haunted.gr/en/laografia/limnes): Lake monsters in Greece: the beast of Lake Trichonida, the Itavros of Kopaida, the Acheloos and Lake Feneos. 6 legends with their sources.
+- [The Fates (Moirai) in modern Greek folklore](https://haunted.gr/en/laografia/moires): The three Fates in Greek folk belief: when they decide a newborn's life and how people pleased them. Records from Euboea, Arachova, Aegina, Amfissa and Evros.
+- [Telonia: spirit lights and night demons of Greece](https://haunted.gr/en/laografia/telonia): What are the telonia? Demonic lights on ships' masts, unbaptised children and night spirits: 5 records from Samos, Tinos, Athens and Crete, with sources.
+- [Chamodrakia and smerdakia: demons of the flocks](https://haunted.gr/en/laografia/xamodrakia): The chamodraki and the smerdaki of Greek folklore: demons of the flocks, night flames and souls of unbaptised children. 10 records with source and place.
+- [Greek vampire slayers: Saturday-born and healers](https://haunted.gr/en/laografia/zoudiaredes): The people who fought vampires and spirits in Greek folklore: the zoudiarides of Elis, the Saturday-born Savvatianoi of Macedonia and the healers of Samos.
+- [Historical Greek newspapers](https://haunted.gr/en/efimerides): transcribed and translated reports
+- [Paranormal phenomena in Greece: old press reports](https://haunted.gr/en/efimerides/fainomena): Paranormal phenomena in Greece: 49 press reports of haunted houses, poltergeists, ghosts and telekinesis, 1870–1967, with newspaper and date.
+- [Witches and magic in Greece: old press reports](https://haunted.gr/en/efimerides/mageia): Greek witches, sorcerers, fortune tellers and black magic rituals: 37 press reports from 1893 to the present day, with source and date.
+- [Occult crimes in Greece: cases from the press](https://haunted.gr/en/efimerides/egklimata): Crimes that the Greek press linked to magic, occultism or satanism: 18 reports from 1924 to the present day, with source.
+- [Spiritualism and seances in Greece, 1884–1969](https://haunted.gr/en/efimerides/pnevmatismos): Spiritualism, seances and talking to the dead in the Greek press from 1884 to 1969: 6 reports with source and date.
+- [Folklore map of Greece](https://haunted.gr/en/chartis-laografia)
 
 ## Optional
 

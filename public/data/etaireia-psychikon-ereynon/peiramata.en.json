@@ -9,11 +9,11 @@
       "slug": "peiramata-ravdoskopias-medium-1929",
       "author": "",
       "date": "1929-11-14",
-      "mainArea": "Κολοκυνθού",
+      "mainArea": "Kolokynthou",
       "subLocation": "",
       "locationTags": [
-        "Κολοκυνθού",
-        "Αθήνα"
+        "Kolokynthou",
+        "Athens"
       ],
       "lat": 37.9838,
       "lng": 23.7275,
@@ -21,7 +21,7 @@
         "src": "/images/efimerides/peiramata-ravdoskopias.webp",
         "alt": "Dowsing Experiments with a Medium - 1929"
       },
-      "source": "Σκριπ - 14 Νοεμβρίου 1929 (σελ. 4)",
+      "source": "Skrip - 14 November 1929 (p. 4)",
       "title": "Dowsing Experiments with a Medium - 1929",
       "excerpt": "Dowsing experiments with Abbot Lambert and Greek mediums to detect underground water in Kolokynthou, Athens.",
       "content": [
@@ -110,16 +110,16 @@
       "author": "",
       "date": "1928-09-01",
       "locationTags": [
-        "Ελλάδα",
-        "Αττική",
-        "Αθήνα",
-        "Βαρβάκειο",
-        "Λευκάδα",
-        "Βέλγιο",
-        "Αδριατική"
+        "Greece",
+        "Attica",
+        "Athens",
+        "Varvakeio",
+        "Lefkada",
+        "Belgium",
+        "Adriatic"
       ],
-      "mainArea": "Αττική",
-      "subLocation": "Αθήνα",
+      "mainArea": "Attica",
+      "subLocation": "Athens",
       "image": {
         "src": "/images/efimerides/logotexnes-medium-1928.webp",
         "alt": "Our Writers as Mediums – Psychic Phenomena (1928)"
@@ -127,8 +127,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Εβδομάς",
-          "title": "Εφημερίδα Εβδομάς",
+          "name": "Evdomas",
+          "title": "Evdomas newspaper",
           "year": "1928",
           "pages": "3-4"
         }
@@ -405,15 +405,15 @@
     {
       "id": "476",
       "slug": "peiramata-skinothetimena-egklimata-medium-1934",
-      "author": "Ακρόπολις",
+      "author": "Akropolis",
       "date": "1934-04-27",
       "locationTags": [
-        "Ελλάδα",
-        "Αττική",
-        "Αθήνα"
+        "Greece",
+        "Attica",
+        "Athens"
       ],
-      "mainArea": "Αττική",
-      "subLocation": "Αθήνα",
+      "mainArea": "Attica",
+      "subLocation": "Athens",
       "image": {
         "src": "/images/efimerides/peiramata-egklimata-1934.webp",
         "alt": "Psychometric and telepathy experiments at the Society for Psychical Research"
@@ -421,8 +421,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1934",
           "pages": "27"
         }
@@ -444,7 +444,7 @@
         },
         {
           "type": "text",
-          "value": "The Society's mediums took part in the experiments, among them Mrs. Konstantia Nikolaidou, Kassandra, Kleio Georgiou, Eleni Zakynthinoy, Androniki Chalkiadaki, Eleni Kikidou and Elpida Pavlatou."
+          "value": "The Society's mediums took part in the experiments, among them Mrs. Konstantia Nikolaidou, Kassandra, Kleio Georgiou, Eleni Zakynthinou, Androniki Chalkiadaki, Eleni Kikidou and Elpida Pavlatou."
         },
         {
           "type": "text",
@@ -532,19 +532,1347 @@
           }
         }
       }
+    },
+    {
+      "id": 716,
+      "slug": "ellada-proti-tilepathitiki-omada-athina-tybingi-1938",
+      "title": "Greece has the first telepathic group: the Athens – Tübingen experiments - 1938",
+      "author": "K. Skordilis (Ellinikon Mellon)",
+      "date": "1938-10-30",
+      "excerpt": "The eve of the long-distance telepathy experiments between the group of the Greek Society for Psychical Research in Athens and that of Professor Oesterreich in Tübingen: their history since the Paris congress of 1928, and how they will be carried out step by step.",
+      "image": {
+        "src": "/images/efimerides/tilepathitiki-omada-athina-tybingi-1938.webp",
+        "alt": "The article “Greece has the first telepathic group” in Ellinikon Mellon, 30 October 1938"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "In the inner sanctum of the beyond"
+        },
+        {
+          "type": "text",
+          "value": "GREECE HAS THE FIRST TELEPATHIC GROUP — TOMORROW'S EXPERIMENTS"
+        },
+        {
+          "type": "text",
+          "value": "A sitting between Athens and Tübingen. The fine initiative of Mr A. Tanagras. Medium-transmitters."
+        },
+        {
+          "type": "text",
+          "value": "From tomorrow the annual experiments begin at the Society for Psychical Research, and will last the whole winter season. The initiative for the organisation of long-distance telepathy experiments is due entirely to the well-known scientist and president of the Society for Psychical Research, Mr Angelos Tanagras — this Society, be it noted, has no connection or contact with other societies of a similar name. As to the history of the long-distance telepathy experiments, we shall mention in a few words when the experiments first began in our country."
+        },
+        {
+          "type": "text",
+          "value": "At the 3rd International Congress of Psychical Research in Paris, in 1928, Greece was represented by Mr A. Tanagras. At one point the French engineer and brilliant scientist of psychical research Mr Warcollier rose and made announcements to the Congress about the success scored by the long-distance telepathy experiments between Paris and New York. After the end of the Congress Mr Tanagras approached Warcollier and proposed to him that experiments be started between Athens and Paris. Warcollier accepted, and Mr Tanagras, returning to Greece a little later, saw to forming groups for the start of the experiments. Indeed, thanks to the persistence and tireless zeal he showed, he managed to put together a group of amateur mediums and to begin the experiments with Warcollier, which met with astounding success."
+        },
+        {
+          "type": "text",
+          "value": "Since then experiments have often been held between Athens, Paris, London, Warsaw and in general between all the European states, and have been crowned with complete success. It was in fact established that Greece has the first telepathic group: in no state in the world is there a telepathic group as well organised and disciplined as the Greek one."
+        },
+        {
+          "type": "text",
+          "value": "This year's experiments — as we said above — begin tomorrow. The first group with which the Greek one will start is that of the German professor of philosophy at the University of Tübingen, Mr Oesterreich, one of the greatest German philosophers, very well known to the world for his powerful intuitive properties. Professor Oesterreich had carried out similar experiments six years ago too with the Greek Society for Psychical Research, which had brilliant success; Mr Tanagras in fact showed them on film at the 5th International Congress of Psychical Research in Norway."
+        },
+        {
+          "type": "text",
+          "value": "The long-distance telepathy experiments between the Greek and the German group will take place as follows:"
+        },
+        {
+          "type": "text",
+          "value": "Tomorrow afternoon, at an hour fixed in advance, the two groups will gather: the German one in Tübingen with Mr Oesterreich and the Greek one in Athens, at 67 Aristotelous Street, at the offices of the Society for Psychical Research, under Mr A. Tanagras. It should be noted that in the rooms where the two groups will be there will be no objects, and the walls will be covered with white cloth, so that the mediums are not influenced by the objects around them."
+        },
+        {
+          "type": "text",
+          "value": "As soon, then, as the appointed hour comes and the signal is given, the Greek group, which will at first serve as receiver, without being under hypnosis, simply with eyes closed, will try to grasp what the German group is thinking of at that moment, which will serve as transmitter and will have its attention turned to a certain object. Whatever it grasps, it will note in duplicate on a piece of paper."
+        },
+        {
+          "type": "text",
+          "value": "After a ten-minute break the experiment will be repeated, again with the Greek group as receiver. Then the opposite will be done: the Greek group will serve as transmitter and will send out thoughts, and the German one as receiver and will pick them up."
+        },
+        {
+          "type": "text",
+          "value": "As soon as these experiments are over, the figures that each of the two groups has picked up will be sent the same day to the Societies of the two countries, to be examined and for it to be ascertained to what extent the experiments succeeded or failed. Mr Tanagras, at any rate, whom we met, is very optimistic and hopes for complete success of the experiments."
+        },
+        {
+          "type": "text",
+          "value": "K. SKORDILIS"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Ellinikon Mellon",
+          "title": "Ellinikon Mellon newspaper",
+          "year": "1938",
+          "date": "30.10.1938",
+          "page": "pp. 3, 4"
+        }
+      ],
+      "tags": [
+        "telepathy",
+        "experiments",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "Tübingen",
+        "Oesterreich",
+        "Warcollier",
+        "medium",
+        "1938"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9925,
+      "lng": 23.7265,
+      "seo": {
+        "metaTitle": "Athens–Tübingen telepathy experiments (1938) | haunted.gr",
+        "metaDescription": "1938: long-distance telepathy between Athens and Professor Oesterreich in Tübingen. How the Greek Society for Psychical Research ran its experiments.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/peiramata/ellada-proti-tilepathitiki-omada-athina-tybingi-1938",
+        "keywords": [
+          "long-distance telepathy",
+          "Athens Tübingen telepathy",
+          "Oesterreich",
+          "René Warcollier",
+          "Angelos Tanagras",
+          "Greek Society for Psychical Research"
+        ]
+      }
+    },
+    {
+      "id": 719,
+      "slug": "i-metavivasi-tis-skepsis-o-ampner-stin-etaireia-psychikon-ereynon-1925",
+      "title": "The transmission of thought: Mr Abner at the offices of the Society for Psychical Research - 1925",
+      "author": "Angelos Tanagras (Ethnos)",
+      "date": "1925-01-28",
+      "excerpt": "Angelos Tanagras writes in Ethnos about the psychiatrist and medium Mr Abner, who at the offices of the Greek Society for Psychical Research transmitted thoughts with contact and without contact, and explains how fraud is ruled out in such experiments — with a barb at the Armenian Tahra, who is now “reaping laurels” in Italy.",
+      "image": {
+        "src": "/images/efimerides/i-metavivasi-tis-skepsis-o-ampner-stin-etaireia-psychikon-ereynon-1925.webp",
+        "alt": "The article “The transmission of thought” by Angelos Tanagras on the front page of Ethnos, 28 January 1925"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "SCIENTIFIC CURIOSITIES"
+        },
+        {
+          "type": "text",
+          "value": "THE TRANSMISSION OF THOUGHT"
+        },
+        {
+          "type": "text",
+          "value": "The other day there was presented to me at the offices of the Society for Psychical Research, as psychiatrist and medium in one, Mr Abner, who is temporarily in our city. He offered to give samples of his power before a narrow scientific circle, and performed with ease transmissions of thought with contact and then without contact."
+        },
+        {
+          "type": "text",
+          "value": "This phenomenon, long the property of science, since the experiments of the schools of the Salpêtrière and the Charité, is hardly examined any more by the Societies for Psychical Research, because it is common. Each new medium is simply examined at the beginning, to note whether he receives thought easily or with difficulty, so that this may serve as a guide for the other experiments. Indeed, not only is it known in England as a usual drawing-room game between suitable persons (the “willing game”), but in Athens too it is often played, either genuinely or as a prank at the expense of some naive people."
+        },
+        {
+          "type": "text",
+          "value": "Nevertheless, with a few precautions, fraud in this matter is entirely excluded, and the frequent repetition of this easy experiment will contribute even more to its already quite widespread acceptance. The two chief conditions for avoiding fraud by charlatans or jokers are, first, the exclusion of any assistant who could betray the experiment with agreed movements or words. The second is for the contact between the transmitter and the receiver to be regulated in such a way as to avoid the unconscious nervous movements of the former's muscles, from which the sham medium sometimes understands whether he is approaching or moving away from the object he is looking for."
+        },
+        {
+          "type": "text",
+          "value": "It goes without saying, now, that when it is a matter of thought transmission without contact, this second danger does not exist. In any case, there is a sure means of precaution against it too: either for the transmitter to interlace the fingers of his two hands, and the receiver to touch them with his outstretched open palm, or for the receiver himself to touch lightly the back of the transmitter's hand or his forehead. In this case, however, for those who by practice have acquired to a greater degree the facility of transmission it is enough simply to touch, minimally and barely, the transmitter, in order to receive the thought."
+        },
+        {
+          "type": "text",
+          "value": "I remember one such medium, who could not receive the transmission of thought without contact and tried in agony to touch even barely the hand of his guide in order to take his thought. Exactly such was the Armenian Tahra — fortunately now gone —, who exploited this simple property of his to collect money, with a multitude of frauds. The very same man is now reaping the same laurels in Italy, where the newspapers publish analyses by medical specialists of his “telepathic” property."
+        },
+        {
+          "type": "text",
+          "value": "Mr Abner, however, entirely alone the other day, and himself asking, in order to convince the unbelievers, that every contact which could give rise to doubt be avoided, performed the experiments with the members of the Society very easily, both with contact and without it. I think in fact that he will soon give a public lecture with experiments, to which anyone may go who has not yet seen the phenomenon, in the certainty that it is something already established."
+        },
+        {
+          "type": "text",
+          "value": "On one question only does the Society disagree with Mr Abner: on the explanation he gives of these things and which he expounded to the members. Until science confirms any one of the existing theories (and they are only theories), nothing can be considered certain. But this is entirely irrelevant to his experiments, which anyone may attend with complete confidence."
+        },
+        {
+          "type": "text",
+          "value": "ANGELOS TANAGRAS"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Ethnos",
+          "title": "Ethnos newspaper",
+          "year": "1925",
+          "date": "28.01.1925",
+          "page": "p. 1",
+          "details": "Column “Scientific curiosities”"
+        }
+      ],
+      "tags": [
+        "thought transference",
+        "telepathy",
+        "Abner",
+        "Tahra",
+        "medium",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Tanagras on thought transference and fraud (1925) | haunted.gr",
+        "metaDescription": "Angelos Tanagras, 1925: how to rule out fraud in thought transference, the medium Abner’s tests in Athens, and a barb at the fakir Tahra Bey.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/peiramata/i-metavivasi-tis-skepsis-o-ampner-stin-etaireia-psychikon-ereynon-1925",
+        "keywords": [
+          "Angelos Tanagras",
+          "thought transference",
+          "willing game",
+          "Tahra Bey",
+          "telepathy fraud",
+          "Greek Society for Psychical Research"
+        ]
+      }
+    },
+    {
+      "id": 726,
+      "slug": "ta-pente-chronia-tis-etaireias-psychikon-ereynon-synenteuxi-tanagra-1928",
+      "title": "Five years of the Greek Society for Psychical Research: an interview with Angelos Tanagras - 1928",
+      "author": "Staff writer of Esperini",
+      "date": "1928-11-19",
+      "excerpt": "Five years after its foundation, Angelos Tanagras speaks to Esperini about the mediums of the Greek Society for Psychical Research, its journal, the long-distance telepathic experiments held every Thursday with Paris, Vienna and Warsaw, the Greek group, the lack of funds and the dream of an Institute of Psychical Research.",
+      "image": {
+        "src": "/images/efimerides/ta-pente-chronia-tis-etaireias-psychikon-ereynon-synenteuxi-tanagra-1928.webp",
+        "alt": "The interview with Angelos Tanagras “The five years of the Greek Society for Psychical Research” in Esperini, 19 November 1928, with a photograph of the Polish telepathic group"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE FIVE YEARS OF THE GREEK SOCIETY FOR PSYCHICAL RESEARCH"
+        },
+        {
+          "type": "text",
+          "value": "AN INTERVIEW WITH Mr ANGELOS TANAGRAS"
+        },
+        {
+          "type": "text",
+          "value": "Five years are being completed since the foundation of the Society for Psychical Research in Greece. On this occasion a staff writer of “Esperini” met the president of the Society, Mr Tanagras, who was kind enough to set out the work accomplished in these five years."
+        },
+        {
+          "type": "text",
+          "value": "— About the work of the Society for Psychical Research? Well then, these days have seen the completion of five whole years since, after three trial lectures of mine at the Lyceum of Greek Women, Nirvanas, Mrs Kallirroi Parren and I published an appeal to Greek intellectuals for the establishment of the society."
+        },
+        {
+          "type": "text",
+          "value": "Since then the society has been founded on unshakeable bases and has won the confidence of the scientific world, so that today the professors of neurology and psychology at the University are members of the board, and I myself presided last year over one of the seven days of the 3rd international congress at the Sorbonne."
+        },
+        {
+          "type": "text",
+          "value": "— I should now like, along with the above, which are truly successes of the first order, a short summary of the society's work as well."
+        },
+        {
+          "type": "text",
+          "value": "— The work is plentiful and varied. First the experiments with mediums. Today indeed the society has produced experimentally not only telepathy, the most common of the phenomena, but also clairvoyance and psychometry and telekinetic phenomena, thanks to the choice mediums Mrs Konstantia Nikolaidou and Elpiniki Athanasopoulou, to whom the society once again expresses its thanks."
+        },
+        {
+          "type": "text",
+          "value": "Then, since 1925 it has been publishing its journal. Its four volumes speak more eloquently than any words, as does the international standing it has acquired, since articles from it are translated in French and German periodicals. Its first two volumes contain in order all the psychical phenomena — telepathy, clairvoyance, ectoplasm, telekinesis — and aim at the spread of this knowledge, so as to combat the self-deception of the spiritualists and the materialists. The next two volumes contain the indications of science for the existence of God, and in the course of 1929 the opposing views on the same subject will be published."
+        },
+        {
+          "type": "text",
+          "value": "THE SOCIETY'S EXPERIMENTS"
+        },
+        {
+          "type": "text",
+          "value": "— When do these experiments take place?"
+        },
+        {
+          "type": "text",
+          "value": "— Daily, at our offices at 53 Aristotelous Street, for clairvoyance with Elpiniki, and lately with a newer medium who promises much: Miss Androniki Chalkiadaki. As for telepathy, the experiments take place every Thursday, so that we do not take up too much of Konstantia's time."
+        },
+        {
+          "type": "text",
+          "value": "— And what significance do these experiments have?"
+        },
+        {
+          "type": "text",
+          "value": "— First the overthrow of materialism, since the existence is proved of an immaterial factor, similar to the Hertzian waves and X-rays, which produces telepathy and clairvoyance. Telekinesis is living proof that this factor has “something conscious outside the human body”. It is, that is, what man has from time immemorial called the Soul. Does this work not seem enough to you? The spread of this evidence, which rests on unshakeable scientific data and is repeated experimentally, will little by little convince the world of the existence of God, of the Soul, of Immortality."
+        },
+        {
+          "type": "text",
+          "value": "THE EXPERIMENTAL PROOFS OF THE IMMORTALITY OF THE SOUL"
+        },
+        {
+          "type": "text",
+          "value": "— Are there experimental indications of immortality?"
+        },
+        {
+          "type": "text",
+          "value": "— Very curious indications. Experimental traces, which research will not now let go: the psychometric phenomena, the analysis of which would carry us far afield. Besides, those interested can easily turn to the journal and find whatever they want."
+        },
+        {
+          "type": "text",
+          "value": "— And now what in particular are you occupied with?"
+        },
+        {
+          "type": "text",
+          "value": "— With everything at once. Experiments take place daily, the journal continues to be published, our lectures begin in a few days, and every Thursday we have long-distance telepathic experiments, Athens–Vienna–Warsaw, that is, at a distance of 1,281–1,597 kilometres from Athens."
+        },
+        {
+          "type": "text",
+          "value": "— I should like more detailed information about these."
+        },
+        {
+          "type": "text",
+          "value": "— These experiments began, at my own proposal, in January with Paris, that is, at a distance of 2,101 kilometres. We collaborated for the whole first half of the year with the Warcollier group of the French Metapsychical Institute and had truly brilliant successes. Then we continued in the same way with the Society for Psychical Research of Vienna, which is presided over by the famous professor of Physics Thirring, and finally now, along with Vienna, also with the Society for Psychical Research of Warsaw, whose president I present to you; I met him last year in Paris."
+        },
+        {
+          "type": "text",
+          "value": "And Mr Tanagras showed us a fine photograph of a very expressive face, which we publish together with his collaborators in the experiments."
+        },
+        {
+          "type": "text",
+          "value": "— And how are these experiments carried out?"
+        },
+        {
+          "type": "text",
+          "value": "— The Athens group gathers in the experiment hall, and on a white cloth, like that of a cinema, is hung the figure that is to be sent: a drawing, a number, a letter or an object. For example, the other day we sent, as transmitters, a chrysanthemum and a trident."
+        },
+        {
+          "type": "text",
+          "value": "THE EXPERIMENTS BETWEEN ATHENS, VIENNA AND WARSAW"
+        },
+        {
+          "type": "text",
+          "value": "— And do they receive it in Vienna and Warsaw?"
+        },
+        {
+          "type": "text",
+          "value": "— I leave you to judge the drawings for yourself. You see, not just one person receives them but many, and this precisely is the proof of telepathy. Look, for example, at this ladder and the triangle: how many caught them! You understand that we set the time by the Observatory, because Vienna and Warsaw differ by one hour from the time of Athens: when we have noon, they still have eleven o'clock. So each time six experiments are made. In the first two we are transmitters for both cities. In the next two we are receivers from Vienna, and in the other two likewise receivers from Warsaw."
+        },
+        {
+          "type": "text",
+          "value": "— And how does the receiver receive?"
+        },
+        {
+          "type": "text",
+          "value": "— Simply: while the transmitter looks fixedly at the figure that is to be sent, the receiver concentrates with closed eyes without thinking of anything else, and at the end of the experiment draws whatever drawing he has seen."
+        },
+        {
+          "type": "text",
+          "value": "— And how are the results verified?"
+        },
+        {
+          "type": "text",
+          "value": "— Immediately after the end of the experiments, the drawings sent and received are recorded and posted, both from here and by the others. The letters cross, and after 3–4 days we know the results."
+        },
+        {
+          "type": "text",
+          "value": "— And who have had the most successes so far?"
+        },
+        {
+          "type": "text",
+          "value": "— Of the Paris group some have had truly astounding individual successes, such as Warcollier and especially Sainville, who drew a little longer, as it really was, the one wing of a figure of a bird that had been sent from here. But general successes, both as a group and individually, are being scored — I say it with true pride — by us and the Poles. Poland, moreover, is called the homeland of mediums; there the Inquisition used to burn the mediums, taking them for witches."
+        },
+        {
+          "type": "text",
+          "value": "— And who make up the Greek group?"
+        },
+        {
+          "type": "text",
+          "value": "— First our two aces, Konstantia and Elpiniki, as well as Miss Chalkiadaki, who is on her way to developing into an excellent medium. Then Mrs Ar. Lydi, who lends her hall for the experiments, Mrs Aik. Malandraki, Miss Efr. Megareos, Elpiniki's mother Mrs Efr. Athanasopoulou, who ranks with the best mediums, Mrs Eleni Fontasa, the professor of Mathematics Mr Katsamas, the neurologist Mr Konstantinidis, special secretary of the Society, the engineer Mr Michailidis, and Mr I. Nikolaidis, Konstantia's husband, also a good receiver. This is the Greek group, whose successes have lately been published by a great many newspapers of the world press, such as the “Neues Wiener Journal”, the largest in Vienna, the “Secolo” of Milan and the Polish newspapers, which I received only yesterday, with detailed drawings of the experiments at that."
+        },
+        {
+          "type": "text",
+          "value": "We must confess that what we saw before us was neither small nor usual for Greece, and above all for its scientific movement. The world press is occupied with these things, and we do not know of them or are indifferent to them. A Greek journal acquires international standing, is translated into French and into German, and here we do not even read it."
+        },
+        {
+          "type": "heading",
+          "value": "THE IMPORTANCE OF THE EXPERIMENTS"
+        },
+        {
+          "type": "text",
+          "value": "— I can tell you with pride, said Mr Tanagras, that the names I have mentioned to you will one day remain in the history of Greek science. These experiments, the albums of which I have shown you, will one day be cited as a landmark of an unimaginable scientific advance for Greece, at a time when the great multitude of the antiquated world, poisoned by the materialist theories, still speaks to you of matter, passes by and is indifferent. But a beautiful light is beginning to dawn on the horizon, the light of truth and of science, which no indifference discourages and no reaction darkens. The scientific truth of psychical phenomena, which has escaped the naiveties of spiritualism and daily conquers the summits of world science, will radically and swiftly change the present form of life."
+        },
+        {
+          "type": "text",
+          "value": "— And the Society's funds?"
+        },
+        {
+          "type": "text",
+          "value": "— Funds?… That is what we do not have! Seeing that we do not even have offices, and if it were not for Mrs Lydi, we would not even have a hall for experiments. We barely scrape together the expenses to buy the latest scientific books and periodicals. The foundation of an Institute of Psychical Research is now necessary. Let it not be like the one in Paris, but with a few instruments, a library, an experiment hall, rooms for the mediums. Let us see who will be the Greek Maecenas who will understand the loftiness of the purpose and will immortalise his name with true immortality. For the present I see no one taking an interest in such matters; they prefer to leave bequests to churches, as if the Saints were in need of property. Whereas, if it were for us to pay the mediums — who fortunately offer their collaboration with admirable selflessness — we would have stopped working long ago."
+        },
+        {
+          "type": "text",
+          "value": "HOPES FOR THE FUTURE"
+        },
+        {
+          "type": "text",
+          "value": "— And if this indifference continues?"
+        },
+        {
+          "type": "text",
+          "value": "— It does not matter. Tomorrow will inevitably dawn better than today. What does the life of individuals signify for such an ideal? Perhaps we shall not see that tomorrow. But others will inevitably see it. We shall continue the effort unshaken. And fortunately, as you see, I am not alone. The seed fell on good ground. At any rate history will one day write — even if I no longer exist — that in this age there was a man who saw what the others did not see, when they did not want to see. And instead of seeking, he too, to earn pennies in some business or other, he had the courage to defy shortages and indifference and the ironic smiles of the foolish, and to struggle and fight and persist, in order to found in Greece the first edifice of scientific truth, where one day the whole of humanity will worship the “daimonion” of Socrates, the “entelechy” of Aristotle, the “something innermost” of Kant, the “will” of Schopenhauer, the “subconscious” of science: the unknown, the mysterious, the deep world of the universal soul."
+        },
+        {
+          "type": "text",
+          "value": "Photograph captions: The members of the Polish telepathic group. From left: the medium Mrs Domanska, Mrs Szmurlo, the president, Mrs Jastrzebska, Mr Bakierowski, Mr Zambrovieni, Sembuski. The drawings in their hands are those sent that day from Warsaw. — The president of the Polish Society for Psychical Research, Mr Prosper Szmurlo."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Esperini",
+          "title": "Esperini newspaper",
+          "year": "1928",
+          "date": "19.11.1928",
+          "page": "p. 3",
+          "details": "With photographs of the Polish telepathic group and of the president of the Polish Society for Psychical Research"
+        }
+      ],
+      "tags": [
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "telepathy",
+        "Vienna",
+        "Warsaw",
+        "Paris",
+        "Konstantia Nikolaidou",
+        "Elpiniki Athanasopoulou",
+        "Androniki Chalkiadaki",
+        "Psychikai Ereynai"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9842,
+      "lng": 23.7283,
+      "seo": {
+        "metaTitle": "Greek Society for Psychical Research: five years | haunted.gr",
+        "metaDescription": "Angelos Tanagras in 1928 on the first five years of the Greek Society for Psychical Research: its mediums, journal and telepathy with Vienna and Warsaw.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/peiramata/ta-pente-chronia-tis-etaireias-psychikon-ereynon-synenteuxi-tanagra-1928",
+        "keywords": [
+          "Greek Society for Psychical Research",
+          "Hellenic Society for Psychical Research",
+          "Angelos Tanagras interview",
+          "Athens Warsaw telepathy",
+          "Prosper Szmurlo",
+          "Warcollier"
+        ]
+      }
+    },
+    {
+      "id": 727,
+      "slug": "ta-ekpliktika-peiramata-metavivasis-skepsis-athina-londino-perroke-1932",
+      "title": "The astonishing experiments in thought transference from Athens to London and the medium of the “Perroquet” - 1932",
+      "author": "Pan. Pap. (Ethnikos Kiryx)",
+      "date": "1932-05-31",
+      "excerpt": "On a Thursday, at Mrs Lydi's house at the end of Acharnon Street, a journalist watches the telepathic experiments of the Greek Society for Psychical Research with London. He then thinks of the murderous night at the “Perroquet” theatre, and the medium Evangelia Delivoria, under hypnosis, recounts it to him scene by scene.",
+      "image": {
+        "src": "/images/efimerides/ta-ekpliktika-peiramata-metavivasis-skepsis-athina-londino-perroke-1932.webp",
+        "alt": "The headline “The astonishing experiments in thought transference from Athens to London” in Ethnikos Kiryx, 31 May 1932"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "FORWARD TO A NEW WORLD"
+        },
+        {
+          "type": "text",
+          "value": "THE ASTONISHING EXPERIMENTS IN THOUGHT TRANSFERENCE FROM ATHENS TO LONDON"
+        },
+        {
+          "type": "text",
+          "value": "THE MEDIUM WHO RECOUNTS THE EVENTS OF THE “PERROQUET”"
+        },
+        {
+          "type": "text",
+          "value": "How the mental transmission of images from Athens to London and back takes place. — The drawings that come to mind within 5 minutes. — How the bloody scenes of the “Perroquet” took place. — The experiments that amuse. — The medium who takes a gentleman for her mother, etc."
+        },
+        {
+          "type": "text",
+          "value": "AND SOME AMUSING EXPERIMENTS IN SUGGESTION. KISSES AND HAIR-PULLING."
+        },
+        {
+          "type": "text",
+          "value": "ATHENS, May. — The explanations of Mr Tanagras already published can serve as a kind of introduction to the understanding of psychical phenomena. And today we shall recount the experiments that took place recently at the house of Mrs Lydi, near the end of Acharnon Street, which she kindly lends to the Society for this purpose."
+        },
+        {
+          "type": "text",
+          "value": "At Mrs Lydi's house the members of the Society for Psychical Research gather every Thursday to carry out experiments in thought transference, suggestion and so on. And so, on Thursday afternoon, at the kind invitation of Mr Tanagras, we too found ourselves with the members of the Society in the place where the… mysteries are celebrated."
+        },
+        {
+          "type": "text",
+          "value": "First came the experiments in thought transference from Athens to London. It will seem unbelievable to you. Perhaps you will laugh: is it possible for thought to be transmitted in an instant from Athens to London and back? And yet it is. See how it is done."
+        },
+        {
+          "type": "text",
+          "value": "It has been agreed with the Society for Psychical Research of London that the members of the two telepathic groups should gather every Thursday at exactly 6 p.m. (4 London time) in certain halls. First comes the transmission from Athens to London. On a white screen are pinned the images or figures that are to be transmitted mentally. At exactly 6, those who make up the telepathic group serving as transmitter concentrate their gaze and their thought on the image for five minutes. During these five minutes no other thought must occupy the mind. At the same time, those who make up the telepathic group acting as receiver leave their thought — which likewise must not be occupied by anything else — free to receive the drawings transmitted in this way. Within the minds of the receivers a certain drawing begins to form."
+        },
+        {
+          "type": "text",
+          "value": "After these five minutes there is a five-minute interval, during which the members who received the image note it on a piece of paper. Then, in the same way, the second experiment takes place, this time however under suggestion: the mediums are hypnotised and, in this state of suggestion, receive the thought of the “transmitters”, which, when they wake, they likewise put on paper. At once the drawings, marked with the day on which the experiments took place, are sealed in an envelope and posted from London to Athens and from here to London, so that the comparison may be made."
+        },
+        {
+          "type": "text",
+          "value": "And this astounding experiment always succeeds. For — we saw it with our own eyes — after the five-minute interval those who make up the telepathic group draw more or less the same thing, with minimal differences in the details, according to each one's skill at drawing."
+        },
+        {
+          "type": "text",
+          "value": "How does this happen? A mystery!"
+        },
+        {
+          "type": "text",
+          "value": "Similar experiments, with exceptional success, took place in 1929 between Athens and Paris, in 1930 between Athens and Vienna, in 1931 between Athens and Warsaw, and now they are taking place between Athens and London."
+        },
+        {
+          "type": "text",
+          "value": "Thought transference at close quarters"
+        },
+        {
+          "type": "text",
+          "value": "After the above experiments had been carried out, Mr Tanagras said to us:"
+        },
+        {
+          "type": "text",
+          "value": "— If you want to be completely convinced of the ability of mediums to read inside your thought, recall some event of your life that left an impression on you, stand beside the medium, and you will see that she will recount it to you in the smallest details."
+        },
+        {
+          "type": "text",
+          "value": "It is true that we were somewhat distrustful. But, because only experiment dissolves all distrust, we accepted. Mr Tanagras then called Miss Evangelia Delivoria — one of the society's best mediums — and hypnotised her in perhaps less than one… second, simply by placing his hand on her forehead; and when she had closed her eyes and fallen into the deepest sleep, he said:"
+        },
+        {
+          "type": "text",
+          "value": "— Now you are free. Think of whatever you like."
+        },
+        {
+          "type": "text",
+          "value": "The undersigned, who has some connection with the bloody events of the “Perroquet” — not as the perpetrator, for heaven's sake — recalled those scenes. And Miss Delivoria, the medium, began, to the astonishment of the one listening to her, to recount more or less the following:"
+        },
+        {
+          "type": "text",
+          "value": "— A lot of people… They are shouting… But what is this place? A street… The people are shouting. “Ah!” They are dragging someone… The policemen are dragging him and taking him…"
+        },
+        {
+          "type": "text",
+          "value": "— Do you see me anywhere? asks the undersigned."
+        },
+        {
+          "type": "text",
+          "value": "— Yes… Yes… You are there too… Together with another man. A tall one. He seems very angry. You are going somewhere together… You are running with others. You are going up steps. This is a police station. They are taking someone up. He has blood on his face. Good heavens, he has killed someone! He has committed murder, and he is shouting that it was not he… You are inside too, together with the other man. Wait, let me tell you his name too, if I can…"
+        },
+        {
+          "type": "text",
+          "value": "And after a little difficulty, she also told the name of the friend who accompanied the undersigned."
+        },
+        {
+          "type": "text",
+          "value": "— What has the man they caught done?"
+        },
+        {
+          "type": "text",
+          "value": "The scene of the murder"
+        },
+        {
+          "type": "text",
+          "value": "— He has killed…"
+        },
+        {
+          "type": "text",
+          "value": "— Can you tell the place where he killed, a little while before?"
+        },
+        {
+          "type": "text",
+          "value": "— Yes… There are a lot of people… But what is this place? It is a theatre… Someone is on the stage and is speaking as if he were making a speech. He seems a comic. The other one is below with some others. Ah! These do not look like good people. They are saying something among themselves, as if they were swearing. Now one of them goes up on the stage. He says something to the other, the comic. He in turn answers him. He seems frightened. The other (that is, the murderer) takes something out of his pocket. It is a pistol. The comic falls to the floor. Then another man comes out and takes him… They go in somewhere together… (the door of the lavatory, through which Avlonitis escaped)"
+        },
+        {
+          "type": "text",
+          "value": "— Both of them?"
+        },
+        {
+          "type": "text",
+          "value": "— No, one. The other comes back again. He is holding something in his hand…"
+        },
+        {
+          "type": "text",
+          "value": "— What is it?"
+        },
+        {
+          "type": "text",
+          "value": "— It is a hammer. He throws it with force, but does not hit the other man. And that one shoots. The first falls to the floor. He is wounded…"
+        },
+        {
+          "type": "text",
+          "value": "— And then?"
+        },
+        {
+          "type": "text",
+          "value": "— Others go up… And they catch him… The people are leaving, frightened…"
+        },
+        {
+          "type": "text",
+          "value": "She also recounts some other details of the scenes. They are by now more than enough for us to be absolutely convinced and for our faith to become unshakeable. Mr Tanagras, placing his hands on her again, brings the medium back to… normal life. We ask Miss Delivoria:"
+        },
+        {
+          "type": "text",
+          "value": "— Do you remember what you told me?"
+        },
+        {
+          "type": "text",
+          "value": "— No."
+        },
+        {
+          "type": "text",
+          "value": "— Mediums remember nothing afterwards, explains Mr Tanagras. That is another mystery."
+        },
+        {
+          "type": "text",
+          "value": "He then hypnotises the other medium, Miss Averofeia Klotaki, who likewise recounts with astonishing clarity certain scenes that come alive in the memory of the questioner. Mr Tanagras tells us:"
+        },
+        {
+          "type": "text",
+          "value": "— The most astounding thing is that the mediums recount details that you have completely forgotten. I made an announcement on this at the Paris Congress."
+        },
+        {
+          "type": "heading",
+          "value": "The experiments in suggestion"
+        },
+        {
+          "type": "text",
+          "value": "Then come the experiments in suggestion. Miss Klotaki's little brother — five years old — was very ill. And before waking her, he suggested to her the idea that the undersigned is her little brother. As soon as she wakes, she turns and says to him:"
+        },
+        {
+          "type": "text",
+          "value": "— Hey, you! How did you get here? Did Mummy bring you?"
+        },
+        {
+          "type": "text",
+          "value": "— No, I came by myself."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras then suggests to her the idea that a gentleman among those present is her… mummy, and there follow many comic and amusing scenes, of which we mention a few: a most ardent kiss from Miss Klotaki to her supposed mummy, a hard tug at the ear of her supposed brother and, through a misunderstanding, a quarrel with hair-pulling with the other medium, Miss Delivoria. After a few more experiments the “séance” ends, to be repeated in a few days."
+        },
+        {
+          "type": "heading",
+          "value": "The profession of medium"
+        },
+        {
+          "type": "text",
+          "value": "Let it be noted that the profession of medium is very lucrative. The society's oldest medium, Miss Konstantia, has already acquired a house worth 500,000 drachmas, but the other young ladies too support their families. Whoever wishes to experiment goes to their house and makes experiments, which naturally and reasonably cost him a small sum, 100 drachmas, for example. The Society for Psychical Research undertakes free of charge the examination of anyone who considers himself endowed with these precious properties, and his training, if it is proved that these properties exist."
+        },
+        {
+          "type": "heading",
+          "value": "The distrust"
+        },
+        {
+          "type": "text",
+          "value": "It is true that great distrust prevails, not only among the general public but even in scientific circles. There are scientists — even University professors — who do not want so much as to experiment."
+        },
+        {
+          "type": "text",
+          "value": "But every new idea met with a similar reaction precisely from those who ought to have been its pioneers. And Mr Tanagras mentioned to us a characteristic example:"
+        },
+        {
+          "type": "text",
+          "value": "When, about forty years ago, Edison invented the phonograph, he sent an engineer of his to Paris to make trials at the French Academy. And the learned French professor Gouyot, as soon as he heard the machine reproduce a human voice, indignantly seized the engineer by the throat and shouted at him: “Get out, you scoundrel, who want to deceive the French Academy! Is it possible for a human voice to come out of a box? You are a ventriloquist and you are making fools of us.”"
+        },
+        {
+          "type": "text",
+          "value": "And yet it was possible. It was proved a little later. Everyone was convinced. Let us hope that they will soon be convinced also of the truth of telepathic phenomena, for which “a small trial is enough to convince you”, to use the established expression."
+        },
+        {
+          "type": "text",
+          "value": "PAN. PAP."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Ethnikos Kiryx",
+          "title": "Ethnikos Kiryx newspaper",
+          "year": "1932",
+          "date": "31.05.1932",
+          "page": "p. 3",
+          "details": "Correspondence from Athens, May 1932"
+        }
+      ],
+      "tags": [
+        "telepathy",
+        "thought transference",
+        "London",
+        "Evangelia Delivoria",
+        "Averofeia Klotaki",
+        "hypnosis",
+        "suggestion",
+        "Perroquet",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens (end of Acharnon Street)"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens (end of Acharnon Street)",
+      "lat": 38.0125,
+      "lng": 23.7317,
+      "seo": {
+        "metaTitle": "Athens–London telepathy experiments (1932) | haunted.gr",
+        "metaDescription": "Athens, 1932: images are sent by thought to the London psychical researchers, and a hypnotised medium retells the killing at the Perroquet theatre.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/peiramata/ta-ekpliktika-peiramata-metavivasis-skepsis-athina-londino-perroke-1932",
+        "keywords": [
+          "Athens London telepathy",
+          "thought transference experiments",
+          "Society for Psychical Research",
+          "Evangelia Delivoria",
+          "Perroquet theatre Athens",
+          "Angelos Tanagras"
+        ]
+      }
+    },
+    {
+      "id": 729,
+      "slug": "protofanes-peirama-enos-aftocheira-gia-tin-athanasia-tis-psychis-argyris-1933",
+      "title": "The unprecedented experiment of a Greek suicide on the immortality of the soul: Ioannis Argyris - 1933",
+      "author": "Correspondence from Athens (Ethnikos Kiryx)",
+      "date": "1933-01-10",
+      "excerpt": "A Greek of Alexandria, a member of the Greek Society for Psychical Research, writes to Tanagras that he will take his own life and that, if the dead can communicate, his soul will give a sign at Tanagras's house: five knocks or five flashes, four times at intervals of a quarter of an hour. Tanagras waits a week and describes the result.",
+      "image": {
+        "src": "/images/efimerides/protofanes-peirama-enos-aftocheira-gia-tin-athanasia-tis-psychis-argyris-1933.webp",
+        "alt": "The headline “The unprecedented experiment of a Greek suicide on the immortality of the soul” in Ethnikos Kiryx, 10 January 1933"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE UNKNOWN THINGS OF THE BEYOND"
+        },
+        {
+          "type": "text",
+          "value": "THE UNPRECEDENTED EXPERIMENT OF A GREEK SUICIDE ON THE IMMORTALITY OF THE SOUL"
+        },
+        {
+          "type": "text",
+          "value": "Do the dead communicate with the living? — What the spiritualists believe and what rigorous research proves. — The letter of a Greek of Alexandria to Mr Tanagras before he took his own life. — He made experiments after death!"
+        },
+        {
+          "type": "heading",
+          "value": "THE SOUL OF ARGYRIS AT THE HOUSE OF Mr TANAGRAS — WHAT MR TANAGRAS SAYS"
+        },
+        {
+          "type": "text",
+          "value": "ATHENS, 9 December. All ages and all peoples have been tormented by the problem of whether communication between the living and the dead is possible. The greater part of mankind believes in the immortality of the soul, is convinced that even after the death of the body the soul of man lives and exists. But how can this soul communicate with the living? And can it, indeed, communicate? A great problem!"
+        },
+        {
+          "type": "text",
+          "value": "Spiritualism and the spiritualists thought they had found the solution. They believe and preach that the souls of the dead can come to an understanding with us through the famous little tables, or through the mediums who write, or in other ways. But these things are disputed by the science of psychophysiology. It studies these phenomena and finds that they are all produced by suggestion, autosuggestion or telepathy. Psychophysiology does not confirm any purely spiritualist phenomenon; that is, it affirms that no transmission of the thought of the dead to the living can take place. This difference now divides the students of psychical phenomena into two great camps. The ones believe that the soul of the dead can communicate with the living, the others do not accept it. The former are the spiritualists, and the others the cool interpreters of natural phenomena."
+        },
+        {
+          "type": "heading",
+          "value": "The Greek of Egypt"
+        },
+        {
+          "type": "text",
+          "value": "This problem, which opens up the gulf, was one that a Greek of Egypt who took his own life recently decided to solve… This story is brand new and very curious."
+        },
+        {
+          "type": "text",
+          "value": "Until now many spiritualists have vaguely promised that as soon as they die they will hasten to give signs of life from the beyond. Some spiritualists believe that such signs have been given. But the positive students have nothing certain on this question. So this Greek of Egypt, whose name was Ioannis Argyris, hastened to solve the problem after his suicide…"
+        },
+        {
+          "type": "text",
+          "value": "But let us see the experiment of this noble altruist."
+        },
+        {
+          "type": "text",
+          "value": "Two years ago Mr Angelos Tanagras received at the offices of the Society for Psychical Research the visit of a middle-aged gentleman from Egypt. This gentleman was very presentable, was called Ioannis Argyris and was a brother of the Greek physician of Alexandria Mr Argyris. The visitor asked Mr Tanagras for detailed information about the latest advances of scientific research in psychical matters. Mr Tanagras mentioned to him many new observations and analysed for him some conclusions of the research into psychical phenomena. Argyris listened to everything with attention, and it appears that it made a lively impression on him. In fact he asked to be enrolled as a member of the Society for Psychical Research, and he too recounted various phenomena of telepathy that he had observed in himself. This shows that Argyris too had the properties of a medium."
+        },
+        {
+          "type": "text",
+          "value": "After this visit Argyris left for Alexandria, where he was settled. But from there too he did not cease to be a member of the Society for Psychical Research and to study psychical phenomena."
+        },
+        {
+          "type": "heading",
+          "value": "The tragic letter"
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras had almost forgotten that old visit of the expatriate Greek, when suddenly he received this letter from Alexandria:"
+        },
+        {
+          "type": "text",
+          "value": "“Dear Mr Tanagras,"
+        },
+        {
+          "type": "text",
+          "value": "For financial reasons I am obliged to put an end to my life today at 5 p.m., and I do this act with great composure. I shall post the present letter to you myself, so that no thought transference may take place, and you will receive it after 4–5 days."
+        },
+        {
+          "type": "text",
+          "value": "If nature permits communication with the dead, my soul will try after 2–3 days to communicate with your house, either in the form of sound, five knocks four times every 15 minutes, or in the form of light, five flashes four times every 15 minutes. If you or someone else of your household perceives nothing, then surely the spiritualists must change their opinion."
+        },
+        {
+          "type": "text",
+          "value": "After receipt of the present letter no communication counts, because perhaps the letter will already have been ‘impregnated’ psychically by me."
+        },
+        {
+          "type": "text",
+          "value": "With affection. Farewell!"
+        },
+        {
+          "type": "text",
+          "value": "IOANNIS ARGYRIS”"
+        },
+        {
+          "type": "text",
+          "value": "As soon as Mr Tanagras read this tragic but also composed letter, he was shaken. He thought of the suicide who had offered of his own accord to help the experiments of science. But Mr Tanagras also wanted to make sure that Ioannis Argyris had really taken his own life, because he might have repented of it."
+        },
+        {
+          "type": "text",
+          "value": "So Mr Tanagras hastened at once to look for Alexandrian newspapers. And he found them. Indeed, in the issue of the “Efimeris” of Alexandria of the day after the letter he found a long description of the suicide of his correspondent. The suicide had taken place at 6:45 p.m. on the day after the letter was sent, with a Browning revolver, in the Kom el-Dikka garden in Alexandria."
+        },
+        {
+          "type": "heading",
+          "value": "What Mr Tanagras says"
+        },
+        {
+          "type": "text",
+          "value": "And now let us see the result of the experiment. Did Ioannis Argyris give signs from the other life? Did he make the sound or the light signals at Mr Tanagras's house?"
+        },
+        {
+          "type": "text",
+          "value": "Here is what Mr Angelos Tanagras himself recounts to us:"
+        },
+        {
+          "type": "text",
+          "value": "— In the event that communication between the dead and the living were possible, Ioannis Argyris would have manifested his presence at my house in the way he mentioned in his letter, either by knocks or by light phenomena, every quarter of an hour… But we perceived nothing! My house was never at any time during this period left empty. I was there for the greater part of the day, from the morning of the day on which the suicide's letter was written until a week later; I was absent only in the morning hours and did not go out at all in the afternoon. In addition, I live together with my brother and my aunt, who rarely goes out, not to count the domestic staff. In the whole of this period, then, of the week that passed until the letter reached my hands, absolutely no phenomenon, neither of sound nor of light, was observed, either by me or by others. It must also be noted that the late Argyris, bearing in mind the claims of the spiritualists that the soul in the first hours or even days after death, especially that of suicides, is in a state of confusion or sinks into a brief, soothing sleep of oblivion, deliberately left a margin of 2–3 days for the manifestations, for which he was very suitable because of his intuitive properties, of which he had told me. And indeed, mediums are in general particularly suited, as we know, to the production of psychical phenomena."
+        },
+        {
+          "type": "text",
+          "value": "“I think therefore that the result of this experiment crushes the theory of the spiritualists as regards the dogma that communication with the dead is possible."
+        },
+        {
+          "type": "text",
+          "value": "The conclusion"
+        },
+        {
+          "type": "text",
+          "value": "But to this Mr Tanagras added for us:"
+        },
+        {
+          "type": "text",
+          "value": "— We must observe that scientific research is pulling down a beautiful world, such as the spiritualist one, but by this it merely rejects the possibility of communication of the dead with the living. It has, however, absolutely no evidence to put forward against the eventuality of some possible immortality."
+        },
+        {
+          "type": "text",
+          "value": "“The study of psychical phenomena at the moment of death, the psychometric experiments and the phenomena in the places where crimes were committed open up entirely unforeseen paths, of which we cannot foresee where they will lead us towards the solution of the great problem…”"
+        },
+        {
+          "type": "text",
+          "value": "Accordingly, the experiment of the noble suicide of Alexandria does not confirm the communication of the soul of the dead with the living, but this has no bearing on the idea of the existence of the soul."
+        },
+        {
+          "type": "text",
+          "value": "What, however, particularly deserves to be stressed is the strength of soul of the unhappy idealist who, when for other, unrelated reasons he had taken the decision to end his life, wished to help science in the solution of a great problem and offered for experimentation his very soul!…"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Ethnikos Kiryx",
+          "title": "Ethnikos Kiryx newspaper",
+          "year": "1933",
+          "date": "10.01.1933",
+          "page": "p. 3",
+          "details": "Correspondence from Athens, 9 December 1932"
+        }
+      ],
+      "tags": [
+        "Ioannis Argyris",
+        "suicide",
+        "communication with the dead",
+        "immortality of the soul",
+        "spiritualism",
+        "Alexandria",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Ioannis Argyris and the afterlife experiment (1933) | haunted.gr",
+        "metaDescription": "1933: a Greek of Alexandria promises Tanagras a sign from beyond the grave, five knocks or five flashes. What Tanagras observed over the week.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/peiramata/protofanes-peirama-enos-aftocheira-gia-tin-athanasia-tis-psychis-argyris-1933",
+        "keywords": [
+          "afterlife experiment",
+          "communication with the dead",
+          "Ioannis Argyris",
+          "survival after death",
+          "spiritualism Greece",
+          "Angelos Tanagras"
+        ]
+      }
+    },
+    {
+      "id": 730,
+      "slug": "metavivasi-mousikis-me-tilaisthisi-athina-tyvingi-1933",
+      "title": "The transmission of music by telaesthesia: the Athens–Tübingen experiments - 1933",
+      "author": "The Reporter (Theatis)",
+      "date": "1933-01-14",
+      "excerpt": "The Greek Society for Psychical Research no longer sends only figures: in a dark room the Athens group “sings mentally” a song, and in Tübingen, Germany, the receiving group tries to write down its notes. In one experiment someone in Tübingen wrote beneath the manuscript: “Music by Schumann”.",
+      "image": {
+        "src": "/images/efimerides/metavivasi-mousikis-me-tilaisthisi-athina-tyvingi-1933.webp",
+        "alt": "The page “The transmission of music by telaesthesia” in Theatis, 14 January 1933, with a photograph of the Athens group"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "IN THE WORLD OF “SUPERMATERIAL” PHENOMENA"
+        },
+        {
+          "type": "text",
+          "value": "THE TRANSMISSION OF MUSIC BY TELAESTHESIA"
+        },
+        {
+          "type": "text",
+          "value": "The latest astounding experiments of Mr Tanagras. — Musical sounds caught in the air."
+        },
+        {
+          "type": "text",
+          "value": "Have you ever imagined that a person who is in Athens could catch, at a given moment, the song that another person is thinking of mentally at exactly the same moment, at a distance of hundreds of kilometres, as in Tübingen in Germany, or the reverse? And not only this, but also that he could at the same time record this song in musical notes, without the mediation of any material means, but simply thanks to a higher form of telepathy or telaesthesia, as is the scientific term for this immaterial communication? This is what the new experiments of the Society for Psychical Research of Athens come to reveal to us."
+        },
+        {
+          "type": "text",
+          "value": "It is no longer a matter of the experiments in transmitting images or figures from a distance. In those there is the material means, the image, the drawing or the representation, and the transmission takes place thanks to it. But in the experiments of which we are going to speak to you there is nothing of all this. There is only a powerful fixing of thought, and that is all. Their mechanism, however, which is not at all complicated, we shall try to explain to you."
+        },
+        {
+          "type": "heading",
+          "value": "HOW THE EXPERIMENTS ARE CARRIED OUT"
+        },
+        {
+          "type": "text",
+          "value": "Imagine an enclosed space, dark and protected as far as possible from the noises of the street. In this space the transmitting group gathers, consisting of 4–5 or even more persons. This gathering takes place at a certain hour, which corresponds to the hour at which another group, the receiving group, gathers at a distance of many kilometres — the experiments of which we are telling you took place between Athens and Tübingen — likewise in an enclosed and dark space."
+        },
+        {
+          "type": "text",
+          "value": "“To gather”, in the language of the psychical sciences, has another meaning too besides the usual one, that is, the assembling of many people around a certain point. It also has the sense of mental recollection, which is indispensable for every psychical experiment."
+        },
+        {
+          "type": "text",
+          "value": "What follows the gathering is very simple. The transmitting group thinks of — sings mentally, if you like — a song, a tune, and the only thing it takes care of is to keep its attention concentrated on this song and on it alone. The members of the receiving group do the same. With a pencil in one hand and a piece of paper in the other, they try to catch the notes of this song, which they do not know in advance, because the only thing they know is that some tune is being “transmitted” to them at that moment from a certain place."
+        },
+        {
+          "type": "text",
+          "value": "The telaesthesia they have — they may even have none at all — they then record on the paper, as fully as they can. These papers are then sealed in an envelope, awaiting the envelope sent at the same moment by the transmitting group, which contains the song with which the experiment was made. The comparison of the contents of the two envelopes proves whether the reception was faithful or not."
+        },
+        {
+          "type": "text",
+          "value": "THEY WRITE “BLINDLY”"
+        },
+        {
+          "type": "text",
+          "value": "Absolute fidelity is of course not achieved or, to be more precise, has not been achieved up to now. These are, after all, as we told you, trial experiments, from which it would be unreasonable to expect absolute accuracy and perfection."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras, whom we visited at the offices of the Society for Psychical Research on Aristotelous Street, told us on this subject:"
+        },
+        {
+          "type": "text",
+          "value": "— We are experimenting. This word tells you enough: that we do not yet know either the manner or the conditions in which we must make our experiments. We made one trial. And this trial was something more than successful."
+        },
+        {
+          "type": "text",
+          "value": "“We repeated this trial, and we ourselves were left astounded at the results it presented to us each time. Every new experiment is also a new lesson for us. Only in this way shall we be able to reach the absolute perfection we are pursuing."
+        },
+        {
+          "type": "text",
+          "value": "What is still missing from the notes of the receiving group is continuity of rendering. That is, while each member “takes” a certain part of the song, none seems able to take it from beginning to end. But the astonishing thing is this: that from all these incomplete notes the whole song can then be pieced together, always with some gaps, but not very important ones."
+        },
+        {
+          "type": "text",
+          "value": "A very serious drawback for these experiments is that they take place in a dark space. The members of the receiving group therefore write “blindly”, and so it happens that one note falls on top of another or even comes before it, which, as you understand, greatly harms the reception. But all these drawbacks will be corrected with time and the progress of the experiments."
+        },
+        {
+          "type": "heading",
+          "value": "TRANSMISSION BY GRAPHIC REPRESENTATIONS"
+        },
+        {
+          "type": "text",
+          "value": "Besides the mental transmission of music, the Society for Psychical Research of Athens also made interesting experiments in the transmission of music by means of graphic representations, which had much greater success than the first."
+        },
+        {
+          "type": "text",
+          "value": "This transmission does not differ from the transmission of images or figures, but it is of course much more difficult. A geometrical figure or the graphic representation of an animal, a bird or a flower consists of lines that are relatively very simple, if one compares them with a musical representation, even the most elementary."
+        },
+        {
+          "type": "text",
+          "value": "Whatever is done for the mental transmission of music is also done for its transmission by graphic representation. The two groups — the transmitting group and the receiving group — again gather at a certain hour, in the same enclosed and dark space. In front of the transmitting group there is a curtain, a kind of cinema screen, on which is pinned the piece of music that is to be transmitted. This piece is lit by a small projector at the back of the room."
+        },
+        {
+          "type": "text",
+          "value": "At the appointed hour, all the members of the group fix their gaze on this manuscript and begin to read its music. This lasts about five minutes, during which the members of the receiving group have concentrated all their attention in order to be able to catch the same music. The results are then compared, as we explained to you."
+        },
+        {
+          "type": "text",
+          "value": "In one recent experiment made by Mr Tanagras, the Athens group transmitted the beginning of a little song by Schumann. In Tübingen this piece was received so well that one of the members of the receiving group noted beneath the manuscript in question the words: “Music by Schumann”."
+        },
+        {
+          "type": "text",
+          "value": "The Athens group includes three mediums of the first magnitude, as Mr Tanagras tells us: Miss Kleio Georgiou (an electrokinetic medium), Miss Evangelia Delivoria and Mrs Konstantia Nikolaidou. The other members of the group, apart from Mr Tanagras, are Mrs Kissa and Mrs Lydi and Miss Eleni Zakynthinou and Miss Kana."
+        },
+        {
+          "type": "heading",
+          "value": "THE REPORTER"
+        },
+        {
+          "type": "text",
+          "value": "Captions: The Athens group. From left to right: Miss Megareos, Mrs Kissa, Miss Kleio Georgiou, Mrs Lydi, Mr Tanagras, Mrs Konstantia Nikolaidou, Miss Delivoria, Miss Chalkiadaki, Miss Gana and Miss Eleni Zakynthinou. — A music drawing: above, as it was sent; below, as it was received. — Drawings sent from Athens, and how they were received in Tübingen by the receiving group."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Theatis",
+          "title": "Theatis newspaper",
+          "year": "1933",
+          "date": "14.01.1933",
+          "page": "p. 5",
+          "details": "With a photograph of the Athens group and drawings sent and received"
+        }
+      ],
+      "tags": [
+        "telepathy",
+        "telaesthesia",
+        "music",
+        "Tübingen",
+        "Schumann",
+        "Kleio Georgiou",
+        "Evangelia Delivoria",
+        "Konstantia Nikolaidou",
+        "Eleni Zakynthinou",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9842,
+      "lng": 23.7283,
+      "seo": {
+        "metaTitle": "Music sent by telepathy, Athens–Tübingen (1933) | haunted.gr",
+        "metaDescription": "1933: a group in Athens thinks of a song and another in Tübingen writes down its notes. One receiver even notes “Music by Schumann”.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/peiramata/metavivasi-mousikis-me-tilaisthisi-athina-tyvingi-1933",
+        "keywords": [
+          "music telepathy",
+          "telaesthesia",
+          "Athens Tübingen experiment",
+          "Schumann telepathy",
+          "Kleio Georgiou",
+          "Greek Society for Psychical Research"
+        ]
+      }
+    },
+    {
+      "id": 735,
+      "slug": "metavivasi-schimaton-me-tilepatheia-athina-vienni-1937",
+      "title": "The transmission of figures by telepathy: the Athens–Vienna experiments - 1937",
+      "author": "Ellinikon Mellon",
+      "date": "1937-01-13",
+      "excerpt": "The Greek telepathic group — Konstantia, Eleni Zakynthinou, Kikidou, Pavlatou, I. Nikolaidis and Kleio Georgiou — sends to Vienna a teapot and the likeness of an evzone, and in turn receives figures from the group of Professor Karl Bitt, in which the captain and medium Rudolf Gross also takes part.",
+      "image": {
+        "src": "/images/efimerides/metavivasi-schimaton-me-tilepatheia-athina-vienni-1937.webp",
+        "alt": "The article “The transmission of figures by telepathy” in Ellinikon Mellon, 13 January 1937, with a photograph of a medium under hypnosis and drawings sent and received"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "PSYCHICAL RESEARCH"
+        },
+        {
+          "type": "text",
+          "value": "THE TRANSMISSION OF FIGURES BY TELEPATHY"
+        },
+        {
+          "type": "text",
+          "value": "YESTERDAY'S EXPERIMENTS BETWEEN ATHENS AND VIENNA — THE WORK OF THE MEDIUMS"
+        },
+        {
+          "type": "text",
+          "value": "Is communication over great distances possible, then, without the use of mechanical means and solely by the exceptional abilities that certain persons present? Certainly yes. And one need only follow the experiments that take place under the direct supervision of the president of the Society for Psychical Research, Mr A. Tanagras, to be convinced of the astounding results the Greek Society for Psychical Research has achieved in this field."
+        },
+        {
+          "type": "text",
+          "value": "These experiments have been taking place since 1928, with ever better results, so that today they have reached the point where the objects transmitted are received with accuracy."
+        },
+        {
+          "type": "text",
+          "value": "Only yesterday the Greek group, which consists of the intuitive mediums Konstantia, El. Zakynthinou, Kikidou, Pavlatou, I. Nikolaidis and the amateur Miss Georgiou, carried out a series of experiments in thought transference with the telepathic group of the Vienna Society, which is headed by the University professor Karl Bitt. Such importance, be it noted, do foreigners attach to these experiments that in the Vienna Society there also takes part the world-famous medium, the captain of the Austrian army Mr Rudolf Gross."
+        },
+        {
+          "type": "text",
+          "value": "But how are the experiments in thought transference carried out? In the Society's special hall, in front of a white screen, exactly like those on which cinema films are projected, the mediums sit in a row. At the centre of the screen is placed the object or the figure that is to be transmitted, if the group is to be used as transmitter. The mediums are then hypnotised and are given the command to look exclusively and only at the object or the figure being transmitted."
+        },
+        {
+          "type": "text",
+          "value": "At the same hour, which of course has been precisely fixed in advance between the two groups, the members of the group that are being used as receivers, they too in a hypnotic state, with a pencil in their hands, try to catch the object or the figure being transmitted. The better the mediums, the more the figures transmitted and those received resemble one another."
+        },
+        {
+          "type": "text",
+          "value": "The Greek group, at yesterday's sitting, was used both as transmitter and as receiver. It sent a teapot and then the likeness of an evzone, and after a few minutes of rest the mediums received the transmission of various objects from the members of the Society that was sitting in Vienna."
+        },
+        {
+          "type": "text",
+          "value": "Both the objects transmitted at each sitting and those received, together with relevant observations, are exchanged, and the results are subjected to criticism, which is made known to all the Societies for Psychical Research in the world. It must be noted that the Society for Psychical Research, under the constant supervision of its founder Mr A. Tanagras, has with these experiments succeeded in establishing itself abroad and in being considered a Society of international standing."
+        },
+        {
+          "type": "text",
+          "value": "Captions: From yesterday's experiments of the Society for Psychical Research. The medium Mrs Skarlatou in a hypnotic state and the screen on which the figures are projected. — The figures transmitted and those received."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Ellinikon Mellon",
+          "title": "Ellinikon Mellon newspaper",
+          "year": "1937",
+          "date": "13.01.1937",
+          "page": "p. 3",
+          "details": "Column “Psychical research”, with a photograph and drawings"
+        }
+      ],
+      "tags": [
+        "telepathy",
+        "transmission of figures",
+        "Vienna",
+        "Elpida Pavlatou",
+        "Eleni Zakynthinou",
+        "Konstantia Nikolaidou",
+        "Kleio Georgiou",
+        "Rudolf Gross",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9925,
+      "lng": 23.7265,
+      "seo": {
+        "metaTitle": "Athens–Vienna telepathy experiments (1937) | haunted.gr",
+        "metaDescription": "1937: Greek mediums send a teapot and an evzone to Vienna by telepathy, in the experiments of the Greek Society for Psychical Research.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/peiramata/metavivasi-schimaton-me-tilepatheia-athina-vienni-1937",
+        "keywords": [
+          "Athens Vienna telepathy",
+          "long-distance telepathy",
+          "telepathy drawings",
+          "Greek mediums",
+          "Angelos Tanagras",
+          "Greek Society for Psychical Research"
+        ]
+      }
+    },
+    {
+      "id": 740,
+      "slug": "ta-anatrichiastika-peiramata-methypnotikis-ypovolis-scholi-ypastynomon-1948",
+      "title": "The hair-raising experiments in post-hypnotic suggestion: Tanagras's lessons at the School of Police Lieutenants - 1948",
+      "author": "Pavlos Krinaios (I Vradyni)",
+      "date": "1948-12-06",
+      "excerpt": "The 102 students of the School of Police Lieutenants attend lessons by Angelos Tanagras on psychical phenomena: telekinetic “hauntings” at Missolonghi, Monastiraki in Akarnania and Exanti in Crete, Konstantia who under hypnotic suggestion “murders” two policemen, Dafni who refuses to swear falsely, and the Anastenarides.",
+      "image": {
+        "src": "/images/efimerides/ta-anatrichiastika-peiramata-methypnotikis-ypovolis-scholi-ypastynomon-1948.webp",
+        "alt": "The article “The hair-raising experiments in post-hypnotic suggestion for the commission of crimes” in I Vradyni, 6 December 1948, with photographs of the mediums Konstantia and Dafni"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE UNEXPLORED WORLD OF THE SOUL"
+        },
+        {
+          "type": "text",
+          "value": "THE HAIR-RAISING EXPERIMENTS IN POST-HYPNOTIC SUGGESTION FOR THE COMMISSION OF CRIMES"
+        },
+        {
+          "type": "heading",
+          "value": "(A MEDIUM “MURDERS” TWO POLICEMEN WITH PISTOL AND KNIFE!)"
+        },
+        {
+          "type": "text",
+          "value": "THE TELEKINETIC PHENOMENA AND THE “ANASTENARIDES” — LESSONS BY Mr ANGELOS TANAGRAS AT THE SCHOOL OF POLICE LIEUTENANTS"
+        },
+        {
+          "type": "text",
+          "value": "On the initiative of the director of the School of Police Lieutenants, Mr Theofanidis, its 102 students have over the last two months attended lessons on coordinating their police duties and actions in relation to the manifestations of psychical phenomena. These lessons — lectures with lantern slides and experiments with the most powerful mediums — were taught by the president of the Society for Psychical Research, Mr Angelos Tanagras, in the Society's large hall at 67 Aristotelous Street. The last lesson of Mr Tanagras, on telekinetic phenomena, hypnotic suggestion for the commission of crime and so on, and the history of the inexplicable phenomenon of the legendary Anastenarides of Serres, Drama and so on, was of exceptional and thrilling interest."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras, explaining the significance of telekinetic phenomena, made clear that it is often likely for policemen to fall victim to misunderstandings or mistaken conclusions in phenomena and manifestations that belong to the domain of psychical research. He thus mentioned the telekinetic phenomena of Missolonghi, of Monastiraki in Akarnania, of Exanti in Crete and of Thasos, which upset the inhabitants of these districts and the police, who were not in a position to focus their actions and find the solution of the mystery."
+        },
+        {
+          "type": "text",
+          "value": "In a coffee house of Missolonghi, years ago, the glasses and the trays travelled… through the air, the window panes broke and the coat racks fell with a crash. The coffee-house keeper suspected his rival colleague and declared war on him! Sad incidents were in prospect, and the police intended to arrest innocent people. Mr Tanagras visited Missolonghi and ascertained that the sole cause of the disturbance was the boy, the “apprentice” of the coffee house, who was endowed with exceptional telekinetic properties. That is, at the moment of his psychic agitation, because of the bad treatment and the… thrashing by his master, the boy unconsciously let his “psychoradioactive” abilities manifest themselves (a kind of intense psychic radiation), which were converted into material force: they moved the utensils, broke glasses and window panes. When the boy was away, the phenomena stopped; and when he was dismissed from this coffee house and worked in another, the mysterious manifestations were repeated in the new shop."
+        },
+        {
+          "type": "text",
+          "value": "At Monastiraki in Akarnania the dowries of four sisters were being destroyed. That is, their clothes (silk nightgowns, embroidered linen and so on) displayed circular cuts or star-shaped holes, very regularly designed and masterfully executed. Scientific research ascertained that the sole cause of this inexplicable destructive mania was the girls' miserly mother, who was endowed with marvellous telekinetic properties."
+        },
+        {
+          "type": "text",
+          "value": "At Exanti in Crete the great storage jars of the landowner D. were breaking in a mysterious way and his oil was being spilled. The cause here too was the landowner's… telekinetic son; when he was sent away, the damage stopped as if by magic. Consequently, malicious damage does not always have as its cause the criminal or destructive disposition of families or individuals. It may have as its source and starting point telekinetic phenomena, whose protagonists are persons with congenital marks of degeneration or hysterical types of both sexes (with unequal pupils, toothless from birth, with sexual perversions or erotic deprivation and so on)."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras then subjected the Society's mediums, unique in their power, Konstantia and Dafni, to experiments in hypnotic suggestion for the commission of crime. Having hypnotised Konstantia, he suggested to her the idea that one of the policemen had injured and harmed her family in many ways and that for this she had to murder him with the pistol he showed her. The medium, in the paradoxical and metaphysical state of post-hypnosis, in a psychic climate of revenge, rage and hatred, rose with threatening intent and attacked her adversary!"
+        },
+        {
+          "type": "text",
+          "value": "— “Villain”, she cried, “villain, who destroyed my family, you must die and you shall die by my own hand!”"
+        },
+        {
+          "type": "text",
+          "value": "With lightning speed, her eyeballs rolled back, she fired six times — as many as were the hypothetical bullets of her weapon — at the policeman."
+        },
+        {
+          "type": "text",
+          "value": "After the… crime she fell into psychic prostration, whereupon Mr Tanagras intervened and woke her. Next the professor suggested to her that she commit a new crime, against another policeman: to murder him with a knife and at the same time take his wallet, and finally to insist and claim that the crime had been committed by her husband. This scene was exceptionally dramatic and hair-raising. Konstantia, frantic and grinding her teeth with uncontrollable hatred, plunged her… paper knife repeatedly into the policeman's breast up to the hilt! After the hypothetical death of her victim, she took his wallet and hid it in her bosom."
+        },
+        {
+          "type": "text",
+          "value": "The deputy commander Mr Dimopoulos began to interrogate her: “Who killed the man? Who stole his wallet? Speak, come on, speak! Because hard labour awaits you!” Konstantia, in accordance with the suggestion, categorically denied that she had committed the double crime, murder with robbery."
+        },
+        {
+          "type": "text",
+          "value": "“My husband, my husband killed him”, she wailed. “Not I, not I… Let me go…” she pleaded, crushed and ready to burst into sobs."
+        },
+        {
+          "type": "text",
+          "value": "Konstantia denied it to the end, and the likeable policeman had to use all his strength to take the hypothetical wallet from her. Exhausted and worn out by the anguish, the terror and the feverish agony, she collapsed, to be woken by the intervention of her hypnotist. Naturally, she remembered absolutely nothing of her two ordeals."
+        },
+        {
+          "type": "text",
+          "value": "Then Dafni was subjected to hypnotic suggestion of perjury, false accusation and the signing of a promissory note. In spite of all the efforts of the hypnotic suggestion, it did not prove possible for her to swear on the Gospel that one of the policemen had taken and hidden the handbag of her colleague Konstantia."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras explained that suggestion, when it is contrary to the medium's deep religious convictions, modesty, moral family traditions and so on, has no effect, as in the case of Dafni with the perjury. That is, the medium continues, within her ecstatic post-hypnotic state, to keep intact in her conscience her moral principles and her religious convictions. If, for example, it is suggested to a moral girl who is a medium that she undress or do something contrary to morality, she will not obey, nor will the secret world of her subconscious break down the door of the “Conscience” in order to manifest itself. The “psychic sediment”, according to Freud, will remain hermetically sealed. Suggestion succeeds absolutely when the acts to which the medium is subjected do not come into conflict with her moral world or her psychic condition."
+        },
+        {
+          "type": "text",
+          "value": "Dafni, for example, after pressure signed the promissory note and took a bundle of blank papers from Mr Dimopoulos, under the impression that they were banknotes! And when it was suggested to her that they were scraps of useless paper, she sprang like a tigress to take back her signature."
+        },
+        {
+          "type": "text",
+          "value": "“Consequently”, Mr Tanagras made clear, “the commission of a crime following suggestion is possible, and this fact must be given proper attention by policemen.”"
+        },
+        {
+          "type": "text",
+          "value": "Finally there were lantern slides of the astounding phenomena of the Indian yogis and of the Greek Anastenarides of Agia Eleni in Serres, of Mavrolefki in Drama and of Langadas."
+        },
+        {
+          "type": "text",
+          "value": "The Indian ascetics and those who are psychically gifted, by the imposition of a gigantic will and the victory of the spirit over the flesh, walk barefoot on fire without suffering absolutely any wound or burn. The feet of these initiates, who are in an ecstatic, hysterical and dreamlike state at the moment they walk on the fire, remain cool after they come out of the flaming furnace."
+        },
+        {
+          "type": "text",
+          "value": "Our own Anastenarides, the old Paulicians, who believed only in the epistles of the Apostle Paul — hence their name —, were settled by the Byzantine emperors in Northern Thrace and Macedonia and were supported in many ways so as to preserve their mystical ceremony, which was perpetuated from the Orphic and the Eleusinian Mysteries. The Anastenarides, who hold the icon of the Apostle Paul or of the Mother of God, when they walk in ecstasy on the fire, cry out in a frantic and hysterical state: “I… i… ach… ach… ach!”, which is nothing but the cry, corrupted over the centuries, of the ancient initiates of the Orphic mysteries: “Iacche! Iacche!”"
+        },
+        {
+          "type": "text",
+          "value": "The relevant experiments that Mr Tanagras followed at Agia Eleni and Mavrolefki had astounding success, and he himself took photographs of them, precious acquisitions of the Society for Psychical Research. The only Greek who walked on a vast fire, like the yogis of the Indies, was Iraklis Chatzakos from Voies in Laconia, who in Johannesburg in 1932 astounded the scientists and thousands of spectators with this incredible and unique power of his."
+        },
+        {
+          "type": "text",
+          "value": "PAVLOS KRINAIOS"
+        },
+        {
+          "type": "text",
+          "value": "Photograph caption: Left: The famous medium of the Society for Psychical Research Konstantia, who took part in the astounding experiments in hypnotic suggestion for the commission of crime before the students of the School of Police Lieutenants. Right: The other, equally powerful medium of the Society, Dafni, in a post-hypnotic state, as caught by the lens of “I Vradyni” at the moment she is being pressed by the deputy director of the School of Police Lieutenants, Mr Dimopoulos, to sign the promissory note."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
+          "year": "1948",
+          "date": "06.12.1948",
+          "page": "pp. 3–4",
+          "details": "Continued on page 4 under the title “By suggestion”"
+        }
+      ],
+      "tags": [
+        "hypnotism",
+        "post-hypnotic suggestion",
+        "School of Police Lieutenants",
+        "telekinesis",
+        "Konstantia",
+        "Dafni",
+        "Anastenarides",
+        "Anastenaria",
+        "Missolonghi",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens (67 Aristotelous Street)"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens (67 Aristotelous Street)",
+      "lat": 37.9925,
+      "lng": 23.7265,
+      "seo": {
+        "metaTitle": "Hypnosis and crime: Tanagras teaches police (1948) | haunted.gr",
+        "metaDescription": "Athens, 1948: Tanagras teaches police about poltergeists, hypnotic crime and the fire-walking Anastenaria, as a medium “murders” two officers.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/peiramata/ta-anatrichiastika-peiramata-methypnotikis-ypovolis-scholi-ypastynomon-1948",
+        "keywords": [
+          "hypnosis and crime",
+          "post-hypnotic suggestion",
+          "Anastenaria fire walking",
+          "Greek poltergeist",
+          "Missolonghi poltergeist",
+          "Angelos Tanagras",
+          "police hypnosis"
+        ]
+      }
     }
   ],
   "seo": {
-    "metaTitle": "Experiments | Εταιρεία Ψυχικών Ερευνών | haunted.gr",
-    "metaDescription": "Συλλογή 1 αρχειακών τεκμηρίων για Experiments από την Εταιρεία Ψυχικών Ερευνών.",
+    "metaTitle": "Experiments | Greek Society for Psychical Research | haunted.gr",
+    "metaDescription": "Newspaper reports on the telepathy and telekinesis experiments of the Greek Society for Psychical Research.",
     "canonical": "https://haunted.gr/etaireia-psychikon-ereynon/peiramata",
     "keywords": [
       "Experiments",
-      "Εταιρεία Ψυχικών Ερευνών",
-      "Ψυχικά Φαινόμενα",
-      "Ελλάδα",
-      "Κολοκυνθού",
-      "Αθήνα"
+      "Greek Society for Psychical Research",
+      "Psychical phenomena",
+      "Greece",
+      "Kolokynthou",
+      "Athens"
     ],
     "structuredData": {
       "@context": "https://schema.org",

@@ -2,6 +2,8 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+import { useLocale } from "@/components/ui/locale-link";
+import { localizePath, type Locale } from "@/lib/locale";
 import type { MapArticle } from "@/lib/maps";
 import "leaflet/dist/leaflet.css";
 import type { DivIcon, LatLngBoundsExpression, Map as LeafletMap, MapOptions } from "leaflet";
@@ -104,10 +106,17 @@ function clusterIcon(L: typeof import("leaflet"), count: number): DivIcon {
   });
 }
 
-function popupHtml(article: MapArticle) {
+function recordHref(article: MapArticle, locale: Locale) {
+  return localizePath(
+    `/${escapeHtml(article.categoryKey)}/${escapeHtml(article.subcategorySlug)}/${escapeHtml(article.slug)}`,
+    locale,
+  );
+}
+
+function popupHtml(article: MapArticle, locale: Locale) {
   const title = escapeHtml(article.title);
   const category = escapeHtml(article.subcategoryLabel || article.categoryLabel);
-  const href = `/${escapeHtml(article.categoryKey)}/${escapeHtml(article.subcategorySlug)}/${escapeHtml(article.slug)}`;
+  const href = recordHref(article, locale);
   const year = article.date?.match(/(1[5-9]\d{2}|20[0-2]\d)/)?.[1];
   const meta = [category, year].filter(Boolean).join(" · ");
   const image = article.imageSrc
@@ -120,16 +129,17 @@ function popupHtml(article: MapArticle) {
         <span class="map-popup-meta">${meta}</span>
         <span class="map-popup-title">${title}</span>
       </span>
-      <a class="map-popup-link" href="${href}">Δείτε το τεκμήριο &rarr;</a>
+      <a class="map-popup-link" href="${href}">${locale === "en" ? "View the record" : "Δείτε το τεκμήριο"} &rarr;</a>
     </span>`;
 }
 
 /** A stack of records sharing one spot — the popup becomes a short index. */
-function stackPopupHtml(articles: MapArticle[]) {
+function stackPopupHtml(articles: MapArticle[], locale: Locale) {
+  const en = locale === "en";
   const rows = articles
     .slice(0, 8)
     .map((article) => {
-      const href = `/${escapeHtml(article.categoryKey)}/${escapeHtml(article.subcategorySlug)}/${escapeHtml(article.slug)}`;
+      const href = recordHref(article, locale);
       const year = article.date?.match(/(1[5-9]\d{2}|20[0-2]\d)/)?.[1] ?? "";
       return `<a class="map-stack__row" href="${href}">
           <span class="map-stack__year">${escapeHtml(year)}</span>
@@ -139,16 +149,18 @@ function stackPopupHtml(articles: MapArticle[]) {
     .join("");
   const more =
     articles.length > 8
-      ? `<span class="map-stack__more">+${articles.length - 8} ακόμη — κάντε zoom</span>`
+      ? `<span class="map-stack__more">+${articles.length - 8} ${en ? "more: zoom in" : "ακόμη — κάντε zoom"}</span>`
       : "";
 
   return `<span class="map-stack">
-      <span class="map-stack__head">${articles.length} τεκμήρια σε αυτό το σημείο</span>
+      <span class="map-stack__head">${articles.length} ${en ? "records at this spot" : "τεκμήρια σε αυτό το σημείο"}</span>
       ${rows}${more}
     </span>`;
 }
 
 export function GreeceMap({ articles, focused }: GreeceMapProps) {
+  const locale = useLocale();
+  const en = locale === "en";
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<LeafletMap | null>(null);
   const layerRef = useRef<import("leaflet").LayerGroup | null>(null);
@@ -261,11 +273,11 @@ export function GreeceMap({ articles, focused }: GreeceMapProps) {
           icon: count === 1 ? single : clusterIcon(L, count),
           riseOnHover: true,
           keyboard: true,
-          title: count === 1 ? cluster.articles[0].title : `${count} τεκμήρια`,
+          title: count === 1 ? cluster.articles[0].title : `${count} ${en ? "records" : "τεκμήρια"}`,
         });
 
         if (count === 1) {
-          marker.bindPopup(popupHtml(cluster.articles[0]), {
+          marker.bindPopup(popupHtml(cluster.articles[0], locale), {
             closeButton: false,
             className: "map-popup",
             autoPanPadding: [56, 56],
@@ -278,7 +290,7 @@ export function GreeceMap({ articles, focused }: GreeceMapProps) {
           if (spread.size === 1 || map.getZoom() >= 13) {
             // Genuinely the same place — zooming further will never separate
             // them, so show the stack as a short index instead.
-            marker.bindPopup(stackPopupHtml(cluster.articles), {
+            marker.bindPopup(stackPopupHtml(cluster.articles, locale), {
               closeButton: true,
               className: "map-popup map-popup--stack",
               autoPanPadding: [56, 56],
@@ -308,7 +320,7 @@ export function GreeceMap({ articles, focused }: GreeceMapProps) {
       layerRef.current?.remove();
       layerRef.current = null;
     };
-  }, [leaflet, ready, articles]);
+  }, [leaflet, ready, articles, locale, en]);
 
   // ── Re-frame when the filtered set changes ──────────────────────────────
   useEffect(() => {
@@ -326,13 +338,13 @@ export function GreeceMap({ articles, focused }: GreeceMapProps) {
     const popup = leaflet
       .popup({ closeButton: false, className: "map-popup", autoPanPadding: [56, 56], maxWidth: 260 })
       .setLatLng(target)
-      .setContent(popupHtml(focused));
+      .setContent(popupHtml(focused, locale));
     const show = () => popup.openOn(map);
     map.once("moveend", show);
     return () => {
       map.off("moveend", show);
     };
-  }, [focused, leaflet, ready]);
+  }, [focused, leaflet, ready, locale]);
 
   useEffect(
     () => () => {
@@ -365,13 +377,13 @@ export function GreeceMap({ articles, focused }: GreeceMapProps) {
       <div className="map-fog-overlay" aria-hidden="true" />
 
       <div className="map-zoom">
-        <button type="button" className="map-zoom__btn" onClick={() => zoomBy(1)} aria-label="Μεγέθυνση">
+        <button type="button" className="map-zoom__btn" onClick={() => zoomBy(1)} aria-label={en ? "Zoom in" : "Μεγέθυνση"}>
           +
         </button>
-        <button type="button" className="map-zoom__btn" onClick={() => zoomBy(-1)} aria-label="Σμίκρυνση">
+        <button type="button" className="map-zoom__btn" onClick={() => zoomBy(-1)} aria-label={en ? "Zoom out" : "Σμίκρυνση"}>
           −
         </button>
-        <button type="button" className="map-zoom__btn map-zoom__btn--reset" onClick={resetView} aria-label="Επαναφορά προβολής">
+        <button type="button" className="map-zoom__btn map-zoom__btn--reset" onClick={resetView} aria-label={en ? "Reset view" : "Επαναφορά προβολής"}>
           ⤾
         </button>
       </div>

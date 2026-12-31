@@ -1,7 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
-
 import type { Locale } from "@/lib/locale";
 
 export type ArchiveStats = {
@@ -36,19 +32,6 @@ const copy = {
   },
 } as const;
 
-const rise = {
-  hidden: { opacity: 0, y: 18 },
-  visible: (i: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: {
-      delay: 0.08 + i * 0.09,
-      duration: 0.82,
-      ease: [0.16, 1, 0.3, 1] as [number, number, number, number],
-    },
-  }),
-};
-
 export function HomeHero({ stats, locale = "el" }: HomeHeroProps) {
   const t = locale === "en" ? copy.en : copy.el;
   const nf = new Intl.NumberFormat(locale === "en" ? "en-GB" : "el-GR");
@@ -63,43 +46,25 @@ export function HomeHero({ stats, locale = "el" }: HomeHeroProps) {
     <>
       <section className="hero" id="hero">
         <div className="frame hero__inner">
-          <motion.div
-            custom={0}
-            initial="hidden"
-            animate="visible"
-            variants={rise}
-            className="hero__eyebrow"
-          >
+          <div className="hero__eyebrow hero__rise">
             <span className="mark" aria-hidden="true" />
             <span className="mono">{t.eyebrow}</span>
-          </motion.div>
+          </div>
 
           {/* One face, one style, one colour — the italic second word read as
               a different typeface. The glow sits behind it as its own layer so
               it never tints the letterforms themselves. */}
-          <motion.div
-            custom={1}
-            initial="hidden"
-            animate="visible"
-            variants={rise}
-            className="hero__titlewrap"
-          >
+          <div className="hero__titlewrap hero__rise">
             <span className="hero__glow" aria-hidden="true" />
             <h1 className="hero__title">Haunted Greece</h1>
-          </motion.div>
+          </div>
 
-          <motion.div
-            custom={2}
-            initial="hidden"
-            animate="visible"
-            variants={rise}
-            className="hero__foot"
-          >
+          <div className="hero__foot hero__rise">
             <p className="hero__lede">{t.lede}</p>
             <a href="#laografia" className="mono tlink hero__enter">
               {t.enter} &darr;
             </a>
-          </motion.div>
+          </div>
         </div>
 
         <span className="hero__scroll" aria-hidden="true" />

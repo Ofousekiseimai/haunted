@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
 import { GuideLead, GuideSections } from "@/components/category/collection-guide";
 import { getCollectionGuide } from "@/lib/collection-guides";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 import { notFound, redirect } from "next/navigation";
 
 import { CategoryArticleCard } from "@/components/category/article-card";
@@ -14,6 +14,7 @@ import {
   type EtaireiaSubcategory,
 } from "@/lib/etaireia";
 import { formatCollectionDescription } from "@/lib/description";
+import { localizePath } from "@/lib/locale";
 import { getRequestLocale } from "@/lib/locale-server";
 import { translateCategoryLabel, translateSubcategoryLabel } from "@/lib/translations";
 
@@ -22,13 +23,6 @@ type PageProps = {
     subcategory: string;
   }>;
 };
-
-function getCanonicalSlug(subcategory: EtaireiaSubcategory) {
-  return (
-    subcategory.seo?.canonical ??
-    `/etaireia-psychikon-ereynon/${subcategory.subcategorySlug ?? subcategory.slug}`
-  );
-}
 
 function getLocationLabel(article: EtaireiaSubcategory["articles"][number]) {
   if (Array.isArray(article.locationTags)) {
@@ -84,35 +78,21 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         )}.`
       : `Τεκμήρια, άρθρα και πειράματα για την ενότητα ${subcategory.subcategory}.`,
   );
-  const canonical = getCanonicalSlug(subcategory);
-
-  return {
+  return pageMetadata({
+    path: `/etaireia-psychikon-ereynon/${subcategory.subcategorySlug ?? subcategory.slug}`,
+    locale,
     title,
     description,
+    image: subcategory.articles.find((entry) => entry.image?.src)?.image?.src,
     keywords: subcategory.seo?.keywords,
-    alternates: {
-      canonical,
-    },
-    openGraph: {
-      type: "website",
-      title,
-      description,
-      url: canonical,
-      images: [subcategory.articles.find((entry) => entry.image?.src)?.image?.src ?? DEFAULT_OG_IMAGE],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-    },
-  };
+  });
 }
 
 export default async function EtaireiaSubcategoryPage({ params }: PageProps) {
   const { subcategory: subcategorySlug } = await params;
 
   if (subcategorySlug === "index") {
-    redirect("/etaireia-psychikon-ereynon");
+    redirect(localizePath("/etaireia-psychikon-ereynon", await getRequestLocale()));
   }
 
   const locale = await getRequestLocale();
@@ -142,11 +122,12 @@ export default async function EtaireiaSubcategoryPage({ params }: PageProps) {
       <JsonLd
         data={collectionJsonLd({
           path: `/etaireia-psychikon-ereynon/${subcategory.subcategorySlug}`,
-          name: subcategory.subcategory,
+          locale,
+          name: subLabel,
           description: guide?.description ?? subcategory.seo?.metaDescription,
           crumbs: [
-            { name: "Εταιρεία Ψυχικών Ερευνών", path: "/etaireia-psychikon-ereynon" },
-            { name: subcategory.subcategory, path: `/etaireia-psychikon-ereynon/${subcategory.subcategorySlug}` },
+            { name: categoryLabel, path: "/etaireia-psychikon-ereynon" },
+            { name: subLabel, path: `/etaireia-psychikon-ereynon/${subcategory.subcategorySlug}` },
           ],
           items: subcategory.articles.map((entry) => ({
             name: entry.title,
@@ -172,7 +153,7 @@ export default async function EtaireiaSubcategoryPage({ params }: PageProps) {
       )}
 
       <div className="clips">
-        {subcategory.articles.map((article) => {
+        {subcategory.articles.map((article, index) => {
           const location = getLocationLabel(article);
           const tags = Array.isArray(article.tags)
             ? article.tags.filter((tag): tag is string => typeof tag === "string")
@@ -181,6 +162,7 @@ export default async function EtaireiaSubcategoryPage({ params }: PageProps) {
           return (
             <CategoryArticleCard
               key={`${article.id}-${article.slug}`}
+              eager={index === 0}
               href={`/etaireia-psychikon-ereynon/${subcategory.subcategorySlug ?? subcategory.slug}/${article.slug}`}
               title={article.title}
               excerpt={article.excerpt}

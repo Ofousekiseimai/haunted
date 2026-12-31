@@ -9,15 +9,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/admin", "/private", "/search"],
-      },
-      {
-        userAgent: "Googlebot-Image",
-        allow: ["/images/"],
-      },
-      {
-        userAgent: "archive.org_bot",
-        crawlDelay: 10,
+        disallow: ["/admin", "/private", "/search", "/en/search"],
       },
     ],
   };

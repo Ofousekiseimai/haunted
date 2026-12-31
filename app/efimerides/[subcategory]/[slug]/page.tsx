@@ -4,7 +4,9 @@ import { ArticleView } from "@/components/article/article-view";
 import { notFound } from "next/navigation";
 
 import { JsonLd, articleJsonLd } from "@/components/seo/json-ld";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { isTranslated } from "@/lib/content";
+import { pageMetadata } from "@/lib/seo";
+import { translateCategoryLabel, translateSubcategoryLabel } from "@/lib/translations";
 import { LocationDetails } from "@/components/article/location-details";
 import { LinkedArticles } from "@/components/article/linked-articles";
 import { RelatedArticles } from "@/components/article/related-articles";
@@ -17,8 +19,6 @@ import {
 } from "@/lib/efimerides";
 import { getRequestLocale } from "@/lib/locale-server";
 
-const SITE_BASE_URL = "https://haunted.gr";
-
 type PageParams = {
   subcategory: string;
   slug: string;
@@ -27,28 +27,6 @@ type PageParams = {
 type PageProps = {
   params: Promise<PageParams>;
 };
-
-function toAbsoluteUrl(url?: string | null) {
-  if (!url) {
-    return undefined;
-  }
-
-  const trimmed = url.trim();
-
-  if (trimmed.startsWith("/")) {
-    return new URL(trimmed, SITE_BASE_URL).toString();
-  }
-
-  if (/^https?:\/\//.test(trimmed)) {
-    return trimmed;
-  }
-
-  try {
-    return new URL(trimmed, SITE_BASE_URL).toString();
-  } catch {
-    return undefined;
-  }
-}
 
 
 export async function generateStaticParams() {
@@ -72,12 +50,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     seo.metaDescription ??
     article.excerpt ??
     subcategoryData.seo?.metaDescription ??
-    `Άρθρο από την ενότητα ${subcategoryData.subcategory}.`;
-  const canonical =
-    seo.canonical ??
-    `/efimerides/${subcategoryData.subcategorySlug ?? subcategoryData.slug}/${article.slug}`;
-  const absoluteCanonical = toAbsoluteUrl(canonical);
-  const imageUrl = toAbsoluteUrl(article.image?.src);
+    (locale === "en"
+      ? `A record from the collection ${subcategoryData.subcategory}.`
+      : `Άρθρο από την ενότητα ${subcategoryData.subcategory}.`);
   const keywords = seo.keywords ?? subcategoryData.seo?.keywords;
 
   const mainArea = (article as { mainArea?: string }).mainArea;
@@ -96,30 +71,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     otherMeta["ICBM"] = `${latitude}, ${longitude}`;
   }
 
-  return {
+  return pageMetadata({
+    path: `/efimerides/${subcategoryData.subcategorySlug ?? subcategoryData.slug}/${article.slug}`,
+    locale,
     title,
     description,
+    type: "article",
+    image: article.image?.src?.trim() || undefined,
     keywords,
-    alternates: absoluteCanonical
-      ? {
-          canonical: absoluteCanonical,
-        }
-      : undefined,
-    openGraph: {
-      type: "article",
-      title,
-      description,
-      url: absoluteCanonical,
-      images: [imageUrl ? { url: imageUrl } : DEFAULT_OG_IMAGE],
-    },
-    twitter: {
-      card: imageUrl ? "summary_large_image" : "summary",
-      title,
-      description,
-      images: imageUrl ? [imageUrl] : undefined,
-    },
+    translated: await isTranslated("efimerides", subcategoryData.subcategorySlug ?? subcategoryData.slug, article.id),
     other: otherMeta,
-  };
+  });
 }
 
 export default async function EfimeridesArticlePage({ params }: PageProps) {
@@ -152,8 +114,8 @@ export default async function EfimeridesArticlePage({ params }: PageProps) {
 
   return (
     <ArticleView
-      categoryLabel={subcategoryData.category}
-      subcategoryLabel={subcategoryData.subcategory}
+      categoryLabel={translateCategoryLabel("efimerides", "Εφημερίδες", locale)}
+      subcategoryLabel={translateSubcategoryLabel(collectionSlug, subcategoryData.subcategory, locale)}
       collectionPath={`/efimerides/${collectionSlug}`}
       title={article.title}
       author={typeof article.author === "string" ? article.author : undefined}
@@ -189,8 +151,12 @@ export default async function EfimeridesArticlePage({ params }: PageProps) {
 
         <JsonLd
           data={articleJsonLd({
-            category: { slug: "efimerides", name: "Εφημερίδες" },
-            subcategory: { slug: collectionSlug, name: subcategoryData.subcategory },
+            category: { slug: "efimerides", name: translateCategoryLabel("efimerides", "Εφημερίδες", locale) },
+            subcategory: {
+              slug: collectionSlug,
+              name: translateSubcategoryLabel(collectionSlug, subcategoryData.subcategory, locale),
+            },
+            locale,
             article,
             sources,
           })}

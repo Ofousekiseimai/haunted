@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { PlateImage } from "@/components/ui/plate-image";
-import Link from "next/link";
+import Link from "@/components/ui/locale-link";
 
 import { Reveal } from "@/components/ui/reveal";
 import type { ArticleSummary } from "@/lib/home";
@@ -99,7 +99,6 @@ function FeaturedRecord({
               padding: variant === "plates" ? "1.5rem" : undefined,
               filter: variant === "plates" ? "var(--img-scan)" : undefined,
             }}
-            priority
           />
         )}
       </div>

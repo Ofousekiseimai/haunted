@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/locale-link";
 
 import { PlateImage } from "@/components/ui/plate-image";
 
@@ -17,6 +17,8 @@ type CategoryArticleCardProps = {
   /** Scans are matted whole; illustration is cropped. */
   variant?: "gallery" | "plates";
   locale?: "el" | "en";
+  /** The first card of a page: its picture is on screen, so load it at once. */
+  eager?: boolean;
 };
 
 /** Year only. A card in a grid wants a datum it can align, not a sentence. */
@@ -33,9 +35,11 @@ export function CategoryArticleCard({
   location,
   image,
   variant = "gallery",
+  eager = false,
 }: CategoryArticleCardProps) {
   const year = toYear(date);
   const isScan = variant === "plates";
+  const loading = eager ? ({ loading: "eager", fetchPriority: "high" } as const) : {};
   const meta = [location, year].filter(Boolean).join(" · ");
 
   return (
@@ -49,6 +53,7 @@ export function CategoryArticleCard({
               width={640}
               height={480}
               sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"
+              {...loading}
             />
           ) : (
             <PlateImage
@@ -56,6 +61,7 @@ export function CategoryArticleCard({
               alt={image.alt ?? title}
               fill
               sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"
+              {...loading}
             />
           )
         ) : (

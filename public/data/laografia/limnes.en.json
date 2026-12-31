@@ -8,7 +8,7 @@
       "title": "Otherworldly Roars at Lake Trichonida – Agrinio, 1895",
       "description": "Report of strange roars at Lake Trichonida that remain unexplained, with villagers speaking of an aquatic monster.",
       "slug": "thirio-trixonidas-agriniou",
-      "author": "Άστυ",
+      "author": "To Asty",
       "date": "1895-04-19",
       "excerpt": "Report of strange roars at Lake Trichonida that remain unexplained, with villagers speaking of an aquatic monster.",
       "locationTags": [
@@ -48,14 +48,14 @@
       "sources": [
         {
           "type": "efimerida",
-          "name": "Άστυ",
-          "date": "19 Απριλίου 1895",
-          "provider": "Αρχείο Εθνικής Βιβλιοθήκης"
+          "name": "To Asty",
+          "date": "19 April 1895",
+          "provider": "National Library of Greece archive"
         },
         {
           "type": "book",
-          "name": "Νικόλαος Πολίτης",
-          "title": "Μελεται περι του βίου και της γλώσσης του Ελληνικού Λαού - Παραδόσεις Μερος Β",
+          "name": "Nikolaos G. Politis",
+          "title": "Studies on the Life and Language of the Greek People – Paradoseis [Traditions], part B",
           "year": "1904",
           "page": "956"
         }
@@ -143,7 +143,7 @@
       "title": "Lake Kopaida – The Mysterious Humming of the \"Etavros\", 1894",
       "description": "Historical testimonies about the mythical humming called «Etavros» of Lake Kopaida, connected with omens of catastrophic events and the spirits of the dead.",
       "slug": "vomvos-kopaidas",
-      "author": "Άστυ",
+      "author": "To Asty",
       "date": "1894-06-14",
       "excerpt": "Historical testimonies about the mythical humming called «Etavros» of Lake Kopaida, connected with omens of catastrophic events and the spirits of the dead.",
       "locationTags": [
@@ -178,14 +178,14 @@
       "sources": [
         {
           "type": "efimerida",
-          "name": "Άστυ",
-          "date": "14-15 Ιουνίου 1894",
-          "provider": "Αρχείο Εθνικού Τύπου"
+          "name": "To Asty",
+          "date": "14-15 June 1894",
+          "provider": "National press archive"
         },
         {
           "type": "book",
-          "name": "Νικόλαος Πολίτης",
-          "title": "Μελεται περι του βίου και της γλώσσης του Ελληνικού Λαού - Παραδόσεις Μερος Β",
+          "name": "Nikolaos G. Politis",
+          "title": "Studies on the Life and Language of the Greek People – Paradoseis [Traditions], part B",
           "year": "1904",
           "page": "956"
         }
@@ -273,7 +273,7 @@
       "title": "Louros River – The Legend of the Etavros",
       "description": "People of Epirus tell similar stories about the same phenomenon along the Louros river and the Ambracian Gulf, according to reports by M.I. Manikas.",
       "slug": "potamos-louros",
-      "author": "Ἑστία",
+      "author": "Estia",
       "date": "",
       "excerpt": "People of Epirus tell similar stories about the same phenomenon along the Louros river and the Ambracian Gulf, according to reports by M.I. Manikas.",
       "locationTags": [
@@ -301,13 +301,13 @@
       "sources": [
         {
           "type": "efimerida",
-          "name": "Ἑστία",
-          "details": "αρ. 86δ, 957"
+          "name": "Estia",
+          "details": "no. 86d, 957"
         },
         {
           "type": "book",
-          "name": "Νικόλαος Πολίτης",
-          "title": "Μελεται περι του βίου και της γλώσσης του Ελληνικού Λαού - Παραδόσεις Μερος Β",
+          "name": "Nikolaos G. Politis",
+          "title": "Studies on the Life and Language of the Greek People – Paradoseis [Traditions], part B",
           "year": "1904",
           "pages": "956-957"
         }
@@ -432,8 +432,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Νικόλαος Πολίτης",
-          "title": "Μελεται περι του βίου και της γλώσσης του Ελληνικού Λαού - Παραδόσεις Μερος Β",
+          "name": "Nikolaos G. Politis",
+          "title": "Studies on the Life and Language of the Greek People – Paradoseis [Traditions], part B",
           "year": "1904",
           "pages": "956-957"
         }
@@ -543,8 +543,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Νικόλαος Πολίτης",
-          "title": "Μελεται περι του βίου και της γλώσσης του Ελληνικού Λαού - Παραδόσεις Μερος Β",
+          "name": "Nikolaos G. Politis",
+          "title": "Studies on the Life and Language of the Greek People – Paradoseis [Traditions], part B",
           "year": "1904",
           "pages": "956-957"
         }
@@ -654,20 +654,20 @@
       "sources": [
         {
           "type": "journal",
-          "name": "Ετηρίδιο Παρνασσού",
+          "name": "Parnassos yearbook",
           "year": "1899",
           "page": "245"
         },
         {
           "type": "book",
-          "author": "Σκούφο",
-          "title": "Ενδ. Άν.",
+          "author": "Skoufos",
+          "title": "End. An.",
           "page": "241"
         },
         {
           "type": "book",
-          "name": "Νικόλαος Πολίτης",
-          "title": "Μελεται περι του βίου και της γλώσσης του Ελληνικού Λαού - Παραδόσεις Μερος Β",
+          "name": "Nikolaos G. Politis",
+          "title": "Studies on the Life and Language of the Greek People – Paradoseis [Traditions], part B",
           "year": "1904",
           "pages": "987"
         }

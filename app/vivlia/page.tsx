@@ -1,16 +1,31 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Section } from "@/components/section";
 import { SectionHeader } from "@/components/section-header";
 import { getRequestLocale } from "@/lib/locale-server";
 
-export const metadata: Metadata = {
-  title: "Βιβλία",
-  description:
-    "Όλα τα βιβλία που ξεχωρίσαμε για λαογραφικά μυθιστορήματα, ερευνητικές εκδόσεις και σκοτεινή φαντασία.",
-  alternates: {
-    canonical: "https://haunted.gr/vivlia",
+const META = {
+  el: {
+    title: "Βιβλία λαογραφίας και παραφυσικού",
+    description:
+      "Όλα τα βιβλία που ξεχωρίσαμε για λαογραφικά μυθιστορήματα, ερευνητικές εκδόσεις και σκοτεινή φαντασία.",
+  },
+  en: {
+    title: "Books on Greek folklore and the paranormal",
+    description:
+      "Selected books on Greek folklore and the paranormal: folklore novels, research and dark fantasy.",
   },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getRequestLocale();
+  return {
+    ...pageMetadata({ path: "/vivlia", locale, ...META[locale] }),
+    // "Coming soon" is not worth a search result. When the catalogue is ready,
+    // delete this line and put /vivlia back in app/sitemap.ts.
+    robots: { index: false, follow: true },
+  };
+}
 
 export default async function BooksIndexPage() {
   const locale = await getRequestLocale();

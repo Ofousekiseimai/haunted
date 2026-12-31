@@ -8,7 +8,7 @@
       "id": "473",
       "title": "Communication with the Dead - Spiritualism - Psychophysiology - Interview with Tanagras 1935 (Part 2)",
       "slug": "epikoinonia-me-nekrous-pnevmatismos-psychofysiologia-synentefxi-tanagra-1935",
-      "author": "Φώτος Γιοφύλλης",
+      "author": "Fotos Giofyllis",
       "date": "1935-01-22",
       "excerpt": "Interview with Angelos Tanagras on whether there is life after death and whether communication with the deceased is possible, with reference to the disagreement between spiritualism and psychophysiology.",
       "locationTags": [
@@ -48,7 +48,7 @@
           "value": "There is also in Athens a Society for Psychophysiology, which investigates the phenomena produced by invisible and mysterious forces. Its experiments are exceptionally interesting and are explained in many ways. They nevertheless remain mysterious."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "What Mr. A. Tanagras says"
         },
         {
@@ -80,7 +80,7 @@
           "value": "Then gradually they also formed an alphabet with knocks. And the conversation of the living with the hypothetical spirits began."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "How spiritualism developed"
         },
         {
@@ -104,7 +104,7 @@
           "value": "And all the spiritualists, full of mysticism, blindly believed that they were speaking with the souls of the dead. And they believe it to this day."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The newer research"
         },
         {
@@ -155,8 +155,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Εθνική Σημαία",
-          "title": "Εφημερίδα Εθνική Σημαία",
+          "name": "Ethniki Simaia",
+          "title": "Ethniki Simaia newspaper",
           "year": "1935",
           "pages": "22.01.1935"
         }
@@ -243,7 +243,7 @@
       "id": "472",
       "title": "Communication with the Dead - Spiritualism - Psychophysiology 1935 (Part 1)",
       "slug": "epikoinonia-me-nekrous-pnevmatismos-psychofysiologia-1935-meros-10",
-      "author": "Φώτος Γιοφλύλης",
+      "author": "Fotos Giofyllis",
       "date": "1935-01-21",
       "excerpt": "Article-study on whether there is life after death and whether communication with the deceased is possible, presenting the two 'camps' of researchers: spiritualism and psychophysiology.",
       "locationTags": [
@@ -299,7 +299,7 @@
           "value": "In these days, however, they are more topical than ever. Because science has been very seriously engaged in recent years with experiments and all manner of investigations to illuminate them, to give an answer to anxious humanity."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The two camps of researchers"
         },
         {
@@ -331,7 +331,7 @@
           "value": "Once we have it as a scientifically established fact that the phenomena exist, we return to the initial questions, but modified. That is: is there life after death? And do these phenomena originate from the living or from the dead who communicate with us? It is on these questions that world science is investigating and reflecting today."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The supernatural phenomena"
         },
         {
@@ -435,7 +435,7 @@
           "value": "Spiritualism is the theory and all the experimental work that demonstrates that living people can communicate with the deceased."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The progress of spiritualism"
         },
         {
@@ -474,8 +474,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Εθνική Σημαία",
-          "title": "Εφημερίδα Εθνική Σημαία",
+          "name": "Ethniki Simaia",
+          "title": "Ethniki Simaia newspaper",
           "year": "1935",
           "pages": "21.01.1935"
         }
@@ -556,6 +556,522 @@
             }
           }
         }
+      }
+    },
+    {
+      "id": 759,
+      "slug": "kai-liga-peri-pnevmatismou-epistoli-dominou-akropolis-1884",
+      "title": "“And a little on spiritualism”: the letter of Th. Dominos to Akropolis - 1884",
+      "author": "Th. Dominos, Akropolis",
+      "date": "1884-08-15",
+      "excerpt": "In 1884 Vlasis Gavriilidis's newspaper Akropolis opens its columns to spiritualism. Th. Dominos explains why spiritualism is thought suspect in Greece: from the ancient Mysteries and Pythagoras to Rangavis, the magazine Estia and the European scientists who took it up — and asks readers not to laugh at the “little table”.",
+      "image": {
+        "src": "/images/efimerides/kai-liga-peri-pnevmatismou-epistoli-dominou-akropolis-1884.webp",
+        "alt": "The headline “And a little on spiritualism” on the front page of Akropolis, 15 August 1884"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "AND A LITTLE ON SPIRITUALISM"
+        },
+        {
+          "type": "text",
+          "value": "Akropolis, wishing to keep its readers informed about as many things as possible, today accepts a treatise on spiritualism, although it has not itself taken the side of any philosophical system, since all of them have a part of truth and a part of error. But because spiritualism has lately revived, and eminent scientists in England have been compelled to stand amazed before certain supernatural phenomena which they were unable to explain by a charlatan's preparations, we too open our columns to Mr Th. Dominos, that he may explain to us what spiritualism is — provided he is brief, somewhat engaging, and has confidence in the intelligence of his readers."
+        },
+        {
+          "type": "text",
+          "value": "Dear Editor,"
+        },
+        {
+          "type": "text",
+          "value": "Having read with pleasure in one of the issues of your excellent newspaper (1 July) a few things about spiritualism, as well as the very witty conclusion, I am moved to send a small treatise of my own, in order to put forward some observations on what was written and to acquaint your readers, if only in the smallest degree, with modern spiritualism. They look upon it, justifiably and reasonably, with a suspicious eye, perhaps even as a fearsome and unknown enemy — even though it was very dear to our ancestors for a very long time."
+        },
+        {
+          "type": "text",
+          "value": "And of course; how could spiritualism not be thought suspect in Greece, when after twenty-five whole centuries it appears again — and in the present “age of enlightenment” at that — claiming that it intends and strives to teach once more things by now old and rusty, certain teachings about the destiny of man and so on, which our ancestors were once taught in their Mysteries and some of which have already been spread by Christianity and science? And claiming also that it will prove and confirm that the miracles of the Scriptures are truly “signs” — according to the Gospel —, events that are wondrous indeed, yet have their natural and scientific explanation, and which took place before Jesus Christ, after him, and still take place even today in many cases with the help and cooperation of other beings, invisible to the eyes of the body, who nevertheless manifest themselves through visible and tangible spiritualist phenomena?"
+        },
+        {
+          "type": "text",
+          "value": "From another point of view too, spiritualism must be suspect in Greece. Into the Mysteries of our ancestors only a few were initiated, the most advanced morally and intellectually, those who could bear with their reason the truly very heavy teachings and hide them from those who were not like them: Pythagoras, Plato, Thales, Solon, Anaxagoras, Heraclitus, Empedocles, Philolaus, Aristarchus, Cleanthes, Aristotle, Hierocles and so on — not to mention Socrates, who urged Xenophon to consult the Mysteries, Plutarch, the son of a hierophant, and Cicero. Whereas today, according to Estia (15 July), “intellectual development in Greece is distributed with such democratic equality, according to one of our cleverest men of letters, that from a literary point of view our country resembles a perfectly level plain, where there appear neither mountains, nor hills nor any elevation whatsoever”; and “the daring curiosity — according to Mr I. Skylissis — which seeks to penetrate mysteries higher than human destiny (add: and to spread them) proves disastrous for every soul that does not restrain its own impulses”."
+        },
+        {
+          "type": "text",
+          "value": "And indeed, it is well known what befell Anaxagoras and Socrates when they wished to teach the “outsiders” the doctrine of the Mysteries about the divinity. Moses knew this doctrine and imposed it on the Hebrews — with how much toil and trouble! — but he passed over in silence certain other doctrines, which he surely knew as one initiated in all the wisdom of the Egyptians, such as, for instance, the doctrine of the immortality of the soul and of the life to come. He confined himself to the temporal law of retribution — “an eye for an eye” and so on — for those who do evil, and to the enjoyment of the promised land for those who do good; whereas in Greece this doctrine had, as is well known, been widespread since time immemorial."
+        },
+        {
+          "type": "text",
+          "value": "Did not the God-man Jesus himself judge that the time had not yet come to give the humanity of his age other teachings? He did complete the Law with the doctrine of the life to come, threatening those who do evil with torments that are eternal — in the Hebrew sense — but no further; because, according to Origen, people could not yet at that time understand either the reason for punishment or its good fruit. “All men cannot receive this saying, save they to whom it is given… He that is able to receive it, let him receive it.” And again: “and with many such parables spake he the word unto them, as they were able to hear it; and when they were alone, he expounded all things to his disciples, because unto them it is given to know the mystery of the kingdom of God: but unto them that are without, all these things are done in parables: that seeing they may see, and not perceive; and hearing they may hear, and not understand”. Yet not even to the disciples themselves did he say everything: “I have yet many things to say unto you, but ye cannot bear them now. Howbeit when he, the Spirit of truth, is come, he will guide you into all truth” and so on."
+        },
+        {
+          "type": "text",
+          "value": "Neither of the multitude of worlds nor of successive lives, as in Plotinus, does our Lord Jesus Christ appear to have spoken openly and at length, but only in a few words, and those symbolic: “In my Father's house are many mansions” and so on. If Jesus Christ had spoken another language, philosophical or scientific, would he have been understood then? He contented himself only with those things on which hang all the Law and the Prophets, but added for the future: “Seek, and ye shall find”, and “ye shall know the truth, and the truth shall make you free”. The great Origen sought (as the spiritualists too now seek), but high, very high, and he ascended prematurely — as it seems — falling into proud tempests and suffering dogmatic shipwrecks. The same seems to have befallen the Church, which fell prematurely into dogmatic disputes, with sad and bloody results, utterly contrary to the pure and spotless preaching of Jesus Christ. Wisely did the Fathers of the Church act who counselled “believe and do not inquire”, the most suitable for that age, which lagged in other things and in astronomical knowledge so much that Lactantius and Saint Augustine rose up against those who believed that there are antipodes."
+        },
+        {
+          "type": "text",
+          "value": "Centuries had to pass and exceptional minds had to come to earth, such as Nicholas of Cusa, Copernicus and Galileo, to discover and teach (again with how much toil!) the doctrine of Orpheus, God-given according to Proclus: the revolution of the earth around the sun, together with the other planets — the “seven counselling gods” (theos, god, according to Plato, from thein, that is, to run; so they named the planets). Other exceptional minds had to come, who reversed “believe and do not inquire” into “inquire and believe”, suited to the age and to progress, in order to be able to see the divine: Le Verrier with the telescope, Pasteur with the microscope, and others in other ways and other things — as also the spiritualists, as we shall write shortly."
+        },
+        {
+          "type": "text",
+          "value": "How then could spiritualism not be suspect in Greece, when the Mysteries of antiquity — and they did well, as time has shown — taught their secrets to only a few, and these the initiates in turn taught in one way to the disciples and in another to the “outsiders”, symbolically, veiled, in parables and myths, in whatever way the “outsiders” could bear them; whereas spiritualism now comes boldly to make known even to the “outsiders” so many and such lofty and unbearable teachings? The scientific world stands astonished, unable to understand whence Pythagoras (1) had such otherworldly inspiration that, besides so much other knowledge, he knew the revolving motion of the earth around the sun, and even Newton's law, that of the inverse square of the distance; and now spiritualism comes with a little table (2) to discover for us “the revelation of the revelation” and to acquaint us with so many other philosophical and scientific teachings, known and unknown until now!"
+        },
+        {
+          "type": "text",
+          "value": "How, after all, could spiritualism not be suspect in Greece, when, as its phenomena began to appear in Europe, A. Rangavis, who had seen some of them with his own eyes and wished to announce them in Greece, got himself into trouble at the time (1853)? When two years ago our friend Estia wrote of spiritualism that it “was proven (!) to be pure charlatanism (!), to which only weak (!) minds fall victim (!)” — the good Estia being unaware, of course, that by this verdict it places in the category of charlatans and weak minds the most eminent intellects of our century, before whom we ought to take off our hats with humility and respect: Victor Hugo, known the whole world over, the academicians Reynaud, Sardou, Dumas, the famous chemist Pasteur, the famous astronomer Flammarion, the historian of France Henri Martin, Michelet, Sue, George Sand, Émile de Girardin and so many other Frenchmen; and in England Wallace, the outstanding naturalist, the equal of Darwin, Tyndall, the learned scientist and professor, Crookes, the outstanding chemist who, as a chemist, discovered thallium and, as an outstanding physicist, lately discovered — and as a consequence of his studies and investigations of spiritualism — the radiometer, as well as the fourth state of matter (“état radiant”), which Stroumbos called “hyper-pneumatic”; Varley, the wise physicist, inventor of the electric condenser, who solved the problem of the submarine telegraph; Oxon, outstanding professor of the University; Gladstone, the true pride of England; Victoria, the Queen of England, who — as someone said — through her trusted Scottish medium John Brown communicated in spirit with her invisible friends for so many years, writing in the meantime two spiritualist works as well, and so on and so forth."
+        },
+        {
+          "type": "text",
+          "value": "How, I say, could spiritualism not be suspect, when our friend Evdomas too, writing about some supposedly fraudulent side of American spiritualism, does not take into account other, truer sides of it; when Kosmos (of Constantinople) also appears to accuse spiritualism of charlatanism, although it is completely ignorant of what spiritualism is — it calls Cumberland a spiritualist (!) and very unsuitably and absurdly tries to explain Cumberland's supposedly spiritualist (!) phenomena?…"
+        },
+        {
+          "type": "text",
+          "value": "But I now pass over all this and other such things and hasten to the conclusion."
+        },
+        {
+          "type": "text",
+          "value": "Since, contrary to what our friend Estia writes, I have discerned certain elevations in the level plain of our country — such as, for instance, the elevation of the “Acropolis” —, I ask the readers of Akropolis whether they would like us to survey together, from this elevation of the “Acropolis” and in few words, the history of spiritualism from its more recent period (1848) to today; so that they may learn what spiritualism is, if for no other reason, at least out of curiosity, and for the sake of the historical record of the newspaper, which itself also betrays ignorance of spiritualist matters, since it places magnetic and psychological phenomena in the same category as spiritualist ones."
+        },
+        {
+          "type": "text",
+          "value": "Th. Dominos"
+        },
+        {
+          "type": "text",
+          "value": "(1) The famous astronomer Bailly, astonished, could not understand, about a century ago, how and by what means Pythagoras was able to penetrate these lofty principles; and another astronomer, Sarton, likewise astonished, recently wrote the following with admiration: “It is truly a wonder how Pythagoras, without adequate means of observation at that time, was able to comprehend the true position of the earth among the planets, and by what power of mind he was able to formulate those marvellous principles about its motion, under the weight of which, twenty-one centuries later, Copernicus and Galileo very nearly buckled — so great is the weight of these truths”."
+        },
+        {
+          "type": "text",
+          "value": "(2) But let us not laugh, dear reader, at the little table; for, according to Tertullian, our ancestors too used something of the kind: “the magicians send dreams, having as their helper the power of the angels and demons whom they invoke, and through them tables become oracular”. Remember also the matter of the ancient tripod, and how superior to us, their descendants, our ancestors appear. But, as will become known in what follows, those initiated into spiritualism have replaced the little table with other means, with writing and so on."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
+          "year": "1884",
+          "date": "15.08.1884",
+          "page": "p. 1",
+          "details": "Letter from Th. Dominos, with an introductory note by the newspaper"
+        }
+      ],
+      "tags": [
+        "spiritualism",
+        "table-turning",
+        "Mysteries",
+        "Pythagoras",
+        "Rangavis",
+        "Estia",
+        "Crookes",
+        "Flammarion",
+        "19th century"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Spiritualism in Greece: a letter to Akropolis (1884) | haunted.gr",
+        "metaDescription": "1884: Th. Dominos defends spiritualism in the Greek newspaper Akropolis, from the ancient Mysteries and Pythagoras to Crookes and table-turning.",
+        "canonical": "https://haunted.gr/en/efimerides/pnevmatismos/kai-liga-peri-pnevmatismou-epistoli-dominou-akropolis-1884",
+        "keywords": [
+          "spiritualism in Greece",
+          "Greek spiritualism 1884",
+          "table-turning",
+          "ancient Greek Mysteries",
+          "Pythagoras spiritualism"
+        ]
+      }
+    },
+    {
+      "id": 760,
+      "slug": "poiites-pnevmatizomenoi-periergotata-fainomena-to-asty-1891",
+      "title": "Poets turned spiritualists: most curious phenomena in Athens - 1891",
+      "author": "V., To Asty",
+      "date": "1891-10-17",
+      "excerpt": "Three young poets of Athens vanish from their circles: they move tables, summon the spirits of poets, see ghosts in the mirror, and one of them draws although he has never held a pencil. The editors of To Asty, with the poet Provelengios and a neurologist, attend a “spiritualist” evening — and conclude that it was hypnosis, not spirits.",
+      "image": {
+        "src": "/images/efimerides/poiites-pnevmatizomenoi-periergotata-fainomena-to-asty-1891.webp",
+        "alt": "The headline “Poets turned spiritualists – Most curious phenomena” on the front page of To Asty, 17 October 1891"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "POETS TURNED SPIRITUALISTS"
+        },
+        {
+          "type": "text",
+          "value": "MOST CURIOUS PHENOMENA"
+        },
+        {
+          "type": "text",
+          "value": "Physiological wonders. — A painter without being a painter. — The editors of To Asty at a spiritualist seance. — A hypnotic subject."
+        },
+        {
+          "type": "text",
+          "value": "Three of the cleverest young men of our city, poets all three — one of them indeed enjoys great popularity with the Greek public —, ceased some time ago to appear in the friendly circles from which for whole years they had been inseparable. Everyone saw them, strangely, walking all three together and avoiding the company of the rest of their friends. This pricked the curiosity of all of us; we asked for information and learned that for the past twenty-five days they have been engaged in spiritualist work: that they move three-legged tables, summon the spirits of ancient and modern philosophers and poets who dictate verses to them, stand before the mirror and see passing within it phantoms of beautiful women, the forms of friends, the white wings of angels, play music without knowing how, and draw without ever having held pencil and brush in their hands."
+        },
+        {
+          "type": "text",
+          "value": "All this was enough to arouse the interest of their close friends and for measures to be taken, so as to prevent perhaps something unpleasant. A few days later they confirmed it themselves; indeed they said even more astonishing things and used words and phrases of a coded language, in which an important part was played by “the spirit”, “the perispirit”, “the myriad of spirits”, “the fire” and other even stranger words, which escape us. They affirmed moreover that they summoned “the spirit of painting”, and that one of them would then take up the pencils and make pictures that Raphael, Michelangelo and Titian would envy. We were all convinced that these were pure hallucinations, suffered by all three, who saw things other than the real objects they had before them. But this disbelief of ours brought them to the point of performing before us some of their “spiritualist works”, as they call them."
+        },
+        {
+          "type": "heading",
+          "value": "The first evening"
+        },
+        {
+          "type": "text",
+          "value": "The agreement was made, and the day before yesterday the poet Mr Provelengios, the neurologist Dr Simon Apostolidis, our editor Mr Kaklamanos and ourselves went to the house of the hypnotised poet, where they were waiting for us. Over the faces of all the men and women initiated into the mysteries there spread a sweet serenity of purity, but also an irony in advance at what was going to befall us four, the “doubting Thomases” of the new age. After a few minutes, and after a good deal of talk about “the spirit”, the youngest of the three sat down at a round table, took a sheet of drawing paper and began to draw."
+        },
+        {
+          "type": "text",
+          "value": "His hand worked with astonishing speed. The pencil flew, and on the paper appeared the symmetrical lines of a sketch depicting a woman's head. Throughout his work the artist had not the slightest awareness of what was happening around him. With his eyes fixed on the paper he worked without correcting a single one of the first lines he drew. The thing was, of course, quite astonishing, since we all knew that he had never studied drawing. Mr Apostolidis approached this strange artist, took his pulse and found that it had risen from 80 to 140, but no rise in temperature was observed. His gaze was motionless, and the hard needle pricks the doctor gave him on the hand caused him no sensation. Then the doctor put his hand between the man's eyes and the paper; at that the hypnotised man stopped working, and resumed as soon as the hand was withdrawn."
+        },
+        {
+          "type": "text",
+          "value": "When the doctor announced that his pulse had risen to 140, one of the spiritualists present believed that this came from “the fire”, which had descended from the heavens and entered the veins of the hypnotised man. The sketch was finished before long; the hypnotised man fell onto the couch, had a slight contraction of the muscles and got up perfectly well. His pulse returned to its normal state, no fever was observed at all and the clarity of his mind was not clouded in the least."
+        },
+        {
+          "type": "text",
+          "value": "The sketch he made was quite successful; the spiritualists, however, found it worthy of other ages, superior to the pencil of Leonardo da Vinci, in short a work that only divinely inspired hands could have executed. Both the hypnotised man and his collaborators believed that some supernatural power, “the spirit”, “the Myriad”, as they call it, acts upon their friend and executes these superb drawings — which, however, it orders him, after some time, to destroy and burn, otherwise he will be struck down by lightning."
+        },
+        {
+          "type": "text",
+          "value": "A little later the same symptoms were observed in the young man, who had only just come to himself. An irrepressible desire seized him to work again. He took up the paper and the pencils once more and made the head of a bearded man, with the same speed but with incomparably greater perfection than the first. The features of the second sketch represented a saint, as the painters of the Renaissance used to paint them. The hypnotised man affirmed that he cannot draw; but we learned from him that, when he lived in Paris, he liked to spend his time in the picture galleries, and that what attracted his attention most of all were the heads by the Renaissance painters. He read studies of aesthetics and had an elementary theoretical knowledge of drawing."
+        },
+        {
+          "type": "text",
+          "value": "Our friends thought that they had done enough to convince us of the supernatural power they had discovered and of the truth of the spiritualist theories, which are seriously stirring Germany, England and America."
+        },
+        {
+          "type": "heading",
+          "value": "Scientific explanations"
+        },
+        {
+          "type": "text",
+          "value": "Certainly, the sight we witnessed was truly extraordinary. But spiritualism has nothing to do with it. We were simply in the presence of a most curious hypnotic phenomenon, for in this case it is only a matter of hypnosis. The hypnotised poet is a very rare subject (sujet), suitable for science. He has the very rare properties of self-hypnosis and autosuggestion. At any hour and at any moment he can hypnotise himself and give himself suggestions, and in this state he executes drawings without possessing the necessary art. It is true that such a phenomenon has not yet been observed in science. In specialised books, even in the most recent ones published, we were unable to find a similar example: neither self-hypnosis that takes place with such ease, nor the execution of a drawing by a person ignorant of this art. It is true that “hypnotised persons feel and act (as Braid says) as if all the impressions that pass through their heads were realities”; but this happens after suggestion by another, the hypnotist. Here, then, lies the rarity of our hypnotic phenomenon."
+        },
+        {
+          "type": "text",
+          "value": "At the Salpêtrière hospital, where the eminent neurologist Charcot teaches, a great many most paradoxical phenomena have been observed. Thus, it was suggested to a servant girl whom they hypnotised that she should speak Latin, and she repeated all the Latin words she had heard in church. In Germany another neurologist heard a hypnotised servant girl say words and phrases in English, although she was completely ignorant of that language. He later learned that the patient had served in a house where an English governess lived, from whom she used to hear English phrases. In France a certain manservant imitated incomparably, in a state of hypnosis, the sounds of the violin of the famous Sarasate. These examples surely show that there are in the brain countless complex mechanisms which resemble Edison's phonographs: they receive and preserve impressions, which appear as soon as the suitable occasion is given."
+        },
+        {
+          "type": "text",
+          "value": "Such a case is that of the young man who executed the drawings before us. Old impressions from his visits to the museums and from reading books on the art of painting reappeared in him today, when the hypnotised man took an illustrated magazine in his hands and his property of self-hypnosis was revealed to him. When he wakes from the artificial sleep he retains no memory. He believes that, before he begins, he has no definite awareness of the work he is executing, and that some invisible and divine power guides his hand."
+        },
+        {
+          "type": "text",
+          "value": "“Very few examples of this cataleptic condition are observed (says Bonamaison). In this condition the subject presents a second state, distinguished from his natural one by very characteristic changes of personality: a change of character, greater activity of the mental functions and especially of memory — with the difference that the subject, as soon as he leaves the second state and passes into the natural one, remembers nothing of what happened in the second state.”"
+        },
+        {
+          "type": "heading",
+          "value": "What else the hypnotised man does"
+        },
+        {
+          "type": "text",
+          "value": "Such are our personal observations from this first-hand examination. Those who followed for twenty days the various phases of the hypnotised poet affirm that he plays the piano without touching the keys, merely resting his hand on the wood of the instrument, that he writes poems of exceptional power and oracles of incomparable elegance. We saw nothing of these things; but we believe that they too may happen, for the reasons we have given above. They add that they also see ghosts. This too is believable. These latest revelations of their hypnotised friend have caused in them a nervous disorder, which gives them hallucinations of sight and hearing; it is therefore natural that they should see ghosts, which obey pathological laws and are the result of alterations of the nervous system."
+        },
+        {
+          "type": "text",
+          "value": "It should be noted that all three are among the most imaginative of poets; one of them had immersed himself in the study of “Faust”, in which beliefs about ghosts and apparitions are generously set out, while the other two had lately been studying philosophical systems. All this created in their excitable brains a nervous sensitivity, which was reinforced by their ignorance of the advances of science on hypnosis. Thus they surrounded these phenomena with religious solemnity, and all their thoughts are dominated by a religious mania, which dictates to them to destroy pictures and texts that are otherwise most curious for science, such as those executed by the hypnotised man."
+        },
+        {
+          "type": "text",
+          "value": "We hope that in young men so intelligent the cure of this folly will be easier than usual. As for the property of one of them of being hypnotised — revealed on the occasion of the theft of some jewels belonging to one of the three poets — it will be understood that it has nothing to do with the charlatanism of the spiritualists or with the hallucinations of those who suffer from alterations of the nervous system, but that it is a hypnotic phenomenon, a rare one indeed, but nothing more."
+        },
+        {
+          "type": "text",
+          "value": "V."
+        },
+        {
+          "type": "heading",
+          "value": "Postscript"
+        },
+        {
+          "type": "text",
+          "value": "Since the facts of the above affair have already spread considerably, we are obliged to mention the names of our friends as well: they are Mr G. Souris, editor of “Romios”, Mr I. Polemis and Mr G. Stratigis. We must add that, from the explanations given to them, they have begun to be convinced of the purely physiological character of the phenomenon."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "To Asty",
+          "title": "To Asty newspaper",
+          "year": "1891",
+          "date": "17.10.1891",
+          "page": "p. 1",
+          "details": "Signed “V.”, with a postscript by the editors"
+        }
+      ],
+      "tags": [
+        "spiritualism",
+        "automatic drawing",
+        "hypnosis",
+        "autosuggestion",
+        "table-turning",
+        "Georgios Souris",
+        "Aristomenis Provelengios",
+        "19th century",
+        "Athens"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Greek poets at a seance: automatic drawing (1891) | haunted.gr",
+        "metaDescription": "Athens, 1891: the poets Souris, Polemis and Stratigis hold seances. One draws in a trance; a neurologist tests him and finds self-hypnosis, not spirits.",
+        "canonical": "https://haunted.gr/en/efimerides/pnevmatismos/poiites-pnevmatizomenoi-periergotata-fainomena-to-asty-1891",
+        "keywords": [
+          "seance Athens 1891",
+          "Greek spiritualism",
+          "automatic drawing",
+          "Georgios Souris spiritualism",
+          "hypnosis 19th century"
+        ]
+      }
+    },
+    {
+      "id": 769,
+      "slug": "anaxagora-16-fotografizontai-pnevmata-kentro-metafysikon-erevnon-1969",
+      "title": "“Spirits” photographed at 16 Anaxagora Street, Athens - 1969",
+      "author": "Akropolis",
+      "date": "1969-03-09",
+      "excerpt": "The Greek Centre for Metaphysical Research claims that in its offices at 16 Anaxagora Street it photographed the “thought of spirits” with which the medium Rita Passa was communicating. Its president, the engineer K. Antonakeas, speaks of “the first time in the history of spiritualism”.",
+      "image": {
+        "src": "/images/efimerides/anaxagora-16-fotografizontai-pnevmata-kentro-metafysikon-erevnon-1969.webp",
+        "alt": "The report “At 16 Anaxagora Street ‘spirits’ are being photographed” in Akropolis, 9 March 1969, with photographs of the experiment"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "AT 16 ANAXAGORA STREET “SPIRITS” ARE BEING PHOTOGRAPHED — THE METAPHYSICIANS EXPLAIN THEIR EXPERIMENT"
+        },
+        {
+          "type": "text",
+          "value": "The “Greek Centre for Metaphysical Research” claims that it has succeeded in photographing the “thought of spirits” with which a medium was in contact, during a special experiment held in its offices (16 Anaxagora Street), in the presence of several members of the Centre."
+        },
+        {
+          "type": "text",
+          "value": "The president of the Centre, the engineer Mr K. Antonakeas, said in this connection that the experiment was carried out by the general secretary of the Centre, Mr K. Alexis, and the medium Mrs Rita Passa, outstanding for her communications."
+        },
+        {
+          "type": "text",
+          "value": "Specifically, it was claimed that nine negative plates were taken, three of which presented the astounding image of the radiation, invisible to the human eye, of the “antimatter world”. The photographs were taken at the moment when Mr Alexis had asked the medium to communicate with a person dear to her. According to Mr Antonakeas, the radiation of the thought of spirits was thus depicted for the first time in the history of spiritualism."
+        },
+        {
+          "type": "heading",
+          "value": "THE SPIRIT WORLD"
+        },
+        {
+          "type": "text",
+          "value": "The president of the Centre, referring to the experiment, “unique in the international annals of spiritualism”, told one of our reporters yesterday: “The photographs prove the indisputable reality of the existence of the Spirit World, as well as the possibility of communicating with the spirits or souls, through the appearance of the photons that move around the medium, from the radiations they emit. The final assembly of these photons will also create the suitable field through which the messages of the Spirit World will be channelled to us humans.”"
+        },
+        {
+          "type": "text",
+          "value": "“Beyond all this”, Mr Antonakeas went on, “there is something else, more important and more astounding. It is possible to release completely the ray that moves around the medium or is emitted by the medium, so as to achieve the repetition of older originals, that is, the re-creation of a pre-existing state or form —specifically the form of a dead person— which we shall then be able to photograph. Such photographs have been taken to this day by a great many experimenters abroad and in Greece, with the help of the suitable medium —the so-called photographic medium— and of the suitable persons who channel ectoplasm while the photograph is being taken…”"
+        },
+        {
+          "type": "text",
+          "value": "Such are the claims, not so very easy to understand for those uninitiated in spiritualism, made by the metaphysicians. Meanwhile the experiments continue in the small room at the Centre's disposal, by its 60 members."
+        },
+        {
+          "type": "text",
+          "value": "In the room, apart from the seats, there is a small dais where, before an oil lamp, sit the hypnotist and the medium. The experiment takes place under the dim blue and red light of two small bulbs, amid the oppressive silence of those present."
+        },
+        {
+          "type": "text",
+          "value": "In a corner of the room stands the camera, next to a powerful projector, ready to “capture” not only the thought of the spirit, as happened in the latest experiment, but also the form of the dead person with whose soul the medium will communicate."
+        },
+        {
+          "type": "text",
+          "value": "This, at least, is what the directors of the Centre for Metaphysical Research claim. And they are absolutely certain that they will succeed…"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
+          "year": "1969",
+          "date": "09.03.1969",
+          "page": "p. 9",
+          "details": "Column “It happens in Athens”, with photographs of the experiment"
+        }
+      ],
+      "tags": [
+        "spirit photography",
+        "spiritualism",
+        "medium",
+        "Rita Passa",
+        "Centre for Metaphysical Research",
+        "Kostas Antonakeas",
+        "Kostas Alexis",
+        "1969"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens (16 Anaxagora Street)"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens (16 Anaxagora Street)",
+      "lat": 37.9845,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Spirit photography in Athens (1969) | haunted.gr",
+        "metaDescription": "Athens, 1969: the Centre for Metaphysical Research claims it photographed the “thought of spirits” during a seance with the medium Rita Passa.",
+        "canonical": "https://haunted.gr/en/efimerides/pnevmatismos/anaxagora-16-fotografizontai-pnevmata-kentro-metafysikon-erevnon-1969",
+        "keywords": [
+          "spirit photography Greece",
+          "seance Athens 1969",
+          "Greek medium",
+          "ghost photographs",
+          "ectoplasm"
+        ]
+      }
+    },
+    {
+      "id": 770,
+      "slug": "fotografisame-iptameno-feretro-ston-peiraia-kaivano-1969",
+      "title": "“We photographed… a flying coffin in Piraeus”: the “spirit” of Vikentios Kaivano - 1969",
+      "author": "G. K. (Akropolis)",
+      "date": "1969-03-16",
+      "excerpt": "The Centre for Metaphysical Research claims that it photographed, above the church of Agia Aikaterini in Pasalimani, the spirit of the Italian architect Vikentios Kaivano, who built the church in memory of his wife, “in the form of a coffin”. Two spiritualists, Ev. Sfaellos and the pharmacist Timotheos Zacharopoulos, dispute the experiment.",
+      "image": {
+        "src": "/images/efimerides/fotografisame-iptameno-feretro-ston-peiraia-kaivano-1969.webp",
+        "alt": "The page of Akropolis, 16 March 1969: “We photographed… a flying coffin in Piraeus”, with the photograph of the church of Agia Aikaterini and the arrow pointing at the “coffin”"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "ASTONISHING CLAIM BY GREEK SPIRITUALISTS — “WE PHOTOGRAPHED… A FLYING COFFIN IN PIRAEUS” — THE AUTHENTICITY OF THE EXPERIMENT IS QUESTIONED"
+        },
+        {
+          "type": "text",
+          "value": "While certain spiritualist circles dispute the photographing of spirits (the photographs in question were published in last Sunday's issue of Akropolis), the “Centre for Metaphysical Research of Greece” claims that it succeeded in photographing in Piraeus the spirit of the architect Vikentios Kaivano, at the moment when it was hovering, in the form of a coffin, above the church of Agia Aikaterini (Pasalimani), where his wife is buried!"
+        },
+        {
+          "type": "text",
+          "value": "The photograph, according to the claims of the Centre's president, Mr Antonakeas, was taken one Sunday afternoon, when “the spirit world gave the opportunity to the spirit of Vikentios Kaivano, once on earth, to project its ectoplasmic presence onto the photographic plate, by imprinting the image of his coffin”."
+        },
+        {
+          "type": "text",
+          "value": "Mr Antonakeas continues his explanation: “During the photographing, the etheric circuit of the image of the coffin, invisible to the human eye, was imprinted on the negative plate with the help of an infrared filter that polarises cosmic rays, designed for photographing images of cosmic space and especially of spirit entities. The image of the coffin appears at an angle of 90 degrees above the church of Agia Aikaterini of Piraeus —Pasalimani— because in outer space there is no position."
+        },
+        {
+          "type": "text",
+          "value": "For the photograph, a camera with special ultra-sensitive negative film and an infrared filter had been set up exactly opposite the church, which stands on Akti Moutsopoulou. And the spirits were asked to project any ectoplasmic form whatsoever to be photographed. It seems that when the spirit arrived, it found the right conditions for being photographed and rendered something original: its coffin, hovering above the church.”"
+        },
+        {
+          "type": "text",
+          "value": "Mr Antonakeas, referring to Kaivano's life, says: “The church was built at the expense of the Italian architect Vikentios Kaivano, in memory of his wife Aikaterini, of Greek origin, from Piraeus —Leoforos Georgiou—, daughter of Olympia and Vasileios Lempesis. Aikaterini was devout, virtuous and compassionate towards her suffering fellow human beings; that is why she gave away all her belongings to the poor. Her Italian husband appreciated the goodness of her soul, and so after her death, which occurred in Constantinople in 1934, he came to his wife's homeland, where he built at his own expense the very beautiful church of Agia Aikaterini. In 1937–38 he donated it to the Greek state, after placing his wife's body in an underground crypt of the church."
+        },
+        {
+          "type": "text",
+          "value": "After the donation, Vikentios returned to Constantinople, where he died on 5 May 1967. According to the testimony of his acquaintances, he conversed daily with the spirit of his wife. He himself used to say that Aikaterini's spirit sat at the table at mealtimes and talked with him. Vikentios claimed that he felt the presence of the spirit during the remaining hours of the day too. This power of Vikentios seems to have been what helped him, during his presence in the spirit world as well, to project so intensely the ectoplasmic form of his coffin to be photographed.”"
+        },
+        {
+          "type": "text",
+          "value": "This is what Mr Antonakeas claims about the photographing of the spirit of Kaivano, which was flying in the form of a coffin above the church of Agia Aikaterini."
+        },
+        {
+          "type": "text",
+          "value": "Meanwhile, certain spiritualist circles dispute the photographing of spirits which the Centre for Metaphysical Research claims to have achieved in its offices at 16 Anaxagora Street. Mr Ev. Sfaellos, among others, writes to us:"
+        },
+        {
+          "type": "text",
+          "value": "“I happened to be present at another session of the above centre, while photographs were being taken, and I have certain observations and questions to submit to you."
+        },
+        {
+          "type": "text",
+          "value": "1. The photograph is taken after an infrared projector has been lit, which stands about one metre to the side and to the left of the lens of the camera. The projector emits infrared rays in the direction of the place where the medium sits and above the medium's head. The beam of rays from the projector meets, above the medium's head and exactly opposite the projector, two lighted electric bulbs, one red and one blue. Thus the infrared of the projector meets the red and blue of the bulbs. Bearing in mind the famous treatise of Baron Reichenbach on the experiments he carried out in Vienna from 1842 to 1850 on the polarisation of light and its prismatic dispersion, as well as on the discovery of “odism” in the ether of the atmosphere (prana), I wonder whether what was photographed was nothing other than the imprint on the photographic plate of the “odism” of the two rays of light flowing in opposite directions and meeting."
+        },
+        {
+          "type": "text",
+          "value": "2. If by chance, which is doubtful, what I suggest is not the case and we accept that the thought of the spirit took ectoplasmic form in order to be imprinted on the photograph, why should this thought, which took material form, not materialise near the source of its materialisation, that is, by the medium, but at the back of the hypnotist, and in such a shape as reminds us of the shape of the projector's lens?"
+        },
+        {
+          "type": "text",
+          "value": "I do not dispute the good faith of the gentlemen of the Centre for Metapsychical Research, but did they perhaps rush, in their enthusiasm, to formulate conclusions without scrutiny? Let us remember that a necessary condition for serious and pure spirits to manifest themselves at spiritualist gatherings is the absolute avoidance of publicity and of the self-promotion of the experimenters. For otherwise we risk falling victim to the jests of lower spirit entities, who lead our thinking into misguided and thoughtless displays.”"
+        },
+        {
+          "type": "text",
+          "value": "And Mr Sfaellos concludes: “My letter has no other purpose than that I and many others who are in the dark be enlightened by those already enlightened.”"
+        },
+        {
+          "type": "text",
+          "value": "The pharmacist Mr Timotheos Zacharopoulos also disputes the claims of the Centre for Metaphysical Research: “Spirits are not photographed”, he says, “but only the forms of the dead”, and refers those interested to the text of his lecture entitled “Apparitions of the Dead and Necromancy”."
+        },
+        {
+          "type": "text",
+          "value": "Such are the claims, somewhat incomprehensible to those uninitiated in spiritualism, of those who insist that they can communicate with souls and spirits as any ordinary person does with his fellow human beings."
+        },
+        {
+          "type": "text",
+          "value": "In the photograph of the report, according to the Centre for Metaphysical Research, the spirit of the architect Vikentios Kaivano can be seen hovering in the form of a coffin (marked by the arrow) above the church of Agia Aikaterini (Pasalimani), where his wife is buried. Next to it, the emblem of the International Spiritualist Federation (I.F.S.)."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
+          "year": "1969",
+          "date": "16.03.1969",
+          "page": "p. 9",
+          "details": "“Astonishing claim by Greek spiritualists”, with the photograph of the “coffin”"
+        },
+        {
+          "type": "newspaper",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
+          "year": "1969",
+          "date": "09.03.1969",
+          "page": "p. 9",
+          "details": "The earlier report on the photographs of 16 Anaxagora Street"
+        }
+      ],
+      "tags": [
+        "spirit photography",
+        "spiritualism",
+        "Piraeus",
+        "Pasalimani",
+        "Agia Aikaterini",
+        "Vikentios Kaivano",
+        "Centre for Metaphysical Research",
+        "Kostas Antonakeas",
+        "1969"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Piraeus (Agia Aikaterini, Pasalimani)"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Piraeus (Agia Aikaterini, Pasalimani)",
+      "lat": 37.9385,
+      "lng": 23.648,
+      "seo": {
+        "metaTitle": "The flying coffin of Piraeus (1969) | haunted.gr",
+        "metaDescription": "Piraeus, 1969: spiritualists claim to have photographed the spirit of an Italian architect as a coffin floating above the church he built for his wife.",
+        "canonical": "https://haunted.gr/en/efimerides/pnevmatismos/fotografisame-iptameno-feretro-ston-peiraia-kaivano-1969",
+        "keywords": [
+          "flying coffin Piraeus",
+          "ghost photograph Greece",
+          "spirit photography 1969",
+          "Agia Aikaterini Piraeus",
+          "Greek spiritualists"
+        ]
       }
     }
   ],

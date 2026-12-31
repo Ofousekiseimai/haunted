@@ -36,7 +36,7 @@
       "sources": [
         {
           "type": "efimerida",
-          "name": " Εμπρος 31 ιανουαριου 1952"
+          "name": "Empros 31 January 1952"
         }
       ],
       "seo": {
@@ -82,7 +82,7 @@
       "id": "137",
       "title": "Steiri of Boeotia - The Vampire 1953",
       "slug": "steiri-voiotias-1953-parnassida-vrykolakas-kostakos",
-      "author": "Αλέξανδρος.Β. Μπέλλος",
+      "author": "Alexandros V. Bellos",
       "date": "1953-03-08",
       "excerpt": "The ethereal body of Loukas Kostakos has not yet dissolved. How metapsychists explain the shocking phenomenon in the village of Parnassida Steiri...",
       "mainArea": "Boeotia",
@@ -174,12 +174,12 @@
       "sources": [
         {
           "type": "efimerida",
-          "name": " Εμπρος -  8 Mαρτιου 1953"
+          "name": "Empros - 8 March 1953"
         }
       ],
       "seo": {
         "metaTitle": "Steiri of Boeotia - The Vampire 1953 | Strange Phenomena | haunted.gr",
-        "metaDescription": "The ethereal body of Loukas Kostakos has not yet dissolved. How metapsychists explain the shocking phenomenon in the village of Parnassida Steiri...",
+        "metaDescription": "Steiri, Boeotia, 1953: the dead Loukas Kostakos “speaks” with his mother. How Athenian metapsychists explained the vampire case that shook the press.",
         "keywords": [
           "Steiri Boeotia",
           "Parnassida",
@@ -283,7 +283,7 @@
       ],
       "source": {
         "type": "efimerida",
-        "name": "Εμπρος",
+        "name": "Empros",
         "date": "10-10-1952"
       },
       "seo": {
@@ -329,7 +329,7 @@
       "id": "132",
       "title": "1949 - In Search of an Icon of the Virgin Mary Appearing in Dreams",
       "slug": "eis-anazitisin-eikonos-panagias",
-      "author": "Εφημερίδα Ακρόπολις",
+      "author": "Akropolis newspaper",
       "date": "1949-09-27",
       "excerpt": "The population of Konistres is searching for the icon of the Virgin Mary Chrysocheroa, following a vision of the young Despoina Georgopoulou.",
       "locationTags": [
@@ -346,7 +346,7 @@
       "content": [
         {
           "type": "text",
-          "value": "IN SEARCH OF AN ICON OF THE VIRGIN MARY - A VILLAGE IN KYМИ IS IN TURMOIL. CHALKIS, 26. (From our correspondent)."
+          "value": "IN SEARCH OF AN ICON OF THE VIRGIN MARY - A VILLAGE IN KYMI IS IN TURMOIL. CHALKIS, 26. (From our correspondent)."
         },
         {
           "type": "text",
@@ -392,23 +392,23 @@
       "sources": [
         {
           "type": "efimerida",
-          "name": "Ακρόπολις",
+          "name": "Akropolis",
           "date": "1949-09-27",
-          "provider": "Αρχείο Θανάσης Βέμπος"
+          "provider": "Thanasis Vempos archive"
         },
         {
           "type": "contributor",
-          "name": "Θανασης Βέμπος",
-          "role": "Συγγραφέας - Ερευνητής",
+          "name": "Thanasis Vempos",
+          "role": "Author and researcher",
           "links": [
             {
               "type": "external",
-              "title": "Βιβλίο- Το Πνεύμα του Χρόνου",
+              "title": "Book: To Pnevma tou Chronou [The Spirit of Time]",
               "link": "https://www.daidaleos.gr/shop/to-pnevma-tou-xronou/"
             },
             {
               "type": "external",
-              "title": "Προσωπική Σελίδα",
+              "title": "Personal page",
               "link": "https://vembos.gr"
             }
           ]
@@ -459,7 +459,7 @@
       "id": "133",
       "title": "1949 - Excavations for the Icon of the Virgin Mary Chrysochera",
       "slug": "eis-tis-konistreis-tis-evoias",
-      "author": "Β. ΠΛΑΤΗΣ.",
+      "author": "V. Platis",
       "date": "1949-09-27",
       "excerpt": "The excavations for the discovery of the icon of the Virgin Mary Chrysochera continue, with testimonies from priests and pilgrims from surrounding villages.",
       "locationTags": [
@@ -514,23 +514,23 @@
       "sources": [
         {
           "type": "efimerida",
-          "name": "Ακρόπολις",
+          "name": "Akropolis",
           "date": "1949-09-27",
-          "provider": "Αρχείο Θανάσης Βέμπος"
+          "provider": "Thanasis Vempos archive"
         },
         {
           "type": "contributor",
-          "name": "Θανασης Βέμπος",
-          "role": "Συγγραφέας - Ερευνητής",
+          "name": "Thanasis Vempos",
+          "role": "Author and researcher",
           "links": [
             {
               "type": "external",
-              "title": "Βιβλίο- Το Πνεύμα του Χρόνου",
+              "title": "Book: To Pnevma tou Chronou [The Spirit of Time]",
               "link": "https://www.daidaleos.gr/shop/to-pnevma-tou-xronou/"
             },
             {
               "type": "external",
-              "title": "Προσωπική Σελίδα",
+              "title": "Personal page",
               "link": "https://vembos.gr"
             }
           ]
@@ -581,7 +581,7 @@
       "id": "134",
       "title": "1950 - Vision of the Virgin Mary in Limni, Euboea",
       "slug": "orama-panagias-limni-1950",
-      "author": "Εθνος",
+      "author": "Ethnos",
       "date": "1950-06-14",
       "excerpt": "Testimonies of young people about an appearance of the Virgin Mary in Limni, Euboea, causing emotion and a flood of pilgrims to the site of 'Kanalakia'.",
       "locationTags": [
@@ -624,23 +624,23 @@
       "sources": [
         {
           "type": "efimerida",
-          "name": "Εθνος",
-          "date": "14 Ιουνίου 1950",
-          "provider": "Αρχείο Θανάσης Βέμπος"
+          "name": "Ethnos",
+          "date": "14 June 1950",
+          "provider": "Thanasis Vempos archive"
         },
         {
           "type": "contributor",
-          "name": "Θανασης Βέμπος",
-          "role": "Συγγραφέας - Ερευνητής",
+          "name": "Thanasis Vempos",
+          "role": "Author and researcher",
           "links": [
             {
               "type": "external",
-              "title": "Βιβλίο- Το Πνεύμα του Χρόνου",
+              "title": "Book: To Pnevma tou Chronou [The Spirit of Time]",
               "link": "https://www.daidaleos.gr/shop/to-pnevma-tou-xronou/"
             },
             {
               "type": "external",
-              "title": "Προσωπική Σελίδα",
+              "title": "Personal page",
               "link": "https://vembos.gr"
             }
           ]
@@ -691,7 +691,7 @@
       "id": "135",
       "title": "1954 - The Discovery of the Icon of Saint Basil",
       "slug": "aneuresis-eikonos-agii-vasiliou",
-      "author": "Ν. ΑΦΕΝΤΑΚΗΣ",
+      "author": "N. Afentakis",
       "date": "1954-05-17",
       "excerpt": "The procession for the discovery of the icon of Saint Basil in the area of Oreos, guided by Maria Karagkouni and visions of sacred relics.",
       "locationTags": [
@@ -734,23 +734,23 @@
       "sources": [
         {
           "type": "efimerida",
-          "name": "βραδυνη",
+          "name": "I Vradyni",
           "date": "17/5/1954",
-          "provider": "Αρχείο Θανάσης Βέμπος"
+          "provider": "Thanasis Vempos archive"
         },
         {
           "type": "contributor",
-          "name": "Θανασης Βέμπος",
-          "role": "Συγγραφέας - Ερευνητής",
+          "name": "Thanasis Vempos",
+          "role": "Author and researcher",
           "links": [
             {
               "type": "external",
-              "title": "Βιβλίο- Το Πνεύμα του Χρόνου",
+              "title": "Book: To Pnevma tou Chronou [The Spirit of Time]",
               "link": "https://www.daidaleos.gr/shop/to-pnevma-tou-xronou/"
             },
             {
               "type": "external",
-              "title": "Προσωπική Σελίδα",
+              "title": "Personal page",
               "link": "https://vembos.gr"
             }
           ]
@@ -825,8 +825,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Νικόλαος Πολίτης",
-          "title": "Μελεται περι του βίου και της γλώσσης του Ελληνικού Λαού - Παραδόσεις Μερος Β",
+          "name": "Nikolaos G. Politis",
+          "title": "Studies on the Life and Language of the Greek People – Paradoseis [Traditions], part B",
           "year": "1904",
           "pages": "1141"
         }
@@ -902,8 +902,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Νικόλαος Πολίτης",
-          "title": "Μελεται περι του βίου και της γλώσσης του Ελληνικού Λαού - Παραδόσεις Μερος Β",
+          "name": "Nikolaos G. Politis",
+          "title": "Studies on the Life and Language of the Greek People – Paradoseis [Traditions], part B",
           "year": "1904",
           "pages": "1119-1142"
         }
@@ -983,8 +983,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Νικόλαος Πολίτης",
-          "title": "Μελεται περι του βίου και της γλώσσης του Ελληνικού Λαού - Παραδόσεις Μερος Β",
+          "name": "Nikolaos G. Politis",
+          "title": "Studies on the Life and Language of the Greek People – Paradoseis [Traditions], part B",
           "year": "1904",
           "pages": "1119-1142"
         }
@@ -1064,13 +1064,13 @@
       "sources": [
         {
           "type": "efimerida",
-          "name": "Αθηναϊκή εφημερίδα",
-          "date": "Μάρτιος 1893"
+          "name": "Athenian newspaper",
+          "date": "March 1893"
         },
         {
           "type": "book",
-          "name": "Νικόλαος Πολίτης",
-          "title": "Μελεται περι του βίου και της γλώσσης του Ελληνικού Λαού - Παραδόσεις Μερος Β",
+          "name": "Nikolaos G. Politis",
+          "title": "Studies on the Life and Language of the Greek People – Paradoseis [Traditions], part B",
           "year": "1904",
           "pages": "1119-1142"
         }
@@ -1143,7 +1143,7 @@
           "value": "...Some days ago on Praxitelous Street the neighborhood was thrown into turmoil by stone showers directed at certain houses on this street. A stone shower that would begin regularly, as if complying with the new police regulation, starting at 9:30 in the evening and ending at midnight."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The Turmoil of the Neighborhood"
         },
         {
@@ -1159,7 +1159,7 @@
           "value": "The peculiar story continues still."
         }
       ],
-      "source": "Εφημερίδα Εμπρος - 28 Μαΐου 1909",
+      "source": "Empros - 28 May 1909",
       "seo": {
         "metaTitle": "1909 - Stone Showers in Piraeus | Strange Phenomena | haunted.gr",
         "metaDescription": "Mysterious stone-throwings on Praxitelous Street in Piraeus in 1909.",
@@ -1240,10 +1240,10 @@
       "sources": [
         {
           "type": "book",
-          "name": "Εφημερίδα Θάρρος Δράμας",
-          "title": "Μαζικό Όραμα της Παναγίας στον Πειραιά 1929",
+          "name": "Tharros (Drama) newspaper",
+          "title": "Mass Vision of the Virgin Mary in Piraeus, 1929",
           "year": "1929",
-          "date": "19 Αυγούστου 1929",
+          "date": "19 August 1929",
           "pages": "1"
         }
       ],
@@ -1351,7 +1351,7 @@
         {
           "type": "book",
           "name": "-",
-          "title": "Εφημερίδα Εμπρός",
+          "title": "Empros newspaper",
           "year": "1953",
           "pages": ""
         }
@@ -1470,8 +1470,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1935",
           "pages": "3"
         }
@@ -1566,8 +1566,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1936",
           "pages": "2"
         }
@@ -1657,7 +1657,7 @@
           "value": "The said house belonged to the recently deceased Ioannis Kissavos, formerly publisher of a provincial newspaper in Agrinio, who in his last years had become obsessively involved with spiritualism, hypnotism and other psychic phenomena. Due to his pursuits he had become rather eccentric and lived as a hermit in a hut outside his house, where he lived seeing no one and conducting experiments."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "How he died"
         },
         {
@@ -1669,7 +1669,7 @@
           "value": "One day exactly before his death he summoned the neighbors — something he was never in the habit of doing — and told them that the previous night, while he was awake, invisible mysterious forces lifted his body several meters off the floor and while he was floating in the void, let him fall down. Due to the fall, he injured himself seriously and felt that he was going to die. Indeed, the following day he passed away at the age of 75 and was buried in the Agrinio cemetery."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The phenomena"
         },
         {
@@ -1704,8 +1704,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Δ. Κασολας",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "D. Kasolas",
+          "title": "Akropolis newspaper",
           "year": "1938",
           "pages": "3"
         }
@@ -1757,7 +1757,7 @@
       "id": "398",
       "title": "Solving an Arson Case Through Thought Transmission - 1930",
       "slug": "epilysi-ypothesi-empirismou-me-diabasi-skipseos-1930",
-      "author": "Ν. Αρχιμανδρίτου",
+      "author": "N. Archimandritou",
       "date": "1930-11-12",
       "excerpt": "A police officer extracts a confession of arson through a telepathic question during the interrogation of a burglar.",
       "locationTags": [
@@ -1828,8 +1828,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Ν. Αρχιμανδρίτου",
-          "title": "Αστυνομικά Χρονικά",
+          "name": "N. Archimandritou",
+          "title": "Astynomika Chronika [Police Chronicles]",
           "year": "1955",
           "pages": "2129-2136"
         }
@@ -1879,7 +1879,7 @@
       "id": "399",
       "title": "The Missing Person Case and Psychical Research in Criminology - 1934",
       "slug": "ypothesi-exafanisis-kai-ekpaideysi-astynomikon-1934",
-      "author": "Ν. Αρχιμανδρίτου",
+      "author": "N. Archimandritou",
       "date": "1934-06-27",
       "excerpt": "Police investigation of an elderly man's disappearance with the help of an intuitive individual and an analysis of psychological approaches in criminology.",
       "locationTags": [
@@ -2038,8 +2038,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Ν. Αρχιμανδρίτου",
-          "title": "Αστυνομικά Χρονικά",
+          "name": "N. Archimandritou",
+          "title": "Astynomika Chronika [Police Chronicles]",
           "year": "1955",
           "pages": "2129-2136"
         }
@@ -2123,7 +2123,7 @@
           "value": "He is a likable little boy, with lively and intelligent black eyes, who entering adolescence becomes, at certain moments, according to scientific explanations, a kind of radioactive body, and under the influence of subconscious impressions, radiates energy into his environment, which causes all these strange phenomena in his house, which is near the Agia Eleousa stop in Kallithea."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "When the Phenomena Began"
         },
         {
@@ -2139,7 +2139,7 @@
           "value": "Among the first inexplicable phenomena was the following: One day the house's residents woke up and saw the flowers in the courtyard cut and thrown on the ground. Especially the flowers on the staircase had been slashed and not one was left intact. They thought, as was natural, that some bad neighbor or street children had cut the flowers. But the phenomena were repeated in a much more astounding manner this time."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Spontaneous Fires"
         },
         {
@@ -2179,7 +2179,7 @@
           "value": "All of this might perhaps seem exaggerated but it is absolutely true because... the phenomena were repeated in the presence of credible witnesses..."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Objects that Float"
         },
         {
@@ -2226,8 +2226,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1931",
           "pages": "3"
         }
@@ -2332,7 +2332,7 @@
         },
         {
           "type": "text",
-          "value": "The patient then told them that the priest was at this moment at Malliароpoulos's coffee house drinking. To verify that he was indeed there, they ran to the coffee house the ill man had mentioned and indeed found the priest there drinking, and brought him to the house."
+          "value": "The patient then told them that the priest was at this moment at Malliaropoulos's coffee house drinking. To verify that he was indeed there, they ran to the coffee house the ill man had mentioned and indeed found the priest there drinking, and brought him to the house."
         },
         {
           "type": "text",
@@ -2366,8 +2366,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1934",
           "pages": "2"
         }
@@ -2511,8 +2511,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Το Άστυ",
-          "title": "Εφημερίδα Το Άστυ",
+          "name": "To Asty",
+          "title": "To Asty newspaper",
           "year": "1906",
           "pages": "1"
         }
@@ -2603,7 +2603,7 @@
           "value": "But before we present the details recounted to us by the gracious lady, with the stamp of terror on her face, we give a picture of yesterday's situation and yesterday's phenomena."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The Haunted Villa"
         },
         {
@@ -2651,7 +2651,7 @@
           "value": "In the afternoon, the stone-throwing was repeated, in the presence of police officers and journalists. This gave the opportunity for an important finding to be made. Until then, the starting point of the stone-throwings had been considered to be the fairly large garden extending to the back alley from the house. However, it was now noticed that the stones fall from above. It also seems that the throwing of the stones occurs from a small window next to the servants' staircase, whose pane had a fresh hole. Through this hole, the ethereal hand of a ghost, or the living hand of a criminal or madman, throws the stones toward the lower floor."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Why Don't They Open It"
         },
         {
@@ -2667,7 +2667,7 @@
           "value": "The latter, after requesting information by phone about why he was being asked to return, was also sent a supplementary message and it seems he will return. But even if he doesn't come, the police are determined to open the apartment to conduct a search, awaiting the view of the Prosecutor, who was informed of the case the day before yesterday."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "What Mrs. Nomikou Says"
         },
         {
@@ -2691,7 +2691,7 @@
           "value": "Our maidservant saw yesterday afternoon (Sunday) a person at the window and ran terrified to tell us."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "What She Imagines"
         },
         {
@@ -2703,7 +2703,7 @@
           "value": "'Then why were they stoning you?' 'It seems the other one got locked upstairs. The others, to help him escape, started throwing stones in order to frighten us and make us leave. But since we're staying, this festival continues. But then again, I don't know... It could be ghosts, it could be telekinetic phenomena.'"
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "What Is Believed"
         },
         {
@@ -2731,7 +2731,7 @@
           "value": "'I saw him alive and in the flesh,' she answers. 'A pale and stocky man, with a mustache and disheveled hair.'"
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Other Phenomena"
         },
         {
@@ -2751,7 +2751,7 @@
           "value": "Everyone knows that in the closed apartment of Mr. Vogatzis there are silk carpets of great value. To obtain them, any criminal would be willing to risk their freedom and even play the part of a ghost."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Others Also Saw Him"
         },
         {
@@ -2762,8 +2762,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ταχυδρόμος της Βορείου Ελλάδος",
-          "title": "Εφημερίδα Ταχυδρόμος της Βορείου Ελλάδος",
+          "name": "Tachydromos tis Voreiou Ellados",
+          "title": "Tachydromos tis Voreiou Ellados newspaper",
           "year": "1933",
           "pages": "1"
         }
@@ -2905,8 +2905,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1938",
           "pages": "5"
         }
@@ -3033,8 +3033,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1934",
           "pages": ""
         }
@@ -3110,7 +3110,7 @@
       "id": "454",
       "title": "The Vampire Must Be Burned for the Village to Find Peace - Steiri 1953",
       "slug": "prepei-na-kaei-o-vrykolakas-steiri-1953",
-      "author": "Θ. Δράκος",
+      "author": "Th. Drakos",
       "date": "1953-03-05",
       "excerpt": "In Steiri, Boeotia, residents demand the exhumation and burning of a ‘vampire’. Angelos Tanagras offers psychophysiological explanations for the phenomena.",
       "locationTags": [
@@ -3213,7 +3213,7 @@
           "value": "But they are not the only ones who are dumbfounded in this case. Before continuing our investigation, however, we wanted to see what exactly the views of the President of the Society for Psychical Research, Mr. Angelos Tanagras, are."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "What Mr. Tanagras says"
         },
         {
@@ -3271,8 +3271,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1953",
           "pages": "3"
         }
@@ -3421,7 +3421,7 @@
           "value": "The same is said by all the neighbours, on whom the manifestation of the telekinetic phenomena has made an exceptional impression."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "What Mr. Tanagras says"
         },
         {
@@ -3456,8 +3456,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1937",
           "pages": ""
         }
@@ -3601,8 +3601,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Στερεά Ελλάς",
-          "title": "Εφημερίδα Στερεά Ελλάς",
+          "name": "Sterea Ellas",
+          "title": "Sterea Ellas newspaper",
           "year": "1927",
           "pages": "1"
         }
@@ -3744,7 +3744,7 @@
           "value": "Wishing, however, to remain within the realm of positive facts, we shall record here, word for word, the communications of Mr. Tsiknopoulos and the other reliable persons who saw and perceived these supernatural appearances. For it is precisely 'appearances' that are involved, along with the names of the eyewitnesses and the images of the supernatural representations that appeared."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "THE MYSTERIOUS DWELLING"
         },
         {
@@ -3772,7 +3772,7 @@
           "value": "This house belongs to the landowner Mr. Th. Kritsis and it seems it was built on top of an ancient church, though it is unknown which one."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "THE SUPERNATURAL REPRESENTATIONS"
         },
         {
@@ -3820,7 +3820,7 @@
           "value": "With careful observation, lines are discernible that form garments, more likely of an ancient Greek woman, that is a goddess or a priestly figure."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "HOW THE PHENOMENON IS EXPLAINED"
         },
         {
@@ -3936,7 +3936,7 @@
           "value": "This image is the most vivid of all the others. Towards it will be directed the attention of anyone who wishes to offer a faithful and precise explanation, for it presents, in contrast to almost all the others, a certain regularity from a proportional point of view."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "WHAT MR. TSIKNOPOULOS SAYS"
         },
         {
@@ -3955,8 +3955,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Χρόνος",
-          "title": "Εφημερίδα Χρόνος",
+          "name": "Chronos",
+          "title": "Chronos newspaper",
           "year": "1908",
           "pages": "2"
         }
@@ -4070,7 +4070,7 @@
           "value": "And Mr. Tanagras, we assume, will find himself in a difficult position to determine exactly what is involved, from the following faithful description of the strange events, as recounted by the affected villagers."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "First appearance"
         },
         {
@@ -4086,7 +4086,7 @@
           "value": "He then noticed that the sound was coming from behind a dense thicket of brambles. Somewhat alarmed, he prepared his weapon and tried to get up."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "A golden shadow"
         },
         {
@@ -4110,7 +4110,7 @@
           "value": "The unfortunate Karamegdanis was paralysed with terror. With widened eyes he observed the monstrous creature, which was wrapped in a kind of yellow shroud, had a head resembling that of a jackal, with short hair and a golden face. The hands and feet of the mummy were dark red. A heavy odour emanated from this human monster."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The mummy takes the weapon"
         },
         {
@@ -4142,7 +4142,7 @@
           "value": "They raised their weapons and, in great fear, discerned under the strong glare of the full moon the living mummy, exactly as the field guard had described it, emerging from the shadow of the rock, enormous, golden, majestic."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "They shoot, in vain"
         },
         {
@@ -4193,8 +4193,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Η Ελληνική",
-          "title": "Εφημερίδα Η Ελληνική",
+          "name": "I Elliniki",
+          "title": "I Elliniki newspaper",
           "year": "1932",
           "pages": ""
         }
@@ -4337,8 +4337,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Tαχυδρόμος Ομόνοια",
-          "title": "Εφημερίδα Tαχυδρόμος-Ομόνοια",
+          "name": "Tachydromos – Omonoia",
+          "title": "Tachydromos – Omonoia newspaper",
           "year": "1937",
           "pages": ""
         }
@@ -4481,8 +4481,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Η Απογευματινή",
-          "title": "Εφημερίδα Η Απογευματινή",
+          "name": "Apogevmatini",
+          "title": "Apogevmatini newspaper",
           "year": "1934",
           "pages": ""
         }
@@ -4553,7 +4553,7 @@
       "id": "466",
       "title": "The Astonishing Phenomena of Divri - 1929",
       "slug": "katapliktika-fainomena-divris-1929",
-      "author": "Κ. Φαλτάιτς",
+      "author": "K. Faltaits",
       "date": "1929-09-02",
       "excerpt": "Large stones that do not strike and fires that burn clothes but not human flesh convulse Divri. The case of Eftychia Pantazi causes upheaval throughout the village.",
       "locationTags": [
@@ -4581,7 +4581,7 @@
           "value": "It is difficult to establish facts and it is not easy to refute written records. For this reason, reports of psychical phenomena should always be drawn up on the spot by those who observed them."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "When did the phenomena cease"
         },
         {
@@ -4625,7 +4625,7 @@
           "value": "'Our Community is poor,' says the President of Divri, Mr. Kourathanas. 'If the Community had the financial means, we would give a credit for them to leave the village for a while. But the Community is very poor.'"
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The automatic flames"
         },
         {
@@ -4649,7 +4649,7 @@
           "value": "'This is called in science acaia,' Mr. Garthikis explains. 'That is, a fire that does not burn flesh and burns only clothes and objects.'"
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "We leave Divri"
         },
         {
@@ -4672,8 +4672,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Η Βραδυνή",
-          "title": "Εφημερίδα Η Βραδυνή",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
           "year": "1929",
           "pages": "02.09.1929"
         }
@@ -4765,7 +4765,7 @@
           "value": "And immediately they all got up and came outside in terror. Their first task was to check whether someone was on the roof tiles of the house playing a prank, perhaps a fellow-villager who wanted to amuse them, even in this peculiar way."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "A night outdoors"
         },
         {
@@ -4793,7 +4793,7 @@
           "value": "A little later the stoning stopped, but the residents of the stoned house spent the night outside."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The police are called"
         },
         {
@@ -4844,8 +4844,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1933",
           "pages": "2"
         }
@@ -4909,7 +4909,7 @@
       "id": "470",
       "title": "The White Ghost of the Depo Appears Every Night - 1933",
       "slug": "lefko-fantasma-ntepo-1933",
-      "author": "Α. Θνητός",
+      "author": "A. Thnitos",
       "date": "1933-06-12",
       "excerpt": "Residents' accounts of the appearance of a white spectre at the Depo of Thessaloniki. The phenomenon causes upheaval, religious fervour and hypotheses about a miracle.",
       "locationTags": [
@@ -4926,7 +4926,7 @@
       },
       "content": [
         {
-          "type": "text",
+          "type": "heading",
           "value": "The White Ghost of the Depo Appears Every Night"
         },
         {
@@ -4950,7 +4950,7 @@
           "value": "In any case, the miracle happened. In the excitable imagination of simple people or in reality, it does not matter. The fact is one: that an entire neighbourhood near the Depo is in turmoil. After more than thirty years of rest and obscurity, there appeared a saint according to some, a priest dressed all in white according to others, a white spectre according to yet others."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The appearance"
         },
         {
@@ -4966,7 +4966,7 @@
           "value": "Frightened, he called his mother, but the spectre had disappeared. Since then, as he says, many others have seen it."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The little one's miracle"
         },
         {
@@ -4978,7 +4978,7 @@
           "value": "He claimed that the spectre entered an opening beneath a rock, a hole that - according to the children - had not existed before."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The fulfilled appointment"
         },
         {
@@ -4990,7 +4990,7 @@
           "value": "After the disappearance, the area was filled with the scent of incense."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "And... a little treasure"
         },
         {
@@ -5017,8 +5017,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Μακεδονία",
-          "title": "Εφημερίδα Μακεδονία",
+          "name": "Makedonia",
+          "title": "Makedonia newspaper",
           "year": "1933",
           "pages": "1"
         }
@@ -5082,7 +5082,7 @@
       "id": "474",
       "title": "Communication with the Dead - Spiritualism - Psychophysiology 1935 (Part 3)",
       "slug": "epikoinonia-me-nekrous-pnevmatismos-psychofysiologia-1935-meros-3",
-      "author": "Φώτος Γιοφύλλης",
+      "author": "Fotos Giofyllis",
       "date": "1935-01-24",
       "excerpt": "Interview with Angelos Tanagras on whether communication with the dead is possible, the position of psychophysiology and his disagreement with spiritualism.",
       "locationTags": [
@@ -5155,7 +5155,7 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Εθνική Σημαία",
+          "name": "Ethniki Simaia",
           "date": "1935-01-24"
         }
       ],
@@ -5197,7 +5197,7 @@
       "title": "Reportage: Telekinetic Phenomena in Vythos, Kozani - 1952",
       "slug": "tilekinitika-fainomena-vythos-kozanis-1952",
       "date": "1952-01-31",
-      "author": "Ακρόπολις",
+      "author": "Akropolis",
       "excerpt": "Telekinetic phenomena in Vythos, Kozani in 1952: objects that move, icons that fall and villagers who speak of vampirism after the death of the grandmother.",
       "image": {
         "src": "/images/efimerides/tilekinitika-fainomena-vythos-kozanis-1952.webp",
@@ -5273,7 +5273,7 @@
         }
       ],
       "source": {
-        "publication": "Ακρόπολις",
+        "publication": "Akropolis",
         "date": "31.01.1952",
         "page": "2"
       },
@@ -5329,7 +5329,7 @@
       "id": "481",
       "title": "Police Circular on Telekinetic Phenomena",
       "slug": "astynomiki-egkyklios-tilekinitika-fainomena-1938",
-      "author": "Εθνος",
+      "author": "Ethnos",
       "date": "1938-05-11",
       "excerpt": "The Gendarmerie Headquarters issues a circular following the events in Thasos, asking the police authorities to consult scientific societies before proceeding with prosecutions for telekinetic phenomena.",
       "image": {
@@ -5353,8 +5353,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Έθνος",
-          "title": "Εφημερίδα Έθνος",
+          "name": "Ethnos",
+          "title": "Ethnos newspaper",
           "year": "1938",
           "pages": "1"
         }
@@ -5424,7 +5424,7 @@
           "value": "Accordingly, Mr. G. Floudas, director of Psychical Research in Patras, disagrees with Mr. A. Tanagras, since he accepts the communication of souls after death with those still living."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "THE GHOST OF RIO"
         },
         {
@@ -5448,7 +5448,7 @@
           "value": "What Mr. Floudas mentions in his communications has also been heard by this writer. Once, having gone to Rio to hear the brigand leader Skartsoras recount his life story, I heard there a multitude of legends about the disappearance of soldier-sentries and the appearance of the mysterious ghost of that most ancient fortress…"
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "THE EXPERIMENTS OF THE SOCIETY"
         },
         {
@@ -5543,8 +5543,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Εθνική Σημαία",
-          "title": "Εφημερίδα Εθνική Σημαία",
+          "name": "Ethniki Simaia",
+          "title": "Ethniki Simaia newspaper",
           "year": "1935",
           "pages": "25.01.1935"
         }
@@ -5576,7 +5576,7 @@
       "title": "Mysterious Stone-throwing at 2 Houses – Tsitalia, Arcadia 1934",
       "slug": "lithovolismos-arkadia-1934",
       "date": "1934-04-22",
-      "source": "Κυνουριακό Βήμα",
+      "source": "Kynouriako Vima",
       "excerpt": "Stones falling on two houses in Tsitalia, Arcadia. Some spoke of a prank, while there were claims of telekinetic phenomena.",
       "image": {
         "src": "/images/efimerides/lithovolismos-arkadia-1934.webp",
@@ -5615,8 +5615,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Κυνουριακό Βήμα",
-          "title": "Εφημερίδα Κυνουριακό Βήμα",
+          "name": "Kynouriako Vima",
+          "title": "Kynouriako Vima newspaper",
           "year": "1934",
           "pages": "22.04.1934"
         }
@@ -5727,10 +5727,10 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1935",
-          "pages": "23.07.1935, σελ 3"
+          "pages": "23.07.1935, p. 3"
         }
       ],
       "tags": [
@@ -5833,8 +5833,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Αναγέννησις",
-          "title": "Εφημερίδα Αναγέννησις",
+          "name": "Anagennisis",
+          "title": "Anagennisis newspaper",
           "year": "1953",
           "pages": "10.12.1953"
         }
@@ -5880,7 +5880,7 @@
       },
       "content": [
         {
-          "type": "text",
+          "type": "heading",
           "value": "The Most Curious Experiments of the Corfu Spiritualist Association"
         },
         {
@@ -5935,8 +5935,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ασύρματος",
-          "title": "Εφημερίδα Ασύρματος",
+          "name": "Asyrmatos",
+          "title": "Asyrmatos newspaper",
           "year": "1939",
           "pages": "24.07.1939"
         }
@@ -6035,8 +6035,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Εθνικός Κήρυξ",
-          "title": "Εφημερίδα Εθνικός Κήρυξ",
+          "name": "Ethnikos Kiryx",
+          "title": "Ethnikos Kiryx newspaper",
           "year": "1933",
           "pages": "18.12.1933"
         }
@@ -6068,7 +6068,7 @@
       "title": "Ghost Boat Appears in the Saronic Gulf – 1934",
       "slug": "kaiki-fantasma-saronikos-1934",
       "date": "1934-04-29",
-      "source": "Απογευματινή",
+      "source": "Apogevmatini",
       "excerpt": "Four fishermen of the Saronic Gulf claim that for four consecutive nights they saw a misty boat with women's voices and melodic songs, which sank each time they approached. Angelos Tanagras provides a scientific explanation.",
       "image": {
         "src": "/images/efimerides/kaiki-fantasma-1934.webp",
@@ -6219,10 +6219,10 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Απογευματινή",
-          "title": "Εφημερίδα Απογευματινή",
+          "name": "Apogevmatini",
+          "title": "Apogevmatini newspaper",
           "year": "1934",
-          "pages": "29.04.1934, σελ. 1"
+          "pages": "29.04.1934, p. 1"
         }
       ],
       "tags": [
@@ -6260,7 +6260,7 @@
       "title": "Stone-throwing at Houses on Agia Triada Street, Vyronas – 1933",
       "slug": "lithovolismos-agias-triadas-vyrona-1933",
       "date": "1933-08-25",
-      "source": "Θάρρος",
+      "source": "Tharros",
       "excerpt": "Mysterious stone-throwing targeting five or six houses on Vyronos Street in the Agia Triada neighborhood terrifies the residents, while the Police categorically deny any ghosts.",
       "image": {
         "src": "/images/efimerides/lithovroxi-vironas.webp",
@@ -6311,8 +6311,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Θάρρος",
-          "title": "Εφημερίδα Θάρρος",
+          "name": "Tharros",
+          "title": "Tharros newspaper",
           "year": "1933",
           "pages": "25.08.1933"
         }
@@ -6350,7 +6350,7 @@
       "slug": "vrochi-mystiriodon-lithon-fylakio-1937",
       "title": "A Rain of Mysterious Stones at a Guard Post - 1937",
       "date": "1937-01-24",
-      "source": "Ελληνικόν Μέλλον",
+      "source": "Ellinikon Mellon",
       "excerpt": "Telekinetic phenomena at a municipal tax checkpoint at the location Pigada, 6 kilometres outside Athens: a rain of mysterious stones every midnight, without breaking a single pane of glass or injuring anyone. Eyewitness accounts from staff.",
       "image": {
         "src": "/images/efimerides/vroxi-lithwn-fylakio.webp",
@@ -6385,10 +6385,10 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ελληνικόν Μέλλον",
-          "title": "Εφημερίδα Ελληνικόν Μέλλον",
+          "name": "Ellinikon Mellon",
+          "title": "Ellinikon Mellon newspaper",
           "year": "1937",
-          "pages": "24.01.1937, σελ. 3"
+          "pages": "24.01.1937, p. 3"
         }
       ],
       "tags": [
@@ -6467,7 +6467,7 @@
       "slug": "lithovolismos-froirio-kalamatas-1919",
       "title": "Stone-Throwing in the Frourio Quarter of Kalamata - 1919",
       "date": "1919-06-04",
-      "source": "Σημαία Καλαμών",
+      "source": "Simaia (Kalamata)",
       "excerpt": "The Frourio (Fortress) neighbourhood in Kalamata has been terrorised by nightly stone-throwing of unknown origin in 1919. Roof tiles are being smashed and the elderly women of the neighbourhood believe the stones are being hurled by diabolical agency.",
       "image": {
         "src": "/images/efimerides/lithovolismos-frourio-kalamata-1919.webp",
@@ -6490,10 +6490,10 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Σημαία Καλαμών",
-          "title": "Εφημερίδα Σημαία Καλαμών",
+          "name": "Simaia (Kalamata)",
+          "title": "Simaia (Kalamata) newspaper",
           "year": "1919",
-          "pages": "04.06.1919, σελ. 1"
+          "pages": "04.06.1919, p. 1"
         }
       ],
       "tags": [
@@ -6558,6 +6558,125 @@
       "subLocation": "Frourio",
       "lat": 37.0386,
       "lng": 22.1143
+    },
+    {
+      "id": 768,
+      "slug": "thoryvoi-monokatoikia-chaidariou-akrita-35-1967",
+      "title": "The noises in the Chaidari house (35 Akrita Street) - 1967",
+      "author": "M. LAM. (Apogevmatini)",
+      "date": "1967-07-11",
+      "excerpt": "The Chaidari security chief spends two hours alone at night in the house at 35 Akrita Street and hears noises and creaking himself. He puts them down to the concrete, but engineers disagree, and the Centre for Metaphysical Research, which went there with a medium, declares that it does not rule out a “spirit entity”.",
+      "image": {
+        "src": "/images/efimerides/thoryvoi-monokatoikia-chaidariou-akrita-35-1967.webp",
+        "alt": "The report “The chief of the Chaidari security branch also heard noises” in Apogevmatini, 11 July 1967, with a photograph of the representatives of the Centre for Metaphysical Research"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "“THE CHIEF OF THE CHAIDARI SECURITY BRANCH ALSO HEARD NOISES” — “SOMETHING IS GOING ON”, INSISTS THE CENTRE FOR METAPHYSICAL RESEARCH"
+        },
+        {
+          "type": "text",
+          "value": "To establish whether or not there was any basis to the noises heard in the detached house in Chaidari, the chief of the Security Branch of the Chaidari Gendarmerie, Mr Kyriakoulakos, decided to look into the matter himself. He asked the owner, Mrs Valentini Lazikidou, for the key, and on Saturday night he entered the house and stayed there for two hours."
+        },
+        {
+          "type": "text",
+          "value": "As we were informed, at first there was complete silence. Suddenly, at around two in the morning, faint noises and creaking were heard. Mr Kyriakoulakos stayed for quite some time longer and the noises were repeated. The head of Chaidari Security, however, attributed them to the contraction and expansion of the concrete slab and the plaster decorations."
+        },
+        {
+          "type": "text",
+          "value": "This view is opposed by technicians, engineers and architects, who stress that no structure like the house on Akrita Street can creak. Nor can the plasterwork cause noises, because there are plaster decorations in every building, and then every house ought to… creak."
+        },
+        {
+          "type": "text",
+          "value": "Meanwhile Mr Kon. Antonakeas and Mr Konst. Alexis, members of the board of the Centre for Metaphysical Research, sent us the following letter:"
+        },
+        {
+          "type": "text",
+          "value": "“Dear Editor, further to our letter of 10 July, we have the honour to inform you of the following: at midnight on Sunday 10/7/67, having come to an understanding with the local authorities of the Chaidari area, we went to the house at 35 Akrita Street, where the metaphysical phenomena occurred, accompanied by a very powerful medium of our Centre, in order to experiment and to establish the causes of the noises in the house."
+        },
+        {
+          "type": "text",
+          "value": "Unfortunately, however, despite our clear and categorical explanations of the method of the experiment and its difficulties, we were hindered by the many dozens of people who were lying in wait around the house, evidently to make our work harder. Naturally, those uninitiated in metaphysical and metapsychical problems are not in a position to understand what could have happened to the medium in such an electrified atmosphere. Nor can they understand that, if there are to be results, the conditions of the investigation must be favourable: order, mental calm and goodwill on the part of everyone present."
+        },
+        {
+          "type": "text",
+          "value": "Apart from this, and in support of the view that something else is going on in this house, the following also apply:"
+        },
+        {
+          "type": "text",
+          "value": "a) Mrs Valentini Lazikidou's house at 35 Akrita Street is far more beautiful, larger, more comfortable and generally better than the one where the family of Mr D. Tsolis now lives. It is therefore proven that some superior force compelled the former tenant to abandon the property."
+        },
+        {
+          "type": "text",
+          "value": "b) The rent of the house at 35 Akrita Street was cheaper than that of the new house Mr D. Tsolis rented after the events, and therefore there was no financial reason for him to abandon the property willingly."
+        },
+        {
+          "type": "text",
+          "value": "c) The tenant D. Tsolis stayed only 12 days in Mrs V. Lazikidou's house, and therefore there was no reason for him to leave suddenly a house that was better in every respect, especially when he had paid two months' rent in advance."
+        },
+        {
+          "type": "text",
+          "value": "d) The objection of some that the noises come from the contraction and expansion of the building materials and the plaster decorations does not hold from a technical point of view."
+        },
+        {
+          "type": "text",
+          "value": "Conclusion: in view of the above we responsibly declare that we do not rule out the existence of a spirit entity that wishes to appear and to communicate, in order to reveal important events. Scientific research is therefore required, so that the truth may be restored and the existing mystery cleared up; for us it does exist, and its solution will be a social and scientific necessity."
+        },
+        {
+          "type": "text",
+          "value": "Athens, 11/7/1967. For the Centre for Metaphysical Research: Kostas N. Antonakeas, engineer and author, Kostas P. Alexis, lieutenant colonel of the Engineers (retd).”"
+        },
+        {
+          "type": "text",
+          "value": "After this new announcement, the whole affair of the house with the suspicious noises becomes more complicated and a scientific investigation is imperative."
+        },
+        {
+          "type": "text",
+          "value": "In the photographs of the report: the representatives of the Centre for Metaphysical Research, Mr K. Antonakeas and Mr K. Alexis, set out their views to the newspaper's reporter; and curious passers-by who stop at every moment and look at the house in Chaidari, where the noises that have upset the area are heard."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Apogevmatini",
+          "title": "Apogevmatini newspaper",
+          "year": "1967",
+          "date": "11.07.1967",
+          "page": "p. 2",
+          "details": "With a letter from the Centre for Metaphysical Research (K. N. Antonakeas, K. P. Alexis) and photographs"
+        }
+      ],
+      "tags": [
+        "haunted house",
+        "noises",
+        "Chaidari",
+        "Centre for Metaphysical Research",
+        "Kostas Antonakeas",
+        "medium",
+        "1967"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Chaidari (35 Akrita Street)"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Chaidari (35 Akrita Street)",
+      "lat": 38.0105,
+      "lng": 23.664,
+      "seo": {
+        "metaTitle": "The haunted house of Chaidari, Athens (1967) | haunted.gr",
+        "metaDescription": "Athens, 1967: a police chief spends two hours at night in the haunted house of Chaidari and hears the noises too. A medium suspects a “spirit entity”.",
+        "canonical": "https://haunted.gr/en/efimerides/fainomena/thoryvoi-monokatoikia-chaidariou-akrita-35-1967",
+        "keywords": [
+          "haunted house Athens",
+          "haunted house Chaidari",
+          "Akrita Street 35",
+          "paranormal phenomena Greece 1967",
+          "medium haunted house"
+        ]
+      }
     }
   ],
   "seo": {

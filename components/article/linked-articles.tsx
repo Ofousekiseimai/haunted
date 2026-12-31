@@ -1,4 +1,6 @@
-import Link from "next/link";
+"use client";
+
+import Link, { useLocale } from "@/components/ui/locale-link";
 
 type LinkedArticleEntry = {
   slug?: string;
@@ -109,8 +111,9 @@ export function LinkedArticles({
   entries,
   fallbackCategoryKey,
   fallbackSubcategorySlug,
-  heading = "Συνδέεται με",
+  heading,
 }: Props) {
+  const locale = useLocale();
   const normalized = normalizeEntries(entries, fallbackCategoryKey, fallbackSubcategorySlug);
   if (!normalized.length) {
     return null;
@@ -118,7 +121,7 @@ export function LinkedArticles({
 
   return (
     <section className="space-y-4 rounded-xl border border-n-7 bg-n-8/80 p-6">
-      <h3 className="text-xl font-semibold text-n-1">{heading}</h3>
+      <h3 className="text-xl font-semibold text-n-1">{heading ?? (locale === "en" ? "Related to" : "Συνδέεται με")}</h3>
       <ul className="space-y-3">
         {normalized.map((item, index) => (
           <li key={`${item.href}-${index}`} className="space-y-1">

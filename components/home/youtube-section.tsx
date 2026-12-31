@@ -37,7 +37,12 @@ function getFallbackThumbnail(url: string, explicitId?: string) {
   return id ? `${YOUTUBE_THUMB_HOSTS[1]}/vi/${id}/hqdefault.jpg` : null;
 }
 
-function Rail({ playlist }: { playlist: YoutubePlaylist }) {
+// The catch-all rail carries a label, not a channel name; the rest are names.
+function channelName(channel: string, locale: Locale) {
+  return locale === "en" && channel === "Περισσότερες Εκπομπές" ? "More shows" : channel;
+}
+
+function Rail({ playlist, locale }: { playlist: YoutubePlaylist; locale: Locale }) {
   return (
     <div className="reel">
       {playlist.videos.map((video, index) => {
@@ -70,7 +75,7 @@ function Rail({ playlist }: { playlist: YoutubePlaylist }) {
               )}
               {video.duration && <span className="reel__time">{video.duration}</span>}
             </div>
-            <span className="mono mono--micro">{playlist.channel}</span>
+            <span className="mono mono--micro">{channelName(playlist.channel, locale)}</span>
             <span className="reel__title">{video.title}</span>
           </a>
         );
@@ -123,10 +128,10 @@ export function YoutubeSection({ data, locale = "el" }: { data: YoutubeData; loc
             <div key={`${playlist.channel}-${index}`} className="flex flex-col gap-4">
               {data.playlists.length > 1 && (
                 <span className="mono">
-                  {copy.channelPrefix} {playlist.channel}
+                  {copy.channelPrefix} {channelName(playlist.channel, locale)}
                 </span>
               )}
-              <Rail playlist={playlist} />
+              <Rail playlist={playlist} locale={locale} />
             </div>
           ))}
         </div>

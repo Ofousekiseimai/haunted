@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
 import { GuideLead, GuideSections } from "@/components/category/collection-guide";
 import { getCollectionGuide } from "@/lib/collection-guides";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
 
 import { Section } from "@/components/section";
@@ -50,29 +50,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     subcategory.articles.length,
     `Συλλογή ιστοριών για την ενότητα ${subcategory.subcategory}.`,
   );
-  // Always the served URL: stored seo.canonical values were stale (e.g. /laografia/nerades).
-  const canonical = `/laografia/${subcategory.subcategorySlug}`;
-
-  return {
+  return pageMetadata({
+    path: `/laografia/${subcategory.subcategorySlug ?? subcategory.slug}`,
+    locale,
     title,
     description,
-    alternates: {
-      canonical,
-    },
+    image: subcategory.articles.find((entry) => entry.image?.src)?.image?.src,
     keywords: subcategory.seo?.keywords,
-    openGraph: {
-      type: "website",
-      title,
-      description,
-      url: canonical,
-      images: [subcategory.articles.find((entry) => entry.image?.src)?.image?.src ?? DEFAULT_OG_IMAGE],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-    },
-  };
+  });
 }
 
 function getLocationLabel(article: LaografiaSubcategory["articles"][number]) {
@@ -122,7 +107,7 @@ export default async function LaografiaSubcategoryPage({ params }: PageProps) {
     notFound();
   }
 
-  const localizedCategory = translateCategoryLabel(subcategory.category, subcategory.category, locale);
+  const localizedCategory = translateCategoryLabel("laografia", subcategory.category, locale);
   const localizedSubcategory = translateSubcategoryLabel(
     subcategory.subcategorySlug ?? subcategory.slug,
     subcategory.subcategory,
@@ -142,11 +127,12 @@ export default async function LaografiaSubcategoryPage({ params }: PageProps) {
       <JsonLd
         data={collectionJsonLd({
           path: `/laografia/${subcategory.subcategorySlug}`,
-          name: subcategory.subcategory,
+          locale,
+          name: localizedSubcategory,
           description: guide?.description ?? subcategory.seo?.metaDescription,
           crumbs: [
-            { name: "Λαογραφία", path: "/laografia" },
-            { name: subcategory.subcategory, path: `/laografia/${subcategory.subcategorySlug}` },
+            { name: localizedCategory, path: "/laografia" },
+            { name: localizedSubcategory, path: `/laografia/${subcategory.subcategorySlug}` },
           ],
           items: subcategory.articles.map((entry) => ({
             name: entry.title,
@@ -172,9 +158,10 @@ export default async function LaografiaSubcategoryPage({ params }: PageProps) {
       )}
 
       <div className="recs">
-        {subcategory.articles.map((article) => (
+        {subcategory.articles.map((article, index) => (
           <CategoryArticleCard
             key={`${article.id}-${article.slug}`}
+            eager={index === 0}
             href={`/laografia/${subcategory.subcategorySlug}/${article.slug}`}
             title={article.title}
             excerpt={article.excerpt}

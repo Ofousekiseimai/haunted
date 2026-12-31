@@ -5,129 +5,10 @@
   "slug": "/efimerides/mageia",
   "articles": [
     {
-      "id": "146",
-      "title": "2023 - Nikolas Ntourtourekas: The 'Spy Spell' and the 'Dark' Ritual That Led to the Death of the 19-Year-Old",
-      "slug": "nikolas-ntourtourekas-ksorki-kataskopeysis-skoteini-teleti-thanatos-19xronou",
-      "author": "Σύνταξη in.gr",
-      "date": "2023-11-25",
-      "excerpt": "New revelations about the circumstances of death of the 19-year-old student in Spata, linked to black magic rituals.",
-      "locationTags": [
-        "Spata"
-      ],
-      "mainArea": "Attica",
-      "subLocation": "Spata",
-      "lat": 37.9628,
-      "lng": 23.9153,
-      "image": {
-        "src": "/images/efimerides/nikolas-ntourtourekas-2023.webp",
-        "alt": "Nikolas Ntourtourekas and ritual objects"
-      },
-      "content": [
-        {
-          "type": "text",
-          "value": "The family of 19-year-old student Nikolas Ntourtourekas, who was found dead in his room in Spata on July 14, 2022, is seeking answers about the objects he left behind, disputing the possibility of suicide."
-        },
-        {
-          "type": "text",
-          "value": "According to the program 'Light in the Tunnel', his mother found him hanged in his bedroom wardrobe, with his hands tied behind his back."
-        },
-        {
-          "type": "text",
-          "value": "The findings indicate involvement in black magic and occult rituals. A handwritten note was found titled 'Spy Spell', which appears to have been written the night of July 13th, during the year's largest full moon."
-        },
-        {
-          "type": "text",
-          "value": "In the dining room there were two red chairs and dark symbols, suggesting the possible presence of another person during the ritual."
-        },
-        {
-          "type": "text",
-          "value": "The note contained instructions for a ritual aimed at 'spying' on someone's feelings, with reference to specific ingredients. The last comment read: 'Leave it aside, ready for the next morning'. The next morning, Nikolas was found dead."
-        },
-        {
-          "type": "text",
-          "value": "His father mentioned that Nikolas had shown interest in Satanism, while his brother noticed distant behavior and involvement in dark practices, such as using black candles and drawing pentagrams."
-        }
-      ],
-      "source": "Προσαρμογή από πηγή: https://www.in.gr/2023/11/25/greece/nikolas-ntourtourekas-ksorki-kataskopeysis-kai-skoteini-teleti-pou-odigise-ston-thanato-ton-19xrono/",
-      "tags": [
-        "Mysterious Deaths",
-        "Black Magic",
-        "Spata",
-        "Spy Spell",
-        "Greece"
-      ],
-      "seo": {
-        "metaTitle": "Nikolas Ntourtourekas: Spy Spell Spata 2023 | Magic | haunted.gr",
-        "metaDescription": "Mysterious death of 19-year-old Nikolas Ntourtourekas in Spata 2022. Handwritten spy spell, black candles and pentagram discovered in his room.",
-        "canonical": "https://haunted.gr/efimerides/mageia/nikolas-ntourtourekas-ksorki-kataskopeysis-skoteini-teleti-thanatos-19xronou",
-        "keywords": [
-          "Nikolas Ntourtourekas Spata",
-          "spy spell",
-          "black magic Spata",
-          "mysterious death 2022",
-          "black magic ritual Attica",
-          "black candles pentagram",
-          "newspapers magic",
-          "magic Spata",
-          "dark ritual death",
-          "2023",
-          "Satanism Attica",
-          "magic Greece"
-        ],
-        "structuredData": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "2023 - Nikolas Ntourtourekas: The 'Spy Spell' and the 'Dark' Ritual That Led to the Death of the 19-Year-Old",
-          "description": "New revelations about the death of the 19-year-old in Spata and the black magic rituals related to the case.",
-          "inLanguage": "en",
-          "datePublished": "2023-11-25",
-          "dateModified": "2023-11-25",
-          "author": {
-            "@type": "Person",
-            "name": "Σύνταξη in.gr"
-          },
-          "image": "https://haunted.gr/images/efimerides/nikolas-ntourtourekas-2023.webp",
-          "articleSection": "Mysterious Deaths",
-          "keywords": [
-            "Mysterious Deaths",
-            "Spata",
-            "Black Magic",
-            "Spy Spell",
-            "Nikolas Ntourtourekas"
-          ],
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://haunted.gr/efimerides/mageia/nikolas-ntourtourekas-ksorki-kataskopeysis-skoteini-teleti-thanatos-19xronou"
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "haunted.gr",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://haunted.gr/haunted-logo.webp"
-            }
-          },
-          "spatialCoverage": {
-            "@type": "Place",
-            "name": "Attica",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Spata"
-            },
-            "geo": {
-              "@type": "GeoCoordinates",
-              "latitude": 37.9628,
-              "longitude": 23.9153
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "162",
       "title": "2018 - Black Magic Rituals and Voodoo Dolls in a Cave in Thermo – Terrified Residents",
       "slug": "teletes-mavris-mageias-kai-koukles-vountou-se-spilaio-sto-thermo",
-      "author": "Σύνταξη enikos.gr",
+      "author": "enikos.gr newsroom",
       "date": "2018-04-19",
       "excerpt": "Chilling finds reminiscent of black magic rituals were discovered in a cave in Petrochori Thermou, causing concern among residents.",
       "locationTags": [
@@ -156,7 +37,7 @@
           "value": "This discovery has caused concern among residents of Thermo, as the cave is located in an area where three mysterious and violent fire deaths have occurred, known as the 'dark triangle'. Residents fear that Satanist groups are active in the area."
         }
       ],
-      "source": "Προσαρμογή από πηγή: https://www.enikos.gr/society/teletes-mavris-mageias-kai-koukles-vountou-se-spilaio-sto-thermo/1135657/",
+      "source": "Adapted from: https://www.enikos.gr/society/teletes-mavris-mageias-kai-koukles-vountou-se-spilaio-sto-thermo/1135657/",
       "seo": {
         "metaTitle": "Voodoo Cave Thermo 2018: Dolls & Rituals | Magic | haunted.gr",
         "metaDescription": "Voodoo dolls, nails and ropes in a cave in Petrochori Thermou 2018. Three mysterious deaths in the area and residents' fears about Satanists.",
@@ -181,7 +62,7 @@
       "id": "163",
       "title": "2018 - They Even 'See' a Black Magic Ritual in the 2nd Industrial Area of Volos",
       "slug": "vlepoun-akomi-ke-teleti-mavris-magias-sti-v-viomichaniki-periochi-volou",
-      "author": "Σύνταξη e-thessalia.gr",
+      "author": "e-thessalia.gr newsroom",
       "date": "2018-01-20",
       "excerpt": "A blood-covered man appeared in the 2nd Industrial Area of Volos, with authorities investigating the possibility of his participation in a black magic ritual.",
       "locationTags": [
@@ -209,7 +90,7 @@
           "value": "Authorities continue their investigation to clarify the incident and locate the man."
         }
       ],
-      "source": "Προσαρμογή από πηγή: https://e-thessalia.gr/vlepoun-akomi-ke-teleti-mavris-magias-sti-v-viomichaniki-periochi-volou/",
+      "source": "Adapted from: https://e-thessalia.gr/vlepoun-akomi-ke-teleti-mavris-magias-sti-v-viomichaniki-periochi-volou/",
       "seo": {
         "metaTitle": "Black Magic Ritual Volos 2018 - Bloodied Man | Magic | haunted.gr",
         "metaDescription": "Blood-covered man in a black cloak appeared in the Industrial Area of Volos 2018. Police investigate possible participation in black magic ritual.",
@@ -234,7 +115,7 @@
       "id": "164",
       "title": "2013 - Black Magic Ritual in a Chapel in Vonitsa?",
       "slug": "teleti-mavris-magias-se-ekklisaki-stin-vonitsa",
-      "author": "Σύνταξη AgrinioNews.gr",
+      "author": "AgrinioNews.gr newsroom",
       "date": "2013-09-16",
       "excerpt": "Signs pointing to a black magic ritual were found in the chapel of Saint Nicholas near Vonitsa.",
       "locationTags": [
@@ -259,7 +140,7 @@
           "value": "The curtain in front of the sanctuary had been ripped, while various pharmaceutical preparations were found inside the sanctuary. The incident was reported to the police for further investigation."
         }
       ],
-      "source": "Προσαρμογή από πηγή: https://www.agrinionews.gr/τελετή-μαύρης-μαγείας-σε-εκκλησάκι-στ/",
+      "source": "Adapted from: https://www.agrinionews.gr/τελετή-μαύρης-μαγείας-σε-εκκλησάκι-στ/",
       "seo": {
         "metaTitle": "Black Magic Ritual in a Chapel in Vonitsa 2013 | Magic | haunted.gr",
         "metaDescription": "Signs of black magic ritual in the chapel of Saint Nicholas in Vonitsa 2013. Spilled oil, feathers pinned to icons and a dead bird.",
@@ -312,7 +193,6 @@
           "value": "During a visit to the monastery, we discovered shocking evidence: fallen crosses, crowns of thorns, graffiti referencing death, and bloodstains, revealing Satanic rituals taking place there."
         }
       ],
-      "source": "Προσαρμογή από πηγή: https://www.example.com",
       "seo": {
         "metaTitle": "Satanic Rituals at Franki Monastery Megara 2023 | Magic | haunted.gr",
         "metaDescription": "Chilling finds at the abandoned Franki Monastery in Megara 2023. Fallen crosses, bloodstains and Satanic rituals.",
@@ -365,7 +245,7 @@
           "value": "According to information from foninaousis.gr, this constitutes a black magic ritual."
         }
       ],
-      "source": "Προσαρμογή από πηγή: https://www.taxydromos.gr/ellada/543305/anatrichiastika-eyrimata-apo-teleti-mayris-mageias-se-parekklisi-sti-naoysa-eikona/",
+      "source": "Adapted from: https://www.taxydromos.gr/ellada/543305/anatrichiastika-eyrimata-apo-teleti-mayris-mageias-se-parekklisi-sti-naoysa-eikona/",
       "seo": {
         "metaTitle": "Black Magic Ritual in a Chapel in Naoussa 2015 | Magic | haunted.gr",
         "metaDescription": "Slaughtered pigeon and overturned icon found in the Holy Trinity Chapel at Naoussa Hospital 2015. Signs of black magic ritual.",
@@ -390,7 +270,7 @@
       "id": "147",
       "title": "2021 - Nea Erythraia: Shootings with Claims of Black Magic",
       "slug": "mageia-nearythraia-pyrovolismoi-2021",
-      "author": "Ανώνυμος Συγγραφέας",
+      "author": "Anonymous author",
       "date": "2021-01-01",
       "excerpt": "Violent incident resulting in the death of a worker, with claims of magical practices in northern Attica.",
       "locationTags": [
@@ -423,7 +303,7 @@
           "value": "The case raises questions about: 1) The danger posed by mentally ill individuals with a history of violence 2) Social responses to cases of magical delusion 3) The effectiveness of early intervention systems. The perpetrator was charged with homicide and illegal possession of a firearm."
         }
       ],
-      "source": "Προσαρμογή από πηγή: https://www.iefimerida.gr/ellada/pyrovolismoi-nea-erythraia-eheis-balei-ergati-mayri-mageia",
+      "source": "Adapted from: https://www.iefimerida.gr/ellada/pyrovolismoi-nea-erythraia-eheis-balei-ergati-mayri-mageia",
       "tags": [
         "Mysterious Deaths",
         "Black Magic",
@@ -501,7 +381,7 @@
       "id": "148",
       "title": "2025 - Heraklion: She Tried to Set Fire to Her House Because She Thought Someone Had Cast a... Spell on Her",
       "slug": "irakleio-fotia-spiti-magia",
-      "author": "Σύνταξη iefimerida.gr",
+      "author": "iefimerida.gr newsroom",
       "date": "2025-01-07",
       "excerpt": "A 62-year-old tried to set fire to her house in Heraklion, claiming a spell had been cast on her.",
       "locationTags": [
@@ -538,7 +418,7 @@
           "value": "Reports indicate that no fire broke out, as citizens, police officers and firefighters acted immediately. Officers from the Fire Investigation Unit of Heraklion Fire Brigade opened a case file for arson."
         }
       ],
-      "source": "Προσαρμογή από πηγή: https://www.iefimerida.gr/ellada/irakleio-pige-na-balei-fotia-sto-spiti-tis-epeidi-nomize-oti-tis-eihan-kanei-magia",
+      "source": "Adapted from: https://www.iefimerida.gr/ellada/irakleio-pige-na-balei-fotia-sto-spiti-tis-epeidi-nomize-oti-tis-eihan-kanei-magia",
       "tags": [
         "Mysterious Deaths",
         "Black Magic",
@@ -616,7 +496,7 @@
       "id": "149",
       "title": "2008 - Black Magic Rituals in the Para-judicial Network?",
       "slug": "kai-teletes-mayris-mageias-sto-paradikastiko-kyklwma",
-      "author": "Σύνταξη tovima.gr",
+      "author": "tovima.gr newsroom",
       "date": "2008-11-24",
       "excerpt": "The para-judicial network reveals links with black magic rituals, aimed at gaining favor from the Justice system and facilitating banking transactions.",
       "locationTags": [
@@ -625,8 +505,8 @@
       "mainArea": "Athens",
       "subLocation": "Kato Patisia",
       "image": {
-        "src": "/images/efimerides/mayri-mageia-dikastiko.webp",
-        "alt": "Scene from the courts"
+        "src": "/images/efimerides/mayri-magia-dikastiko.webp",
+        "alt": "Book with pentagrams and magic symbols among white candles"
       },
       "content": [
         {
@@ -635,7 +515,7 @@
         },
         {
           "type": "text",
-          "value": "Kechagiас, presenting himself as a businessman, exploited his 'connections' to receive favorable treatment from the Justice system. On June 23, 2004, Kechagiас drew up a private agreement with a private author of 'black magic' books, aimed at facilitating banking transactions, mainly for obtaining loans."
+          "value": "Kechagias, presenting himself as a businessman, exploited his 'connections' to receive favorable treatment from the Justice system. On June 23, 2004, Kechagias drew up a private agreement with a private author of 'black magic' books, aimed at facilitating banking transactions, mainly for obtaining loans."
         },
         {
           "type": "text",
@@ -643,18 +523,18 @@
         },
         {
           "type": "text",
-          "value": "The black magic author is also charged with extorting money from businesspeople, such as the owner of a cosmetics company, who paid him thousands of euros to secure the favor of the spirits. This business had ties to Kechagiас, who offered to 'clean it up', but the cooperation yielded no positive results."
+          "value": "The black magic author is also charged with extorting money from businesspeople, such as the owner of a cosmetics company, who paid him thousands of euros to secure the favor of the spirits. This business had ties to Kechagias, who offered to 'clean it up', but the cooperation yielded no positive results."
         },
         {
           "type": "text",
-          "value": "The businesswoman refers to rituals taking place in a large hotel in the Kato Patisia area. Kechagiас's collaborations were not limited to this business, as he expressed interest in acquiring another troubled cosmetics business in Corinth, which had been found to be producing amphetamines."
+          "value": "The businesswoman refers to rituals taking place in a large hotel in the Kato Patisia area. Kechagias's collaborations were not limited to this business, as he expressed interest in acquiring another troubled cosmetics business in Corinth, which had been found to be producing amphetamines."
         },
         {
           "type": "text",
           "value": "The presence of magical rituals and dark practices within the business world of the Justice system raises concerns about their impact on public confidence in judicial integrity and law enforcement."
         }
       ],
-      "source": "Προσαρμογή από πηγή: https://www.tovima.gr/2008/11/24/archive/kai-teletes-mayris-mageias-sto-paradikastiko-kyklwma/",
+      "source": "Adapted from: https://www.tovima.gr/2008/11/24/archive/kai-teletes-mayris-mageias-sto-paradikastiko-kyklwma/",
       "tags": [
         "Mysterious Deaths",
         "Black Magic",
@@ -671,7 +551,7 @@
           "voodoo court Athens",
           "black magic ritual Athens 2008",
           "magic justice",
-          "Kechagiас black magic",
+          "Kechagias black magic",
           "black magic Athens",
           "newspapers magic",
           "black magic ritual Greece",
@@ -727,7 +607,7 @@
       "id": "150",
       "title": "2003 - Satanist Network Recruiting Young People via the Internet Dismantled",
       "slug": "exarthoto-satanistiko-kykloma-dia-diktyou",
-      "author": "Αναφορά (Παραφράση από Πρωτότυπο Κείμενο)",
+      "author": "Report (paraphrased from the original text)",
       "date": "2003-12-17",
       "excerpt": "The Minor Protection Department of Attica Security dismantled a Satanist network that used the internet to recruit young people and traffic occult material.",
       "locationTags": [
@@ -738,7 +618,7 @@
       ],
       "image": {
         "src": "/images/efimerides/satanistiko-kykloma-dia-diktyou.webp",
-        "alt": "Photo related to the story (Replace)"
+        "alt": "Photo related to the story"
       },
       "content": [
         {
@@ -758,7 +638,7 @@
           "value": "Five people were arrested (aged 19, 17, 32, 23) and one 20-year-old woman is being sought. The members were trafficking child pornographic material for profit. Investigations continue into possible gatherings for Satanic rituals."
         }
       ],
-      "source": "Πρωτότυπο Κείμενο: https://www.kathimerini.gr/society/170856/kykloma-nearon-sataniston-meso-toy-diadiktyoy/",
+      "source": "Original text: https://www.kathimerini.gr/society/170856/kykloma-nearon-sataniston-meso-toy-diadiktyoy/",
       "tags": [
         "Mysterious Deaths",
         "Satanism",
@@ -823,7 +703,7 @@
       "id": "471",
       "title": "Renaissance of Magic in Athens - 1924",
       "slug": "anagennisi-mageias-athina-1924",
-      "author": "Κ. Φαλτάιτς",
+      "author": "K. Faltaits",
       "date": "1924-07-06",
       "excerpt": "The case of the Beautiful Church and the injury of stockbroker Hatzipanagiotis spark Athenians' interest in spiritualism, hypnotism and occult sciences.",
       "locationTags": [
@@ -840,7 +720,7 @@
       },
       "content": [
         {
-          "type": "text",
+          "type": "heading",
           "value": "Renaissance of Magic in Athens – 1924"
         },
         {
@@ -876,7 +756,7 @@
           "value": "Compared to Europe and America, where thousands of spiritualist organizations operate and hundreds of magazines are published, Athenians are still considered behind."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The Painter Apostolidis"
         },
         {
@@ -896,7 +776,7 @@
           "value": "His return to Athens is expected to shed light on aspects of the drama, especially those concerning the character of Hatzipanagiotis and the hypnotic experiments."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Spiritualism in Athens"
         },
         {
@@ -931,8 +811,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "H BΡΑΔΥΝΗ",
-          "title": "Εφημερίδα BΡΑΔΥΝΗ(1924)",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
           "year": "1924",
           "pages": ""
         }
@@ -969,7 +849,7 @@
       "id": "484",
       "title": "A Thousand Sorcerers in Athens and Piraeus 1933 - Barmpanastasis and His Devils",
       "slug": "chilioi-magoi-athina-peiraias-mparmpanastasis-1933",
-      "author": "Ε. ΘΩΜΟΠΟΥΛΟΣ",
+      "author": "E. Thomopoulos",
       "date": "1933-11-05",
       "excerpt": "Athens was 'flooded with sorcerers'. A report on charlatans who exploit the naive, the distinction from scientific mediums, and the case of Barmpanastasis.",
       "image": {
@@ -994,7 +874,7 @@
           "value": "The phenomenon is not entirely new to the Greeks. It begins in the era of the Oracle at Delphi, and the historiography of this profession tells us that one of its most notable victims was, in the last century, Queen Amalia! In order to have children and not lose her throne, the unfortunate queen spent everything she had on sorcerers and witches."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "THEY EVEN HAVE ASSOCIATIONS"
         },
         {
@@ -1165,8 +1045,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1933",
           "pages": "3-4"
         }
@@ -1239,8 +1119,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "ΕΘΝΟΣ",
-          "title": "Εφημερίδα ΕΘΝΟΣ",
+          "name": "Ethnos",
+          "title": "Ethnos newspaper",
           "year": "1925",
           "pages": "28.01.1925"
         }
@@ -1279,7 +1159,7 @@
       "title": "Baby Effigy in a Well - Peukakia 1915",
       "slug": "omoioma-vrefous-pigadi-peukakia-1915",
       "date": "1915-06-23",
-      "source": "Νέα Ελλάς",
+      "source": "Nea Ellas",
       "excerpt": "Unknown women threw a soap effigy of a baby wrapped in cloth into a municipal well near Peukakia, causing alarm in the neighbourhood and police investigations for sorcery.",
       "image": {
         "src": "/images/efimerides/pigadi-pefkakia.webp",
@@ -1306,8 +1186,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Νέα Ελλάς",
-          "title": "Εφημερίδα Νέα Ελλάς",
+          "name": "Nea Ellas",
+          "title": "Nea Ellas newspaper",
           "year": "1915",
           "pages": "23.06.1915"
         }
@@ -1350,7 +1230,7 @@
       "title": "The Full Moon Drove the Satanists Wild - Volos 1992",
       "slug": "pansylinos-satanistes-volos-1992",
       "date": "1992-11-11",
-      "source": "Απογευματινή",
+      "source": "Apogevmatini",
       "excerpt": "A night of Satan-worship in Volos sparked by the full moon, with black magic rituals in ruins and groves. Parents and the Church in uproar, while police consider the matter unfounded.",
       "image": {
         "src": "/images/efimerides/pansylinos-satanistes-volos-1992.webp",
@@ -1381,10 +1261,10 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Απογευματινή",
-          "title": "Εφημερίδα Απογευματινή",
+          "name": "Apogevmatini",
+          "title": "Apogevmatini newspaper",
           "year": "1992",
-          "pages": "11.11.1992, σελ. 10"
+          "pages": "11.11.1992, p. 10"
         }
       ],
       "tags": [
@@ -1426,7 +1306,7 @@
       "title": "Black Magic Ritual in Chalcis - 1994",
       "slug": "teleti-mavris-magias-chalkida-1994",
       "date": "1994-01-28",
-      "source": "Ευβοϊκή Γνώμη",
+      "source": "Evoiki Gnomi",
       "excerpt": "Satanic symbols, nails and mysterious prayers were found at the Chalcis Lighthouse, left by a mysterious woman. The Church intervened and the finds were exorcised and burned.",
       "image": {
         "src": "/images/efimerides/teleti-mavris-magias-chalkida-1994.webp",
@@ -1481,8 +1361,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ευβοϊκή Γνώμη",
-          "title": "Εφημερίδα Ευβοϊκή Γνώμη",
+          "name": "Evoiki Gnomi",
+          "title": "Evoiki Gnomi newspaper",
           "year": "1994",
           "pages": "28.01.1994"
         }
@@ -1526,7 +1406,7 @@
       "title": "Black Magic Rituals Volos - The Students of Satan - 1992",
       "slug": "teletes-mavris-magias-volos-mathites-satana-1992",
       "date": "1992-11-10",
-      "source": "Ελεύθερος Τύπος",
+      "source": "Eleftheros Typos",
       "excerpt": "An open secret across all of Volos: black magic rituals by secondary school students, with a leader who 'kills with his gaze'. The Holy Metropolis of Dimitriados and preacher Fr. Daniel have been investigating the network for months.",
       "image": {
         "src": "/images/efimerides/teletes-mavris-magias-volos-mathites-satana-1992.webp",
@@ -1555,7 +1435,7 @@
         },
         {
           "type": "text",
-          "value": "How many of the 4,000 students of Volos's secondary schools are currently caught in Satan's net? 'Unknown,' admits preacher Danail Pourtsouкlis, appointed by Metropolitan Christodoulos to deal with matters of heresies and para-religion. 'The Metropolis's investigation has revealed that there are at least three different groups of student-propagandists of Satan-worship within the schools."
+          "value": "How many of the 4,000 students of Volos's secondary schools are currently caught in Satan's net? 'Unknown,' admits preacher Danail Pourtsouklis, appointed by Metropolitan Christodoulos to deal with matters of heresies and para-religion. 'The Metropolis's investigation has revealed that there are at least three different groups of student-propagandists of Satan-worship within the schools."
         },
         {
           "type": "text",
@@ -1609,10 +1489,10 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ελεύθερος Τύπος",
-          "title": "Εφημερίδα Ελεύθερος Τύπος",
+          "name": "Eleftheros Typos",
+          "title": "Eleftheros Typos newspaper",
           "year": "1992",
-          "pages": "10.11.1992, σελ. 32-33"
+          "pages": "10.11.1992, pp. 32-33"
         }
       ],
       "tags": [
@@ -1656,7 +1536,7 @@
       "title": "Church Burning by Satanists - Orchomenos 1995",
       "slug": "kapsimo-ekklisias-satanistes-orchomenos-1995",
       "date": "1995-12-27",
-      "source": "Αδέσμευτος Τύπος",
+      "source": "Adesmeftos Typos",
       "excerpt": "On Christmas Day Satanists burned the church of Panagia Skripo in Orchomenos Boeotia, the second church destroyed in the area within 8 months. Meanwhile a couple was found dead in Sitia Crete with black magic symbols.",
       "image": {
         "src": "/images/efimerides/kapsimo-ekklisias-satanistes-orchomenos-1995.webp",
@@ -1680,7 +1560,7 @@
           "value": "His small community is shaken. It grits its teeth and waits for the hour when the perpetrators of this abominable crime will be uncovered. The parish priest, Father Charalampos Hatzicharalampous, describes the incident, and his eyes fill with tears."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The firebomb"
         },
         {
@@ -1767,10 +1647,10 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Αδέσμευτος Τύπος",
-          "title": "Εφημερίδα Αδέσμευτος Τύπος",
+          "name": "Adesmeftos Typos",
+          "title": "Adesmeftos Typos newspaper",
           "year": "1995",
-          "pages": "27.12.1995, σελ. 24 & 41"
+          "pages": "27.12.1995, pp. 24 & 41"
         }
       ],
       "tags": [
@@ -1814,7 +1694,7 @@
       "title": "A Hodjas Sorcerer in Piraeus - 1893",
       "slug": "chontzas-magos-peiraia-1893",
       "date": "1893-01-16",
-      "source": "Το Άστυ",
+      "source": "To Asty",
       "excerpt": "A hodjas in Piraeus was deceiving women with promises of love potions, extracting over 500 drachmas from an unfortunate schoolteacher, until the police intervened following a complaint of fraud.",
       "image": {
         "src": "/images/efimerides/chontzas-magos-peiraia-1893.webp",
@@ -1849,8 +1729,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Το Άστυ",
-          "title": "Εφημερίδα Το Άστυ",
+          "name": "To Asty",
+          "title": "To Asty newspaper",
           "year": "1893",
           "pages": "16.01.1893"
         }
@@ -1894,7 +1774,7 @@
       "title": "The Modern Witches - 1933",
       "slug": "synchrones-magisses-1933",
       "date": "1933-09-23",
-      "source": "Έθνος",
+      "source": "Ethnos",
       "excerpt": "Satirical article on the witches of the era and their methods: from pin-studded soap and water from thirty waves to conversing with stars and the enchantment of the eyes.",
       "image": {
         "src": "/images/efimerides/synchrones-magisses-1933.webp",
@@ -1953,8 +1833,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Έθνος",
-          "title": "Εφημερίδα Έθνος",
+          "name": "Ethnos",
+          "title": "Ethnos newspaper",
           "year": "1933",
           "pages": "23.09.1933"
         }
@@ -1997,7 +1877,7 @@
       "title": "The Witch Who Found Husbands for Servants - 1933",
       "slug": "magissa-evriskoye-gamprous-doulikas-1933",
       "date": "1933-05-13",
-      "source": "Φωνή του Λαού",
+      "source": "Foni tou Laou",
       "excerpt": "Maria-Katina Polymenakous was arrested for fraud, deceiving servant women with promises of love spells and finding husbands, extracting thousands of drachmas from her victims.",
       "image": {
         "src": "/images/efimerides/magissa-evriskoye-gamprous-doulikas-1933.webp",
@@ -2021,7 +1901,7 @@
           "value": "The naive Vassiliadou, persuaded by her friend’s words, went to 88 Agisilaou Street, to Polymenakou’s house, and recounted her love affair, in which she foresaw an inglorious end. She revealed to her that she loves a young man who of late has been trying to manufacture pretexts for abandoning her."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The spell did not take"
         },
         {
@@ -2088,8 +1968,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Φωνή του Λαού",
-          "title": "Εφημερίδα Φωνή του Λαού",
+          "name": "Foni tou Laou",
+          "title": "Foni tou Laou newspaper",
           "year": "1933",
           "pages": "13.05.1933"
         }
@@ -2140,7 +2020,7 @@
       "title": "A Thousand Sorcerers and Witches in Athens and Piraeus - 1933",
       "slug": "chilioi-magoi-magisses-athina-peiraia-1933",
       "date": "1933-11-08",
-      "source": "Ακρόπολις",
+      "source": "Akropolis",
       "excerpt": "Report on the methods of Athens's sorcerers, from the initial diagnosis-trap of victims to the rituals of the Pythia of Kimonos Street who caressed the moon naked on the roof tiles. Even a police officer was nearly convinced.",
       "image": {
         "src": "/images/efimerides/chilioi-magoi-magisses-athina-peiraia-1933.webp",
@@ -2192,7 +2072,7 @@
           "value": "— I see that she has many men about her, and you will be making a mistake if you take her."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Great tricks"
         },
         {
@@ -2266,8 +2146,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1933",
           "pages": "08.11.1933"
         }
@@ -2314,7 +2194,7 @@
       "slug": "i-perivohti-magissa-tis-ilioupolis-sinelifthi-antro-1955",
       "title": "The Notorious Witch of Ilioupoli Arrested in Her Lair - 1955",
       "date": "1955-06-20",
-      "source": "Αθηναϊκή",
+      "source": "Athinaiki",
       "excerpt": "The arrest of Anastasia Lamberaki, aged 45, a witch from Ilioupoli (Athens) who deceived wealthy women by invoking the spirit of Balaam through a glass crystal ball. A detailed account of her mystic den, her methods, and her psychological manipulation.",
       "image": {
         "src": "/images/efimerides/i-perivohti-magissa-tis-ilioupolis-sinelifthi-antro-1955.webp",
@@ -2377,8 +2257,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Αθηναϊκή",
-          "title": "Εφημερίδα Αθηναϊκή",
+          "name": "Athinaiki",
+          "title": "Athinaiki newspaper",
           "year": "1955",
           "pages": "20.06.1955"
         }
@@ -2457,7 +2337,7 @@
       "slug": "iasi-erea-apo-magissa-tegea-1895",
       "title": "A Priest Healed by a Witch - 1895",
       "date": "1895-02-03",
-      "source": "Τεγέα",
+      "source": "Tegea",
       "excerpt": "A 1895 newspaper piece about a priest who, unable to be cured by earthly or heavenly doctors, turned to a witch from Argos and was miraculously restored to health, and about a lady from Tripoli who also sought the help of sorcery.",
       "image": {
         "src": "/images/efimerides/tegea-1895.webp",
@@ -2484,10 +2364,10 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Τεγέα",
-          "title": "Εφημερίδα Τεγέα",
+          "name": "Tegea",
+          "title": "Tegea newspaper",
           "year": "1895",
-          "pages": "03.02.1895, σελ. 3"
+          "pages": "03.02.1895, p. 3"
         }
       ],
       "tags": [
@@ -2561,7 +2441,7 @@
       "slug": "klopi-nekrokefalis-kaminia-1928",
       "title": "Theft of a Skull for Sorcery - Kaminia 1928",
       "date": "1928-07-27",
-      "source": "Χρονογράφος",
+      "source": "Chronografos",
       "excerpt": "A brief 1928 report: a skull found in the Kaminia district of Piraeus had been removed two days earlier from the grave of G. Vosalis at the Cemetery of Agii Anargyri by a woman for the purpose of sorcery.",
       "image": {
         "src": "/images/efimerides/nekrokefali-kaminia-1928.webp",
@@ -2576,8 +2456,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Χρονογράφος",
-          "title": "Εφημερίδα Χρονογράφος",
+          "name": "Chronografos",
+          "title": "Chronografos newspaper",
           "year": "1928",
           "pages": "27.07.1928"
         }
@@ -2773,6 +2653,2044 @@
       "subLocation": "Drepano",
       "lat": 39.51594,
       "lng": 20.20853
+    },
+    {
+      "id": 714,
+      "slug": "magissa-peiraia-dynamitida-1908",
+      "title": "The witch of Piraeus who was blown up with dynamite - 1908",
+      "author": "S. M. (Patris)",
+      "date": "1908-05-18",
+      "excerpt": "A comment in the newspaper Patris on the witch of Piraeus, kyra-Florou, whose house was blown up with dynamite: why the stories of magicians always end badly and why people believe in sorcery.",
+      "image": {
+        "src": "/images/efimerides/magissa-peiraias-dynamitida-1908.webp",
+        "alt": "The article “The witch” in the newspaper Patris, 18 May 1908"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "Thoughts and opinions"
+        },
+        {
+          "type": "text",
+          "value": "THE WITCH"
+        },
+        {
+          "type": "text",
+          "value": "Yesterday in Piraeus a witch came to a bad end. Someone blew up her house with a dynamite torpedo."
+        },
+        {
+          "type": "text",
+          "value": "I have read many stories of magicians and witches. While in their details these stories are nothing like one another, in their ending they are identical. They always close with a disaster at the expense of the magicians or the witches. Not one of these strange persons had a pleasant end."
+        },
+        {
+          "type": "text",
+          "value": "This is not inexplicable. People have always liked to believe in secret and supernatural powers. And it does not take a large dose of gullibility to be carried that far, because not only simple people have believed in them but also exceptional minds: kings, renowned generals, famous writers and others. And if they are not persuaded of the power of sorcery, they often believe in things even more ridiculous. D'Annunzio, ever since the day a palm reader told him that he would die by the knife, takes diligent precautions — although this is pointless for someone who believes in sorcery."
+        },
+        {
+          "type": "text",
+          "value": "Shakespeare believed in some secret power of the ring. That is why, apart from often mentioning rings in his works, he left his relatives and friends in his will chiefly rings, or money meant for buying rings."
+        },
+        {
+          "type": "text",
+          "value": "No religion has been able to wipe magicians and witches from the face of the Earth. For, apart from the fact that religious faith and the power attributed to religious forms are akin to the sorceries nurtured by religious mysticism, man is usually not satisfied by religion unless he manages to turn all his mystical tendencies towards absolute faith in God. A bad religious upbringing and certain strange disorders of the mind keep witches going."
+        },
+        {
+          "type": "text",
+          "value": "Yet, while man likes to believe in sorcery, he is outraged when its power is disproved. Not because he thinks he is being mocked, but because he loses the sweet consolation that he can improve his fortune by these means. And when some of the requests he has made to God are not fulfilled, man has nowhere to vent his anger, because God is very high up. With magicians and witches, however, it is different: they are closer at hand. Of course, after what befell the witch of Piraeus yesterday, all the neighbours will be able to ask:"
+        },
+        {
+          "type": "text",
+          "value": "— But why didn't you wither his hand, my dear kyra-Florou?…"
+        },
+        {
+          "type": "text",
+          "value": "S. M."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Patris",
+          "title": "Patris newspaper",
+          "year": "1908",
+          "date": "18.05.1908",
+          "page": "p. 1"
+        }
+      ],
+      "tags": [
+        "magic",
+        "witch",
+        "Piraeus",
+        "dynamite",
+        "sorcery",
+        "superstition",
+        "D'Annunzio",
+        "Shakespeare",
+        "1908"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Piraeus"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Piraeus",
+      "lat": 37.942,
+      "lng": 23.6465,
+      "seo": {
+        "metaTitle": "The witch of Piraeus and the dynamite (1908) | haunted.gr",
+        "metaDescription": "The house of kyra-Florou, the witch of Piraeus, was blown up with dynamite in 1908. The Greek newspaper Patris on witches, sorcery and why people believe.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/magissa-peiraia-dynamitida-1908",
+        "keywords": [
+          "witch of Piraeus 1908",
+          "Greek witches",
+          "witchcraft in Greece",
+          "sorcery Piraeus",
+          "kyra-Florou witch"
+        ]
+      }
+    },
+    {
+      "id": 742,
+      "slug": "magisses-ton-athinon-i-kori-pou-fovotan-mi-ginei-kavouri-kyra-fatme-1908",
+      "title": "Witches of Athens: the girl who feared she would turn into… a crab - 1908",
+      "author": "K. Kous. (Kairoi)",
+      "date": "1908-06-02",
+      "excerpt": "Maria Perrou, 18, from Andros, with a paralysed arm and leg, is taken almost by force to the police to report the witch “kyra-Fatme” of Metaxourgeio, who took her money with incantations and the girdle of “Agia-Leousa” — and had threatened that, if she talked, she would turn her into a crab. The reporter also speaks to the witch herself.",
+      "image": {
+        "src": "/images/efimerides/magisses-ton-athinon-i-kori-pou-fovotan-mi-ginei-kavouri-kyra-fatme-1908.webp",
+        "alt": "The headline “Witches of Athens – The girl who feared she would turn into… a crab” on the front page of Kairoi, 2 June 1908"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "WITCHES OF ATHENS"
+        },
+        {
+          "type": "text",
+          "value": "THE GIRL WHO FEARED SHE WOULD TURN INTO… A CRAB"
+        },
+        {
+          "type": "text",
+          "value": "Everyone was struck yesterday by what was revealed about the notorious witches who, in the middle of the capital, exploit in the most unscrupulous way a great many men and women who unfortunately still believe in… incantations!"
+        },
+        {
+          "type": "heading",
+          "value": "The victim at the police station"
+        },
+        {
+          "type": "text",
+          "value": "The… victim of the witches who came to light the day before yesterday, one of countless victims, the 18-year-old girl Maria Perrou, we saw at Police Headquarters, where she had been brought almost by force to… report what had happened to her."
+        },
+        {
+          "type": "text",
+          "value": "We say “by force”, because the simple girl really did not want to be persuaded by any means that, if she reported the witch, nothing would happen to her, but on the contrary, through the actions of the police, she would get back the money the witch had stolen from her."
+        },
+        {
+          "type": "text",
+          "value": "And what do you think poor Maria was afraid would happen to her? That she would become “like a crab”! Into such a crawling creature had kyra-Fatme threatened to transform her, if she ever denounced her to anyone."
+        },
+        {
+          "type": "text",
+          "value": "— And did you believe these things, my girl? we ask her."
+        },
+        {
+          "type": "text",
+          "value": "The unhappy creature, with the traces of fear painted vividly on her maidenly white face, tells us:"
+        },
+        {
+          "type": "text",
+          "value": "— And how could I not believe them, sir, since I am… afflicted [ill, “struck”]?"
+        },
+        {
+          "type": "text",
+          "value": "— Meaning?"
+        },
+        {
+          "type": "text",
+          "value": "— Well. My arm and my leg are paralysed, and only kyra-Fatme undertook to make me well."
+        },
+        {
+          "type": "text",
+          "value": "— And did she?"
+        },
+        {
+          "type": "text",
+          "value": "— Not yet. But… now I must see how I can be saved from her spells."
+        },
+        {
+          "type": "text",
+          "value": "— But are you really afraid of such lies, my girl?"
+        },
+        {
+          "type": "text",
+          "value": "— How could I not be afraid? Here, look at this."
+        },
+        {
+          "type": "text",
+          "value": "And she took out of her pocket and showed us a little bundle, which contained black earth, a red cloth, a small cross made of reed and… pepper!"
+        },
+        {
+          "type": "text",
+          "value": "— There, these things you see, she gave them to me to protect me from the aerika! So the fear now is that kyra-Fatme may do them to me, since I informed on her, and…"
+        },
+        {
+          "type": "text",
+          "value": "— And?"
+        },
+        {
+          "type": "text",
+          "value": "— And… Don't try to get words out of me, sir, or you will have me on your conscience!"
+        },
+        {
+          "type": "text",
+          "value": "— But why?"
+        },
+        {
+          "type": "text",
+          "value": "— Because in three days these things I carry on me will catch fire. That is what kyra-Fatme told me. She gave them to me to protect me, but… they may also catch fire! After all I saw in her house, how could I not believe?"
+        },
+        {
+          "type": "text",
+          "value": "— Tell us, what did you see?"
+        },
+        {
+          "type": "heading",
+          "value": "The girdle of Agia-Leousa"
+        },
+        {
+          "type": "text",
+          "value": "— Well. In her little room, where she cast the spells, she would have me now standing, now sitting, and cense me with some herbs. Then she would lay a black knife on me, while she wore the girdle of “Agia-Leousa” round her waist and exorcised me!"
+        },
+        {
+          "type": "text",
+          "value": "— What did she say in her incantations?"
+        },
+        {
+          "type": "text",
+          "value": "— She said many things. But she did not speak them loudly and I could not hear. Lately, however, when I told her that I was seeing no cure and asked for the money she had taken from me, she answered that, if I wanted a cure, we had to go at midnight, together with a cousin of hers, and open up a deserted chapel. There, she told me, she would cast the strongest spells for all the aerika… to set free my leg and my arm, which are paralysed!"
+        },
+        {
+          "type": "text",
+          "value": "— And do you believe these things?"
+        },
+        {
+          "type": "text",
+          "value": "Others who were “struck”"
+        },
+        {
+          "type": "text",
+          "value": "— Well, I did not quite believe them, but when a person is, you see,… ill… Besides, I found others who had been “struck”, and they assured me that the spells are true; they too got well."
+        },
+        {
+          "type": "heading",
+          "value": "What kyra-Fatme says"
+        },
+        {
+          "type": "text",
+          "value": "Kyra-Fatme, this fearful and terrible witch, had to have her say as well about what was being said against her! But how could that be done, since she was in isolation at the police station? Nevertheless, at a moment when she was left unattended after her interrogation, we… caught her."
+        },
+        {
+          "type": "text",
+          "value": "Fatme, about 55 years old, is of medium height, rather stout and dark, with lively black eyes. A perfect type of harpy. She even has three or four names: Eleni, Fatme and so on."
+        },
+        {
+          "type": "text",
+          "value": "We asked her:"
+        },
+        {
+          "type": "text",
+          "value": "— Tell us, kyra-Fatme, is it true what they accuse you of, that you cast spells on the girl?"
+        },
+        {
+          "type": "text",
+          "value": "— Yes, it is true."
+        },
+        {
+          "type": "text",
+          "value": "— But can you cure her with a red cloth and earth?"
+        },
+        {
+          "type": "text",
+          "value": "— That is for me to know! Ever since I began my incantations on her… But never mind. I am sorry for her and I don't want to let the aerika deal with her…!"
+        },
+        {
+          "type": "text",
+          "value": "And kyra-Fatme, with both hands on her hips, turned with a fiercer look this time and said, as if it were an incantation:"
+        },
+        {
+          "type": "text",
+          "value": "— If you are a newspaperman, sir, I advise you not to publish anything in the paper, because then I will not… find it hard to do what I must…"
+        },
+        {
+          "type": "text",
+          "value": "K. KOUS."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Kairoi",
+          "title": "Kairoi newspaper",
+          "year": "1908",
+          "date": "02.06.1908",
+          "page": "pp. 1–2",
+          "details": "“Witches of Athens”. In the same issue the case is also discussed in the column by “Phileas Fogg” and in the note “A cure for every disease”"
+        }
+      ],
+      "tags": [
+        "witch",
+        "spells",
+        "incantations",
+        "kyra-Fatme",
+        "Maria Perrou",
+        "Metaxourgeio",
+        "aerika",
+        "police",
+        "fraud",
+        "Andros"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Metaxourgeio, Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Metaxourgeio, Athens",
+      "lat": 37.9858,
+      "lng": 23.7205,
+      "seo": {
+        "metaTitle": "Witches of Athens: kyra-Fatme (1908) | haunted.gr",
+        "metaDescription": "Athens, 1908: the witch kyra-Fatme threatened to turn an 18-year-old girl into a crab if she went to the police. Interview with the victim and the witch.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/magisses-ton-athinon-i-kori-pou-fovotan-mi-ginei-kavouri-kyra-fatme-1908",
+        "keywords": [
+          "witches of Athens",
+          "Greek witch 1908",
+          "kyra-Fatme",
+          "Greek spells aerika",
+          "Metaxourgeio witch"
+        ]
+      }
+    },
+    {
+      "id": 743,
+      "slug": "mia-nea-magissa-pou-thriamvevei-edo-plateia-eleftherias-1914",
+      "title": "A new witch triumphs in Athens: a woman reporter visits the witch of Eleftherias Square - 1914",
+      "author": "The reporter of Simaia",
+      "date": "1914-01-27",
+      "excerpt": "A woman reporter of Simaia pretends to be in love and visits a new witch from Preveza, who has set up an “office” near Eleftherias Square: she will summon the spirit of the beloved, “work on” it and arrange a wedding for Easter — for five drachmas to make “the spirit come down” and a few scented little bottles.",
+      "image": {
+        "src": "/images/efimerides/mia-nea-magissa-pou-thriamvevei-edo-plateia-eleftherias-1914.webp",
+        "alt": "The headline “A new witch who triumphs here – Our reporter unmasks her” on the front page of Simaia, 27 January 1914"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "ATHENIAN LIFE"
+        },
+        {
+          "type": "text",
+          "value": "A NEW WITCH WHO TRIUMPHS HERE"
+        },
+        {
+          "type": "text",
+          "value": "— How we shall have no more old maids. — A conversation with the spirits. — The woman from Preveza who “works on” them."
+        },
+        {
+          "type": "heading",
+          "value": "OUR REPORTER UNMASKS HER"
+        },
+        {
+          "type": "text",
+          "value": "Those who think that only in the Middle Ages did people believe in alchemists and witches, and speak with some irony of the naive souls who ran with blind faith to such beings, are much mistaken if they believe that their reign ended with the coming of civilisation. They need only look around them, and they will see educated ladies and young women, charming Athenians, entrusting their hearts and their purses to various women, much cleverer than themselves to be sure, but certainly neither witches nor true healers."
+        },
+        {
+          "type": "text",
+          "value": "I had always been curious to meet one of these witches."
+        },
+        {
+          "type": "text",
+          "value": "And my curiosity grew recently with the appearance of a new witch in the life of Athens. This woman, who settled in Athens only a month ago, thought of advertising herself. To do so, she goes from house to house, talks with ladies and young women, leaves them a note with her address and… awaits their visit."
+        },
+        {
+          "type": "text",
+          "value": "Simaia asked me to visit this fake witch. She lives neither in forests and on roads, like her Shakespearean colleagues, nor in some mysterious dark cellar with snakes and mice, but in one of the most central parts of Athens, near Eleftherias Square, in a very presentable and tidy little house."
+        },
+        {
+          "type": "text",
+          "value": "I expected to see any woman other than the one I met. I expected to find some old woman with a mysterious, piercing gaze, with a thick, abrupt voice, with beard and moustache, so that one would class her among neuter beings rather than female ones."
+        },
+        {
+          "type": "text",
+          "value": "So I was greatly surprised when I saw before me an almost young woman, with a pleasant appearance and polite manners."
+        },
+        {
+          "type": "text",
+          "value": "Having greeted her, I set out the supposed purpose of my visit: an affection, entirely imaginary of course, which forced me to resort to her."
+        },
+        {
+          "type": "text",
+          "value": "— You know, I told her, I love a young man; this feeling torments me, and I came to you because I heard that you can achieve many things. This young man whom I love takes no interest in me at all; is it possible, then, to…"
+        },
+        {
+          "type": "text",
+          "value": "— Of course, what a question! she interrupted me with a gesture that meant I was asking her for the easiest thing. I can even arrange a wedding, whenever you name the day."
+        },
+        {
+          "type": "text",
+          "value": "— But, you know, this person does not know me all that well; I have seen him from close up only twice, and I rarely see him even from afar."
+        },
+        {
+          "type": "text",
+          "value": "— What are you saying, my dear! That has nothing to do with it. It is enough that you have him in your mind and that you like him. The rest is my job."
+        },
+        {
+          "type": "text",
+          "value": "And she added in a tone of self-admiration: “I have married off no end of people!”"
+        },
+        {
+          "type": "text",
+          "value": "— And have you been here long?"
+        },
+        {
+          "type": "text",
+          "value": "— No. Only seven months."
+        },
+        {
+          "type": "text",
+          "value": "— What a pity that you have not been here longer! We would not have so many old maids!"
+        },
+        {
+          "type": "text",
+          "value": "— A pity indeed! I was in Preveza, you see; that is where I learned my craft, from a Turkish woman. Because this too is a matter of luck, just as one becomes a public prosecutor, a doctor and anything else."
+        },
+        {
+          "type": "text",
+          "value": "— How is it that you did not become a bank director? I remarked; that is a more profitable profession."
+        },
+        {
+          "type": "text",
+          "value": "It seems, however, that the life of Athens does not interest her or that she has not yet understood it well, because she did not grasp what I was telling her."
+        },
+        {
+          "type": "text",
+          "value": "— And what will you do to bring about what I want? I went on."
+        },
+        {
+          "type": "text",
+          "value": "— First of all I want a token of yours, some object, anything. Then a token of the person who is going to… Don't you have a letter, a photograph of him?"
+        },
+        {
+          "type": "text",
+          "value": "— Unfortunately I do not, madam."
+        },
+        {
+          "type": "text",
+          "value": "— Then tell me his name."
+        },
+        {
+          "type": "text",
+          "value": "I gave her some name or other and asked:"
+        },
+        {
+          "type": "text",
+          "value": "— But what use is it to you?"
+        },
+        {
+          "type": "text",
+          "value": "— Because, you know, tonight I shall summon his spirit and yours."
+        },
+        {
+          "type": "text",
+          "value": "— And how will you summon it? How will you know that it has come?"
+        },
+        {
+          "type": "text",
+          "value": "— Well, I shall see you as you are now, and him as he is, and then I shall tell him how he must love you."
+        },
+        {
+          "type": "text",
+          "value": "— And if he does not listen to you?"
+        },
+        {
+          "type": "text",
+          "value": "— Impossible! I shall work on his spirit and make it find you and tell you that he loves you."
+        },
+        {
+          "type": "text",
+          "value": "“How many spirits, indeed, must be undergoing treatment!” I thought."
+        },
+        {
+          "type": "text",
+          "value": "— And if the spirit is not amenable to treatment?"
+        },
+        {
+          "type": "text",
+          "value": "— I know how to handle it. You know, many young ladies come here; girls come even from the Conservatory."
+        },
+        {
+          "type": "text",
+          "value": "— Really! Do your customers have any spirit at all?"
+        },
+        {
+          "type": "text",
+          "value": "— You ask a lot of questions! Listen now to what must be done. Tomorrow you must bring me five drachmas. I shall give you a little bottle of… flattering water."
+        },
+        {
+          "type": "text",
+          "value": "— And what is that? Do you perhaps buy it from some candidate for parliament?"
+        },
+        {
+          "type": "text",
+          "value": "— Well, you put it on your hands and face so that he will like you; it isn't harmful, it will have musk in it too. Can you pour water where he is going to pass?"
+        },
+        {
+          "type": "text",
+          "value": "— Why not?"
+        },
+        {
+          "type": "text",
+          "value": "— Then I shall also give you a little bottle with a liquid, to pour somewhere where the man you love will pass."
+        },
+        {
+          "type": "text",
+          "value": "— And after that will anything else be needed?"
+        },
+        {
+          "type": "text",
+          "value": "— Well, when the wedding takes place you will give me as much as you please. These 5 drachmas are to make the spirit come down. After that, how much will be needed for me to “work” it, ten drachmas, twenty, fifty, that depends."
+        },
+        {
+          "type": "text",
+          "value": "It takes a lot, you see, to pay for one's foolish credulity. And this explains how the witch's two little children are being educated, as she herself told me, at the convent of the nuns of Tinos, at the expense of the love-struck girls of Athens."
+        },
+        {
+          "type": "text",
+          "value": "— But why so many expenses? I asked nonetheless."
+        },
+        {
+          "type": "text",
+          "value": "— But you know, I treat the spirits with nothing but musk and wax. You will also burn a hundred drams of candles in a church. Just tell me when you want the wedding to be. Do you want it this Easter? Because I have to tell the spirit tonight."
+        },
+        {
+          "type": "text",
+          "value": "— Let it be Easter, then."
+        },
+        {
+          "type": "text",
+          "value": "And I took leave of the devilish woman, while I was thinking:"
+        },
+        {
+          "type": "text",
+          "value": "— Is it not a pity that, at the very moment when we demand emancipation and play the very progressive, we should still believe in sorcery and witches?"
+        },
+        {
+          "type": "text",
+          "value": "The reporter of Simaia"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Simaia",
+          "title": "Simaia newspaper",
+          "year": "1914",
+          "date": "27.01.1914",
+          "page": "p. 1",
+          "details": "Column “Athenian life”"
+        }
+      ],
+      "tags": [
+        "witch",
+        "spells",
+        "love spells",
+        "spirits",
+        "Preveza",
+        "Eleftherias Square",
+        "fraud",
+        "woman reporter"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Eleftherias Square, Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Eleftherias Square, Athens",
+      "lat": 37.9792,
+      "lng": 23.7238,
+      "seo": {
+        "metaTitle": "Love spells in Athens: the witch of 1914 | haunted.gr",
+        "metaDescription": "Athens, 1914: a woman reporter goes undercover to a witch who summons spirits, sells love potions and promises a wedding by Easter for five drachmas.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/mia-nea-magissa-pou-thriamvevei-edo-plateia-eleftherias-1914",
+        "keywords": [
+          "love spells Greece",
+          "Greek witch Athens 1914",
+          "love potion",
+          "summoning spirits",
+          "undercover reporter witch"
+        ]
+      }
+    },
+    {
+      "id": 745,
+      "slug": "i-magissa-avgoulou-tou-thiseiou-kyra-mitraina-1925",
+      "title": "The “egg witch” of Thiseio: kyra-Mitraina, the fairies of the Acropolis and the water of forty waves - 1925",
+      "author": "To Kentron",
+      "date": "1925-12-30",
+      "excerpt": "Afroditi Kostopoulou, 65, known as “kyra-Mitraina the egg woman”, is arrested in Thiseio in a gendarmerie trap: she asked for an egg from a black hen and water from forty waves of Faliro, went out naked into the yard at night to conjure the nereids and said that her spindle whorl was a gift from a fairy who lives on the Acropolis.",
+      "image": {
+        "src": "/images/efimerides/i-magissa-avgoulou-tou-thiseiou-kyra-mitraina-1925.webp",
+        "alt": "The headline “Witch arrested near Thiseio referred to the public prosecutor – How she worked her sorcery” in To Kentron, 30 December 1925"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "WITCH ARRESTED IN THISEIO REFERRED TO THE PUBLIC PROSECUTOR"
+        },
+        {
+          "type": "text",
+          "value": "HOW SHE WORKED HER SORCERY"
+        },
+        {
+          "type": "text",
+          "value": "The witch Afroditi, wife of D. Kostopoulos, known as “kyra-Mitraina the egg woman”, who was arrested the day before yesterday near Thiseio, was referred to the Public Prosecutor yesterday afternoon on charges of sorcery and fraud."
+        },
+        {
+          "type": "text",
+          "value": "The inquiries made by the officer who arrested her, Mr Grimpogiannis, police captain of the 4th gendarmerie precinct, raised suspicions that the fake witch's house, at 7 Iouliou Smith Street, served as a place of debauchery for various girls, who were lured there on the pretext of sorcery. Some of the neighbours who were questioned reported a number of suspicious gatherings and visits at this house."
+        },
+        {
+          "type": "text",
+          "value": "In addition, the inquiry established that this notorious witch also practised various kinds of extortion, exploiting the prevailing superstition about her sorcery. Specifically, the following incident came to light: a family lives as tenants in an apartment of kyra-Mitraina's house. A few days ago the witch asked her tenant's wife, Evropi, to pay the municipal pavement tax for the house, which came to 11 drachmas. When Evropi refused, the witch threatened her and said:"
+        },
+        {
+          "type": "text",
+          "value": "— Very well, I shall show you. I shall force you to pay the tax."
+        },
+        {
+          "type": "text",
+          "value": "The next morning, on leaving her house, the lady saw that on the threshold, on the outer side of the door, there had been placed a tiny wrapper from a laxative pill, inside which various magic charms had been put. She realised that these were spells laid by kyra-Mitraina and, frightened, at once called her husband in terror and begged him to run and pay the pavement tax, so that no harm would come to their family. Her husband, leaving the house later, went and paid the 11 drachmas."
+        },
+        {
+          "type": "heading",
+          "value": "Who the witch is"
+        },
+        {
+          "type": "text",
+          "value": "Other testimonies showed that the witch was earning plenty of money, with which she supported her family and enlarged her property. Her clientele was very numerous, mostly women."
+        },
+        {
+          "type": "text",
+          "value": "The witch is 65 years old and comes from Stymfalia. She has a husband and a 25-year-old son who works in a public service."
+        },
+        {
+          "type": "text",
+          "value": "In appearance kyra-Mitraina is hideous and repulsive. Her body is an enormous mass, she is obese, and her face is exceedingly ugly."
+        },
+        {
+          "type": "text",
+          "value": "In her spells she mainly used the method of the egg and the water of the forty waves. Every client who came was obliged, together with the fee — which ranged from 500 to 1,000 drachmas — to bring her a raw, fresh egg. For three nights kyra-Mitraina used this egg to say various incantations to the nereids, going out naked into the yard of her house. On the third day the client took the egg and went down to Faliro. After breaking it and pouring its contents into the sea, he then used its shell to fill a bottle with water, taking care to draw it from 40 successive waves. He took this water to the witch; if it stayed clear, it meant good omens for the client. If it stank, however, it meant that things were bad."
+        },
+        {
+          "type": "heading",
+          "value": "Her tools"
+        },
+        {
+          "type": "text",
+          "value": "Apart from this sorcery, kyra-Mitraina also used other methods, with various “divining tools” she had obtained. Among those seized as evidence are a net of multicoloured threads, which the witch used to catch… “evil demons”; a piece of snakeskin (“liokrino”), which she used in the incantations; two or three spines from the “immortal” plant, the agave, to put out the eyes of her clients' enemies; a ring with shiny stones, with which she dazzled and drove off evil demons; three or four pieces of mirror for the same purpose; a dirty pack of cards for card reading, and various other things."
+        },
+        {
+          "type": "text",
+          "value": "The basis of all her “divining” power was a spindle whorl, also seized, which the witch claimed had been given to her by a fairy (nereid) who inspired her. This fairy, she said, lives with other nereids on the Acropolis and came down to her house every evening and inspired her. She kept her magic tools in a beaded bag. The beads of the bag, she said, she gathered herself from a place where her “goddess”, the Fairy, had stepped."
+        },
+        {
+          "type": "heading",
+          "value": "What the neighbours say"
+        },
+        {
+          "type": "text",
+          "value": "Witnesses confirmed that kyra-Mitraina really did carry out what she said the Fairy inspired in her for her “spells”. Many of her neighbours had seen her at night going out half-naked — wearing only a shirt — into her yard, when she was about to say incantations with the “egg method”. The witnesses describe that kyra-Mitraina, dressed like this in the hours of her incantations, was hideous."
+        },
+        {
+          "type": "text",
+          "value": "It was through the “egg method” that kyra-Mitraina fell into the trap set for her by the police captain Mr Grimpogiannis and the sergeant Mr Pias, who arrested her in the act, the moment she was taking a fee of 400 drachmas from the latter. When she was arrested, the witch protested and claimed that all the “spells” are real."
+        },
+        {
+          "type": "text",
+          "value": "— I do nothing but “good” to people, she added. Everyone is pleased with my work."
+        },
+        {
+          "type": "text",
+          "value": "Her arrest"
+        },
+        {
+          "type": "text",
+          "value": "The witch was arrested as follows:"
+        },
+        {
+          "type": "text",
+          "value": "One of her many victims filed a complaint of fraud against her at the 4th police precinct. The captain, Mr Grimpogiannis, then instructed the sergeant of his precinct, Mr Pias, to visit her in plain clothes, as a client, and so establish her guilt. Indeed, the morning of the day before yesterday Mr Pias went in disguise to the witch's house and asked to learn who his enemies were."
+        },
+        {
+          "type": "text",
+          "value": "The witch asked him to pay her 400 drachmas and to bring her an egg from a black hen; after first conjuring it three times under the stars, she would give it to him to take to Faliro, break it and pour the contents into the sea. Then, with the shell of the broken egg, he would fill a half-oka bottle with water from forty waves. He would afterwards give this bottle to the witch who, by repeated incantations under the starry sky, would manage to learn who his enemies were."
+        },
+        {
+          "type": "text",
+          "value": "The policeman agreed, and in the afternoon, having come to an understanding with his superior Mr Grimpogiannis, he returned to the witch's house bringing the sum asked of him and the egg. The witch, unsuspecting, took them from her supposed victim, but was arrested at once by Mr Grimpogiannis, who at that moment was coming in, in plain clothes, together with a gendarme. The search of her house turned up various objects she used for her sorcery, which were seized. Under questioning she flatly refused to testify anything about the accusations against her."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "To Kentron",
+          "title": "To Kentron newspaper",
+          "year": "1925",
+          "date": "30.12.1925",
+          "page": "pp. 1–2"
+        }
+      ],
+      "tags": [
+        "witch",
+        "spells",
+        "nereids",
+        "fairies",
+        "Acropolis",
+        "egg",
+        "forty waves",
+        "Thiseio",
+        "Faliro",
+        "fraud",
+        "arrest",
+        "gendarmerie"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Thiseio, Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Thiseio, Athens",
+      "lat": 37.9767,
+      "lng": 23.7202,
+      "seo": {
+        "metaTitle": "The “egg witch” of Athens and the Acropolis fairies | haunted.gr",
+        "metaDescription": "Athens, 1925: the witch of Thiseio is arrested. An egg from a black hen, water from forty waves and a fairy (nereid) who lived on the Acropolis.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/i-magissa-avgoulou-tou-thiseiou-kyra-mitraina-1925",
+        "keywords": [
+          "egg witch Athens",
+          "Greek egg magic",
+          "fairies of the Acropolis",
+          "nereids Acropolis",
+          "water of forty waves",
+          "Greek witch arrested 1925"
+        ]
+      }
+    },
+    {
+      "id": 746,
+      "slug": "i-magissa-avgoulou-se-diki-oi-neraides-to-avgo-kai-to-adrachti-1926",
+      "title": "The “egg witch” on trial: the fairies, the egg and the spindle - 1926",
+      "author": "Eleftheros Typos",
+      "date": "1926-10-06",
+      "excerpt": "Ten months after her arrest, kyra-Mitraina “the egg woman” of Thiseio is tried at the Misdemeanours Court. The witnesses speak of a spindle stolen from fairies, the neighbour women fall silent under her gaze, and she says that she merely “cures erysipelas”. The court grants her an amnesty and she leaves in triumph, with half of Thiseio behind her.",
+      "image": {
+        "src": "/images/efimerides/i-magissa-avgoulou-se-diki-oi-neraides-to-avgo-kai-to-adrachti-1926.webp",
+        "alt": "Sketch of the “egg witch” in court, with a striped shawl and headscarf, Eleftheros Typos, 6 October 1926"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE LIGHTER SIDE OF THE COURTS"
+        },
+        {
+          "type": "text",
+          "value": "THE “EGG WITCH” ON TRIAL"
+        },
+        {
+          "type": "text",
+          "value": "The fairies, the egg and the spindle"
+        },
+        {
+          "type": "text",
+          "value": "A type that belongs rather in a novel. You will find it in those old folk tales in which love affairs were always entangled with the spells and sorceries of mysterious women — hideously ugly by preference — who had dealings with the fairies or with the demons of hell."
+        },
+        {
+          "type": "text",
+          "value": "The witch Afroditi Kostopoulou, “Mitraina the egg woman”, who was tried yesterday at the Misdemeanours Court for fraud and so on, has everything it takes to play the mysterious heroine of a popular novel of the old days: stout beyond the usual limits of obese people, cunning eyes, a moustache that shows faintly dark, a stern manner. A shawl with green and white stripes on her shoulder and a white kerchief on her head, which perhaps symbolises innocence."
+        },
+        {
+          "type": "text",
+          "value": "The lengthy indictment states that she “deceived various simple people and, supposedly foretelling their future, took money from them”. In general all the witnesses confirm that the witch had particularly tender relations with the fairies, from whom she had even had the luck to steal a spindle. Well, that is everything. A spindle taken from the fairies is power enough to settle the love affairs that the “Madame de Thèbes” of Thiseio undertook to resolve."
+        },
+        {
+          "type": "text",
+          "value": "The presiding judge asks the first witness:"
+        },
+        {
+          "type": "text",
+          "value": "— How did Kostopoulou cast the spells?"
+        },
+        {
+          "type": "text",
+          "value": "— By various means, Your Honour. From whoever came she asked for an egg from a black hen. She advised him to break it at the edge of the sea and, after pouring out its contents, to collect water from forty waves. Then he was to put the water in a little bottle and give it to her."
+        },
+        {
+          "type": "text",
+          "value": "From this point the narrative takes on a romantic character. For three nights Afroditi goes out on the roof terrace of her house, naked, holding the water of the forty waves. She reads incantations, converses with the fairies, first arranges matters with them and then takes the final decision."
+        },
+        {
+          "type": "text",
+          "value": "The waters of Faliro must know how many hundreds of omelettes were wasted there."
+        },
+        {
+          "type": "text",
+          "value": "The judge: — But how was it possible for so many people to be fooled?"
+        },
+        {
+          "type": "text",
+          "value": "The witness: — They were stupid, Your Honour, like… all of us!"
+        },
+        {
+          "type": "text",
+          "value": "The second witness, a young shoemaker, apparently once wounded by the arrows of the little god, had turned to the all-wise egg woman for the rest."
+        },
+        {
+          "type": "text",
+          "value": "— Well, what came of it? asks the judge."
+        },
+        {
+          "type": "text",
+          "value": "The witness blushes and smiles. He finds it hard to answer."
+        },
+        {
+          "type": "text",
+          "value": "— Well… what can I tell you!"
+        },
+        {
+          "type": "text",
+          "value": "— Come on, then!"
+        },
+        {
+          "type": "text",
+          "value": "— How should I know…"
+        },
+        {
+          "type": "text",
+          "value": "The examination is broken off and the secret of the young witness's heart remains unsolved."
+        },
+        {
+          "type": "text",
+          "value": "The women testify with more restraint. The grim gaze of the accused ties their tongues. They cannot possibly answer. Something is going on. Kyra-Mitraina's lips are murmuring something. And the women — all from the neighbourhood, naturally — withdraw with respect and fear."
+        },
+        {
+          "type": "text",
+          "value": "The solemn moment of the defendant's plea… The witch rises, approaches, casts searching glances around her, bites her lips and declares:"
+        },
+        {
+          "type": "text",
+          "value": "— What can I tell you, Mr Judge? Silly things. Between ourselves, you see… We are women, we read the cards now and then, and we cure erysipelas too; eggs, nonsense, I know nothing about it."
+        },
+        {
+          "type": "text",
+          "value": "— But the spindle, the fairies?"
+        },
+        {
+          "type": "text",
+          "value": "— No, no, God forbid such a thing! They are telling you lies. Bless you!"
+        },
+        {
+          "type": "text",
+          "value": "The defence counsel, Mr Damaskinos, then speaks about mythology, the Assyrians and so on, and the court, relying on an old law, grants the accused an amnesty, although it recognises that “her act was punishable”."
+        },
+        {
+          "type": "text",
+          "value": "The witch left in triumph, accompanied by half of Thiseio, which had followed the trial with interest."
+        },
+        {
+          "type": "text",
+          "value": "[Picture captions:] The court: on the left the public prosecutor; in the middle, in front, Mr Damaskinos, counsel for the egg woman. — The egg woman."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Eleftheros Typos",
+          "title": "Eleftheros Typos newspaper",
+          "year": "1926",
+          "date": "06.10.1926",
+          "page": "pp. 1–2",
+          "details": "Column “The lighter side of the courts”"
+        }
+      ],
+      "tags": [
+        "witch",
+        "trial",
+        "nereids",
+        "fairies",
+        "spindle",
+        "egg",
+        "forty waves",
+        "Thiseio",
+        "Misdemeanours Court",
+        "amnesty",
+        "erysipelas"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Thiseio, Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Thiseio, Athens",
+      "lat": 37.9767,
+      "lng": 23.7202,
+      "seo": {
+        "metaTitle": "The trial of the “egg witch” of Athens (1926) | haunted.gr",
+        "metaDescription": "Athens, 1926: the witch of Thiseio stands trial. A spindle stolen from the fairies, eggs of a black hen, water of forty waves and an amnesty.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/i-magissa-avgoulou-se-diki-oi-neraides-to-avgo-kai-to-adrachti-1926",
+        "keywords": [
+          "witch trial Greece 1926",
+          "egg witch Athens",
+          "Greek witch trial",
+          "nereids spindle",
+          "Thiseio witch"
+        ]
+      }
+    },
+    {
+      "id": 748,
+      "slug": "o-magos-tou-pagkratiou-1933",
+      "title": "The magician of Pagkrati - 1933",
+      "author": "Ellinikon Mellon",
+      "date": "1933-11-02",
+      "excerpt": "The day before, the police had caught in Pagkrati an elderly Albanian “magician” who, with skulls, moons, stars and eggs marked in pencil, had acquired three houses and bank deposits. The writer of the column “Words of the Day” wonders what this says about the “supremely intelligent” Athenians.",
+      "image": {
+        "src": "/images/efimerides/o-magos-tou-pagkratiou-1933.webp",
+        "alt": "The column “Words of the Day – The magician” on the front page of Ellinikon Mellon, 2 November 1933"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "WORDS OF THE DAY"
+        },
+        {
+          "type": "text",
+          "value": "THE MAGICIAN"
+        },
+        {
+          "type": "text",
+          "value": "However much the magician of Pagkrati who was arrested yesterday is punished, I do not believe he will be very upset. What are a few months in prison, which may even be commuted to a fine? In the meantime he did good business: three houses and bank deposits."
+        },
+        {
+          "type": "text",
+          "value": "But all those who gave them to him cannot even claim the place of sympathetic victims. It is to a large extent the gullibility and stupidity of others that create the swindler. In this case, the money that the Albanian of Pagkrati was collecting was given to him entirely by the stupidity of his clients. And he did not attract to his house only simple women of the people and old maids, creatures who can be deceived, who beg of life, as if for alms, even a lie to keep up their endurance through hope. Men and women reached his house who left him thousand-drachma notes — and who, to have so much money at their disposal, must have belonged to the class of people who are somewhat wide awake, who have seen something, have heard something of the crude tricks of the charlatans who fool simple folk with magic, with predictions, with sorceries upon human fortunes."
+        },
+        {
+          "type": "text",
+          "value": "Did this man perhaps have exceptional gifts, natural or acquired, so that one could say he exercised some charm over his clients? When they entered his house, they found themselves before the crudest magician's stage set, with curtains and vessels painted with cabalistic shapes, skulls, moons and stars; and then there appeared before them an old man with an Albanian hairstyle, a rough-hewn face, the look of a sly peasant."
+        },
+        {
+          "type": "text",
+          "value": "What kind of sorcery did this Albanian practise, who could hardly speak properly, create a suggestive atmosphere and daze the rather naive, so as to draw from them answers suitable for displaying supernatural powers of divination? He spoke to them in broken Greek, he gave them an egg with a couple of pencil marks on it or other such things: for the men, to win over a woman; for the women, to make a man go mad for them; to separate a married couple; to win their lawsuit. And above all he asked them for money, a lot of money, and in advance at that."
+        },
+        {
+          "type": "text",
+          "value": "And is this Albanian of Pagkrati the only one? Every so often, almost every second week, the police catch another like him — which means that this is a “commodity” in demand in our country."
+        },
+        {
+          "type": "text",
+          "value": "The conclusion is that the mentality of most people has not moved a single step forward since the time when Cagliostro was turning a whole Europe upside down. And perhaps Athenian society stands much lower even than European society of the 18th century, when the Italian charlatan was considered the healer of every ill and the solver of every problem. He, after all, was a man of extreme cunning, he had some scientific knowledge, he had the gift of enchanting by his words alone. And yet strict historical critics judged the society of the century before last by the measure of Cagliostro's influence. We are obliged to judge ours by the success of magicians of the type of the Albanian of Pagkrati, who, instead of becoming a chestnut seller, decided to exploit the extent of the stupidity of the supremely intelligent Athenians. And what a boundless extent! Enough to give him, very quickly, three houses and much else."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Ellinikon Mellon",
+          "title": "Ellinikon Mellon newspaper",
+          "year": "1933",
+          "date": "02.11.1933",
+          "page": "p. 1",
+          "details": "Column “Words of the day”"
+        }
+      ],
+      "tags": [
+        "magician",
+        "Pagkrati",
+        "arrest",
+        "charlatanism",
+        "skulls",
+        "egg",
+        "Cagliostro",
+        "love spells"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Pangrati, Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Pangrati, Athens",
+      "lat": 37.9681,
+      "lng": 23.7514,
+      "seo": {
+        "metaTitle": "The magician of Pagkrati, Athens (1933) | haunted.gr",
+        "metaDescription": "Athens, 1933: a fake magician is arrested in Pagkrati. With skulls, moons and pencil-marked eggs he had gained three houses from his gullible clients.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/o-magos-tou-pagkratiou-1933",
+        "keywords": [
+          "magician Pagkrati 1933",
+          "sorcerer Athens",
+          "Greek charlatans",
+          "love spells Athens",
+          "Cagliostro"
+        ]
+      }
+    },
+    {
+      "id": 749,
+      "slug": "meta-tous-magous-oi-magisses-i-syllipsi-tis-elenis-provatari-1933",
+      "title": "After the magicians, the witches: the arrest of Eleni Provatari - 1933",
+      "author": "Tachydromos – Omonoia",
+      "date": "1933-11-10",
+      "excerpt": "The seventy-year-old witch of Kimonos Street read cards, turned a sieve, struck her women clients with ox tails and “read” the future from a yarn winder that turned by itself. Plain-clothes policemen went as clients, listened to her oracles and arrested her.",
+      "image": {
+        "src": "/images/efimerides/meta-tous-magous-oi-magisses-i-syllipsi-tis-elenis-provatari-1933.webp",
+        "alt": "The news item “After the magicians, the witches” on the arrest of Eleni Provatari, Tachydromos – Omonoia, 10 November 1933"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "AFTER THE MAGICIANS, THE WITCHES"
+        },
+        {
+          "type": "text",
+          "value": "ATHENS, 8 [November]. — Officers of the Vice Squad arrested the witch Eleni Provatari, more than seventy years old, who lived in the house at 9 Kimonos Street."
+        },
+        {
+          "type": "text",
+          "value": "Provatari practised every kind of sorcery in her den. She read cards, charging ten-drachma coins; and when she pronounced her oracles or recited her incantations, she turned a sieve and struck the client with ox tails, of which she had an ample supply. She also had a yarn winder, which she turned in such a way that she did not seem to be moving it herself, every time a client asked to learn her future. The witch would say beforehand that, if the winder turned towards her, the client's desires would be fulfilled, while if it turned towards the client, they would not come true."
+        },
+        {
+          "type": "text",
+          "value": "From each of her victims the old witch took one ten-drachma coin."
+        },
+        {
+          "type": "text",
+          "value": "Plain-clothes policemen presented themselves at the witch's den as clients and, after listening to her oracles, arrested her."
+        },
+        {
+          "type": "text",
+          "value": "The witch will be sent to the Public Prosecutor's office in the course of the afternoon and will be referred to an examining magistrate."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Tachydromos – Omonoia (Alexandria)",
+          "title": "Tachydromos – Omonoia (Alexandria) newspaper",
+          "year": "1933",
+          "date": "10.11.1933",
+          "page": "p. 1",
+          "details": "Correspondence from Athens, 8 November"
+        }
+      ],
+      "tags": [
+        "witch",
+        "arrest",
+        "Vice Squad",
+        "card reader",
+        "sieve",
+        "yarn winder",
+        "incantations",
+        "Athens"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Kimonos Street, Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Kimonos Street, Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "A witch arrested in Athens: Eleni Provatari (1933) | haunted.gr",
+        "metaDescription": "Athens, 1933: police arrest a seventy-year-old witch who told the future with cards, a sieve, ox tails and a yarn winder that turned by itself.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/meta-tous-magous-oi-magisses-i-syllipsi-tis-elenis-provatari-1933",
+        "keywords": [
+          "Greek witch arrested 1933",
+          "Eleni Provatari",
+          "fortune teller Athens",
+          "sieve divination",
+          "witches of Athens"
+        ]
+      }
+    },
+    {
+      "id": 750,
+      "slug": "mia-katapliktiki-diki-magganeias-ston-peiraia-kafetzoudes-chartorichtres-magisses-1934",
+      "title": "An astounding sorcery trial in Piraeus: coffee readers, card readers and witches - 1934",
+      "author": "G. Boukouvalas, Neos Kosmos",
+      "date": "1934-02-23",
+      "excerpt": "A mother and her daughter, two neighbours, a card reader and a coffee reader are tried at the Piraeus Magistrates' Court for having “bound” a married couple with spells: oil on the threshold to open the way for the devil, a skull embroidered on a pillow, a bedsheet cut with scissors. Behind it all, a taverna on Tsamadou Street.",
+      "image": {
+        "src": "/images/efimerides/mia-katapliktiki-diki-magganeias-ston-peiraia-kafetzoudes-chartorichtres-magisses-1934.webp",
+        "alt": "The headline “An astounding sorcery trial in Piraeus – Coffee readers, card readers, witches”, Neos Kosmos, 23 February 1934"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "AND A LITTLE… MIDDLE AGES"
+        },
+        {
+          "type": "text",
+          "value": "AN ASTOUNDING SORCERY TRIAL IN PIRAEUS"
+        },
+        {
+          "type": "text",
+          "value": "COFFEE READERS, CARD READERS, WITCHES"
+        },
+        {
+          "type": "text",
+          "value": "The falling-out of two families. — Spells to separate the couple. — The devil's road and the embroidered skull."
+        },
+        {
+          "type": "text",
+          "value": "For the whole of yesterday morning the Piraeus Magistrates' Court was occupied with spells and incantations!…"
+        },
+        {
+          "type": "text",
+          "value": "Accused were a mother with her daughter, two of their neighbours and two well-known card readers and coffee readers, of having “bound” a married couple and made their life a torment for reasons of revenge."
+        },
+        {
+          "type": "text",
+          "value": "The complainant was Chrysanthi, wife of Michail Moutsatsos, and the accused were Anna Peppa, her daughter Tasia Manoukou, Adamantia Diamanti and Ourania Karydi, the card reader Evangelia Kotsaridou and the coffee reader Florentia Kouroulampa."
+        },
+        {
+          "type": "text",
+          "value": "THEY OPENED A ROAD FOR THE DEVIL!"
+        },
+        {
+          "type": "text",
+          "value": "The first witness, Paraskevoula Kritikaki, is called and testifies that she saw drops of oil from the house of the Peppas family to the house of the Moutsatsos family, on Voulgari Street."
+        },
+        {
+          "type": "text",
+          "value": "— And what does that mean? wonders the magistrate."
+        },
+        {
+          "type": "text",
+          "value": "— It marks out the road the devil will take! stresses the witness with great emphasis."
+        },
+        {
+          "type": "text",
+          "value": "— Meaning?"
+        },
+        {
+          "type": "text",
+          "value": "— Peppa and Manoukou were going to send him to creep into Mrs Chrysanthi's home…"
+        },
+        {
+          "type": "text",
+          "value": "— And what would happen?"
+        },
+        {
+          "type": "text",
+          "value": "The witness gives the judge a look of mingled irony and pity and tells him:"
+        },
+        {
+          "type": "text",
+          "value": "— The devil with his many feet, don't you know how he separates married couples?"
+        },
+        {
+          "type": "text",
+          "value": "Another witness, young Stylianos Moutsatsos, nephew of the complainant, states that he saw Peppa's two tenants, Diamanti and Karydi, going into the hovel of the card reader Evangelia, in Agia Sotira."
+        },
+        {
+          "type": "text",
+          "value": "— Surely, he stresses, Peppa and her daughter had sent them to her to prepare the spells and incantations against my aunt and uncle."
+        },
+        {
+          "type": "text",
+          "value": "THE HUSBAND WAS RENDERED USELESS!…"
+        },
+        {
+          "type": "text",
+          "value": "Next comes Char. Moutsatsos, a carpenter, cousin of the complainant, who is clear and exceptionally revealing. First of all he states that the hatred between the Peppas and Moutsatsos families arose from purely financial differences, and specifically from the claim to a taverna on Tsamadou Street. The shop had originally belonged to the husband of the accused Peppa; after his death it had passed to her brother, Mich. Moutsatsos, husband of the complainant, for him to run and later to own. He goes on to state that the accused Peppa and Manoukou, thinking that Moutsatsos had cheated them, prepared their “savage revenge by sorcery”."
+        },
+        {
+          "type": "text",
+          "value": "They sought out and found the notorious card reader Evangelia Kotsaridou, now accused with them, and, having bribed her generously, instructed her to “bind” the couple."
+        },
+        {
+          "type": "text",
+          "value": "— And what came of it? asks the magistrate."
+        },
+        {
+          "type": "text",
+          "value": "— Terrible things! The husband became useless for six months."
+        },
+        {
+          "type": "text",
+          "value": "While the judge and the public prosecutor wonder, the audience grows noisy."
+        },
+        {
+          "type": "text",
+          "value": "Magistrate: — Say plainly what happened."
+        },
+        {
+          "type": "text",
+          "value": "Witness: — May I?"
+        },
+        {
+          "type": "text",
+          "value": "Magistrate: — Tell the truth without fear or passion."
+        },
+        {
+          "type": "text",
+          "value": "Witness: — Well… how shall I put it? He lost his manhood! That's it."
+        },
+        {
+          "type": "text",
+          "value": "Magistrate: — And she?"
+        },
+        {
+          "type": "text",
+          "value": "Witness: — From her grief she became neurasthenic."
+        },
+        {
+          "type": "text",
+          "value": "HOW SPELLS ARE “UNDONE”"
+        },
+        {
+          "type": "text",
+          "value": "— Since I, stresses the same witness, did not believe in these antics when my cousin told me about them, I went to the witch on my own. After having her read the cards for me, I got her talking about Chrysanthi's case. I managed to make her reveal to me that, on the orders of Peppa, Manoukou and two of their neighbours, she had “bound” the Moutsatsos couple, so that their life together would become unbearable, since there would no longer be any natural satisfaction. When I then revealed to her that I am a relative of the… victims, she was alarmed and hastened to send me to a certain Florentia Kouroulampa, in the settlement of Anastasi, to “undo” the spells."
+        },
+        {
+          "type": "text",
+          "value": "Magistrate: — Did you go and find Florentia?"
+        },
+        {
+          "type": "text",
+          "value": "Witness: — Yes."
+        },
+        {
+          "type": "text",
+          "value": "Magistrate: — And what did she tell you?"
+        },
+        {
+          "type": "text",
+          "value": "Witness: — She gave me a recipe for them to be “undone”. She told me that my cousin should take gunpowder, sugar, honey, frankincense and sesame and make a mixture of them. Then throw it on the fire, and she and her husband should put their faces in the smoke. They did it, but unfortunately nothing happened, to this very day…"
+        },
+        {
+          "type": "heading",
+          "value": "AN EMBROIDERED SKULL"
+        },
+        {
+          "type": "text",
+          "value": "The witness Petros Loukakos, a grocer, testifies that the complainant's husband is a friend of his and told him that Peppa and her daughter had engaged two witches, Evangelia and Florentia, and had cast various spells against them to take revenge, because they had been given little money from the sale of the eating house. Apart from the oil they had poured, they had embroidered a skull on a pillow of theirs and torn a bedsheet and a dress that were hung out on their roof terrace."
+        },
+        {
+          "type": "text",
+          "value": "At this point a bedsheet torn by many scissor cuts is produced and shown."
+        },
+        {
+          "type": "heading",
+          "value": "SO AS NOT TO LOSE HER FIANCÉ"
+        },
+        {
+          "type": "text",
+          "value": "The policeman Mr Selas testifies that, having personally taken on the case after Mrs Moutsatsou turned to the 4th Precinct, he established that all the accused had worked together in practising sorcery against her. He stressed in particular that he himself had seen the young Mrs Tasia Manoukou at the witch's lodging."
+        },
+        {
+          "type": "text",
+          "value": "Then the accused rises and explains:"
+        },
+        {
+          "type": "text",
+          "value": "— It is true, I went to kyra-Evangelia's, but on other business. At that time I was engaged and my fiancé was studying medicine in Paris. Since I was tormented by the thought that he might forget me, I resorted to the card reader to ask her."
+        },
+        {
+          "type": "text",
+          "value": "Magistrate: — And what did the cards say?"
+        },
+        {
+          "type": "text",
+          "value": "Accused: — That he would lose his head on the boulevards."
+        },
+        {
+          "type": "text",
+          "value": "Magistrate: — You did marry, however…"
+        },
+        {
+          "type": "text",
+          "value": "Accused: — What I did was foolishness…"
+        },
+        {
+          "type": "text",
+          "value": "Various other witnesses are then examined and the accused make their pleas."
+        },
+        {
+          "type": "text",
+          "value": "THE “COUPLE-BREAKERS” CONVICTED"
+        },
+        {
+          "type": "text",
+          "value": "After the speeches of counsel for the civil claimant and the defence, the magistrate finds all the accused guilty except Diamanti, and sentences them to three days' detention and 2,000 drachmas for the mental suffering of the… much-tried couple."
+        },
+        {
+          "type": "text",
+          "value": "After the verdict was announced the complainant declared:"
+        },
+        {
+          "type": "text",
+          "value": "— I too shall resort to spells and incantations to blight their lives…"
+        },
+        {
+          "type": "text",
+          "value": "G. BOUKOUVALAS"
+        },
+        {
+          "type": "text",
+          "value": "[From Tachydromos of 24 February 1934:] The accused witch, in her plea, declared that she had only read the cards for Tasia Manoukou, to tell her whether her then fiancé would marry her. The defence witnesses maintained that it was impossible for the accused to have resorted to “otherworldly” means, since they were of higher social standing and excellent education. The public prosecutor Mr Il. Tsarouchas accepted the complaint as well founded and asked for an exemplary conviction; counsel Mr Charalampous and Mr Peppas described the charge as childish. The verdict was delivered by the magistrate Mr Karyotakis."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Neos Kosmos",
+          "title": "Neos Kosmos newspaper",
+          "year": "1934",
+          "date": "23.02.1934",
+          "page": "p. 3",
+          "details": "Main source; signed G. Boukouvalas"
+        },
+        {
+          "type": "newspaper",
+          "name": "Chronografos",
+          "title": "Chronografos newspaper",
+          "year": "1934",
+          "date": "23.02.1934",
+          "page": "p. 1",
+          "details": "“Kyra-Vangelio”"
+        },
+        {
+          "type": "newspaper",
+          "name": "Tachydromos",
+          "title": "Tachydromos newspaper",
+          "year": "1934",
+          "date": "24.02.1934",
+          "page": "p. 1",
+          "details": "“Athenian post: A case of sorcery at the Piraeus Magistrates’ Court”"
+        }
+      ],
+      "tags": [
+        "witch",
+        "card reader",
+        "coffee reader",
+        "binding spell",
+        "undoing spells",
+        "trial",
+        "Piraeus Magistrates' Court",
+        "skull",
+        "devil",
+        "Piraeus"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Agia Sotira, Piraeus"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Agia Sotira, Piraeus",
+      "lat": 37.942,
+      "lng": 23.6465,
+      "seo": {
+        "metaTitle": "Sorcery trial in Piraeus: a couple “bound” (1934) | haunted.gr",
+        "metaDescription": "Piraeus, 1934: six women on trial for “binding” a married couple with spells. Oil for the devil's road, an embroidered skull and a recipe to undo the magic.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/mia-katapliktiki-diki-magganeias-ston-peiraia-kafetzoudes-chartorichtres-magisses-1934",
+        "keywords": [
+          "Greek binding spell",
+          "sorcery trial Piraeus 1934",
+          "witches Piraeus",
+          "coffee reading Greece",
+          "undoing magic spells"
+        ]
+      }
+    },
+    {
+      "id": 751,
+      "slug": "pos-kanei-ta-magia-tis-i-omorfoteri-tsiggana-ton-athinon-1934",
+      "title": "How the most beautiful Gypsy woman of Athens casts her spells - 1934",
+      "author": "S., Akropolis",
+      "date": "1934-07-10",
+      "excerpt": "Ntountou “the Romanian”, the blonde “queen” of the Gypsies of Athens, tells fortunes to the couples of Akropoleos Avenue and the Zappeion. The reporter follows her to the camp near the Syngrou prison: incantations in the name of Christ, a knotted handkerchief, magic herbs, a dried frog's leg — and “put a coin to it, my child”.",
+      "image": {
+        "src": "/images/efimerides/pos-kanei-ta-magia-tis-i-omorfoteri-tsiggana-ton-athinon-1934.webp",
+        "alt": "The headline of the report and a photograph of a young Gypsy woman with large earrings and beads, Akropolis, 10 July 1934"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE SORCERY OF THE GYPSIES"
+        },
+        {
+          "type": "text",
+          "value": "HOW THE MOST BEAUTIFUL GYPSY WOMAN OF ATHENS CASTS HER SPELLS"
+        },
+        {
+          "type": "text",
+          "value": "A “queen” of Gypsy beauty"
+        },
+        {
+          "type": "text",
+          "value": "At the Gypsy camp, home of today's oracles. — A Gypsy woman who causes a stir with her beauty and her spells. — Ntountou the Romanian and her incantations. — How she came to Athens."
+        },
+        {
+          "type": "text",
+          "value": "The Gypsies of Athens have no king. But they do have their queen!"
+        },
+        {
+          "type": "text",
+          "value": "A queen of beauty, who causes… a stir every morning in the cafés of Akropoleos Avenue and in the cool park of the Zappeion, where the morning Gypsy sortie comes to an end and where the “Gypsy noon” takes place!"
+        },
+        {
+          "type": "text",
+          "value": "For some time now one Gypsy woman, among all the others, has won the sceptre of beauty. In the open-air cafés of Akropoleos Avenue, where the winged god sounds the alarm for the couples every evening and where the dark-skinned Gypsy women harvest cigarettes, cups of coffee and two-drachma coins, “Ntountou”, the blonde Romanian Gypsy, has come to be in great demand. All the young men and all the young butterflies of flirtation, who hide in their breasts “a throbbing heart” and weave the sweetest dreams beneath the sky of the Acropolis, are dying to learn their fate from the beautiful Gypsy. And she, with her proud bearing and her radiant beauty, flies from table to table, from corner to corner, and stirs everyone's admiration as she passes in all her finery."
+        },
+        {
+          "type": "text",
+          "value": "The other Gypsy women envy her for the “grand airs” she gives herself and for her pride. They recognise that she is first in beauty in the Gypsy kingdom of Athens, and not one of them would think of competing with her."
+        },
+        {
+          "type": "text",
+          "value": "— Ntountou the Romanian? She's very beautiful, she is!… Us other Gypsies she looks down on. She doesn't talk to us… She doesn't even say good morning… She's proud…"
+        },
+        {
+          "type": "text",
+          "value": "And with jealousy painted in their dark Gypsy eyes, which gleam with secret fires beneath the flame-red headscarf and the multicoloured flounces, they hasten to add to anyone who asks them about Ntountou:"
+        },
+        {
+          "type": "text",
+          "value": "— That one is no Gypsy… She's Romanian… Didn't you see her blonde hair?"
+        },
+        {
+          "type": "text",
+          "value": "But Ntountou is a Gypsy. She says so herself, when she casts spells or tells fortunes to those who run to her “lights” to get to know the dark and uncertain future of life."
+        },
+        {
+          "type": "heading",
+          "value": "AT THE GYPSY CAMP"
+        },
+        {
+          "type": "text",
+          "value": "Near the Syngrou prison, where the camp of the Athenian Gypsies is, the beautiful Gypsy has also set up her lodging: Ntountou, the new Pythia, who knows how to read at night, in the moon and the stars, the joys and the calamities of life, and to conjure the spirits of good and evil."
+        },
+        {
+          "type": "text",
+          "value": "Athenian men, and above all Athenian women, who believe in the magic power of the Gypsy race and go down there to receive from Gypsy lips an answer to the questions that trouble their souls, know what the homes of the Gypsies are like. Inside the walled yards, all around, rooms built of mud brick and stone, with a smell of earth and smoke, with red, yellow and green kerchiefs hung on the walls, with straw mats and rag rugs instead of carpets spread on the floor, with a host of unusual, gaudy things. In the richer Gypsy homes there is no lack of little mirrors and coloured beads, nor of jewel cases — cupboards or holes in the walls — where the Gypsy woman's ornaments are kept and where the Gypsy man's red sash sometimes rests. And amid all this, Gypsies of every age, men and women: old men with sparse white beards, barefoot girls in long skirts that end in trains, Gypsy babies sleeping or crying in a corner, mature Gypsy women with devilish thoughts in their heads; in a word, the whole world of the tent, to which the mud-brick room or the shack in the yard has been added."
+        },
+        {
+          "type": "text",
+          "value": "The house that stands out is Ntountou's, where she lives with her Gypsy family and tells the fortunes of those who turn to her."
+        },
+        {
+          "type": "text",
+          "value": "The fishing for clients begins with a cigarette. Ntountou, like all Gypsy women, has no difficulty striking up an acquaintance."
+        },
+        {
+          "type": "text",
+          "value": "— Psst!… Mister… A cigarette, bless your youth!…"
+        },
+        {
+          "type": "text",
+          "value": "The cigarette is offered, of course, depending on the mood of the passer-by, and the beautiful Gypsy proceeds more boldly, her mouth never stopping now."
+        },
+        {
+          "type": "text",
+          "value": "— Mister… Come let me read the cards for you… Let me tell you what will happen… Something good that's coming to you, for you to learn… Come let me tell you what your enemies are doing to you, how your work will go, which woman is your enemy and which girl loves you and is mad about you without your knowing it!… Come let me look at your stars and make you the amulets, so no one can bother you, no one can do you harm, my child, so everything goes right and your enemies see you happy and burn…"
+        },
+        {
+          "type": "text",
+          "value": "The unstoppable Gypsy chatter goes on, and if you are at all curious, even if you do not believe in spells, you soon find yourself in the inner sanctum of the Gypsy woman's house without realising how. A small settee serves as a seat for the stranger, and down on the floor, on the multicoloured kilim, the witch sits cross-legged, soon to begin conjuring the spirits in the curious manner of the Gypsies. What will seem strange to you is that among the incantations the names of Christ and the Virgin Mary are now mixed in. This too is a consequence of the Christianisation of the Gypsies, and it has its purpose: to make the witch's incantations and imprecations more suggestive, since her visitor is supposed to be, like herself, a Christian."
+        },
+        {
+          "type": "text",
+          "value": "THE HERBS, THE HAIRS, THE FROG'S LEG"
+        },
+        {
+          "type": "text",
+          "value": "And the… mystic rite of sorcery begins shortly in the most curious way."
+        },
+        {
+          "type": "text",
+          "value": "— Do you want me to tell you about love, do you want riches and glory, do you want to hear what your enemies are up to, my brave lad? Bring something of yours for me to conjure, so we may learn all the secrets of your life that you don't know. Bring your handkerchief…"
+        },
+        {
+          "type": "text",
+          "value": "The handkerchief is soon twisted in her hands and knotted at its four corners, while her lips utter incantations."
+        },
+        {
+          "type": "text",
+          "value": "— May Jesus Christ and the Virgin Mary come and drive away from you evil, worry and sickness. May whatever you touch turn to gold and wherever you pass may there be happiness and joy… May no enemy be able to hurt you and may all the girls love you and fall for you!… Pull out a hair of your head, my child… and cut a little nail from the three fingers of your hands that make the sign of the cross."
+        },
+        {
+          "type": "text",
+          "value": "Things which, of course, cannot all be done according to the dictates of the beautiful Gypsy's code of sorcery. But she is not slow to perceive the lack of faith and to change course in her spells."
+        },
+        {
+          "type": "text",
+          "value": "— You are a man without faith… and you are missing a great good that will come to you… But it's a pity. Let me make you the amulets and the magic herbs, so you see good things and remember me all your life…"
+        },
+        {
+          "type": "text",
+          "value": "Before long, from a corner of her house and from her bosom, she takes out the famous magic herbs: roots, little stones, hair, broken glass and other unmentionable things, among which not even the… dried frog's leg is missing; and the spells get under way to… bind the enemies and open wide the road of happiness, as the blonde Gypsy promises. With the difference that none of her incantations is done without silver…"
+        },
+        {
+          "type": "text",
+          "value": "— Put a coin to it, my child, put a coin to it…"
+        },
+        {
+          "type": "text",
+          "value": "she says every so often, while her lips whisper the incomprehensible magic words about the spirits and the stars. And she holds out to you the knotted handkerchief with the magic herbs so that you may… “coin” it, by dropping in a two-drachma, ten-drachma or twenty-drachma piece, depending on the power you want the Gypsy's spells to have."
+        },
+        {
+          "type": "text",
+          "value": "This is the famous queen of the Gypsies of Athens, Ntountou, who casts spells and, with her “coinings”, fleeces the couples who meet in the cafés of the Acropolis and in the park of the Zappeion."
+        },
+        {
+          "type": "text",
+          "value": "As she says herself, she has no dealings with the other Gypsy women, nor does she want any. Those are “Gypsies” of a lower sort, bear-leader Gypsies, Gypsies of the road. Ntountou, as she herself says, descends from the… aristocracy of the Gypsies of Central Europe and Romania, and it is only a few years since she came to Athens to settle here. That is why she is known among the Gypsies by the name “the Romanian” and has the reputation of a haughty queen, who does not speak to just any Gypsy woman, but only to those who enjoy her favour, and when she herself pleases."
+        },
+        {
+          "type": "text",
+          "value": "S."
+        },
+        {
+          "type": "text",
+          "value": "[Photograph caption:] One of the beautiful Gypsy women who live by telling fortunes and saying incantations."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
+          "year": "1934",
+          "date": "10.07.1934",
+          "page": "pp. 3–4",
+          "details": "Column “The sorcery of the Gypsies”; signed “S.”"
+        }
+      ],
+      "tags": [
+        "Gypsy woman",
+        "Roma",
+        "spells",
+        "incantations",
+        "magic herbs",
+        "amulets",
+        "card reader",
+        "Zappeion",
+        "Akropoleos Avenue",
+        "Romanian"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Roma encampment near Syngrou prison, Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Roma encampment near Syngrou prison, Athens",
+      "lat": 37.9625,
+      "lng": 23.7265,
+      "seo": {
+        "metaTitle": "Gypsy magic and fortune telling in Athens (1934) | haunted.gr",
+        "metaDescription": "Athens, 1934: Ntountou, the blonde Roma “queen”, tells fortunes near the Acropolis with incantations, magic herbs, amulets and a dried frog's leg.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/pos-kanei-ta-magia-tis-i-omorfoteri-tsiggana-ton-athinon-1934",
+        "keywords": [
+          "Gypsy fortune teller Athens",
+          "Roma magic Greece",
+          "Greek amulets",
+          "magic herbs",
+          "fortune telling Zappeion"
+        ]
+      }
+    },
+    {
+      "id": 752,
+      "slug": "oi-athloi-enos-psevdomagou-apo-to-kourdistan-esref-chotzas-thessaloniki-1934",
+      "title": "The feats of a fake magician from Kurdistan: Esref Hodja of Thessaloniki - 1934",
+      "author": "Makedonia",
+      "date": "1934-11-09",
+      "excerpt": "A former teacher in Turkish schools of Thrace, Mehmet Hatzi-oglou Esref opened an “oracle for fools” in Vardaris, envied the glory of Arap Hodja and, when the latter was caught, sold love herbs all over Thessaloniki. The Pursuit Squad caught him, amid a snakeskin, a skull and dim light, at the moment he was exorcising a “possessed” boy from Giannitsa.",
+      "image": {
+        "src": "/images/efimerides/oi-athloi-enos-psevdomagou-apo-to-kourdistan-esref-chotzas-thessaloniki-1934.webp",
+        "alt": "Photograph of the “magician” Esref Hodja with a white head covering, Makedonia, 9 November 1934"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE FEATS OF A FAKE MAGICIAN FROM KURDISTAN"
+        },
+        {
+          "type": "text",
+          "value": "From hodja of Xanthi to star of the fakirs of Vardaris"
+        },
+        {
+          "type": "text",
+          "value": "The snakeskin, the possessed boy and the Pursuit Squad"
+        },
+        {
+          "type": "text",
+          "value": "Since yesterday a dangerous swindler has been in the hands of the Pursuit Squad. Envying the glory of the famous Arap Hodja, he had founded an “oracle for fools” and was drawing crowds of naive people who asked for his help to settle their affairs… This new star of the magic art, a hodja by profession like his colleague Arap Hodja, is called Mehmet Hatzi-oglou Esref and comes from Eski Kasabasi in Kurdistan. He came to Greece after the Asia Minor Catastrophe, because he had committed offences against the Turks. He first settled in the districts of Komotini and Xanthi and worked as a community teacher in the Turkish schools; soon, however, he abandoned this tedious profession to devote himself to the magic art."
+        },
+        {
+          "type": "text",
+          "value": "For this purpose he came to our city two years ago and settled in the Vardaris area, where he opened his den."
+        },
+        {
+          "type": "text",
+          "value": "Business at Esref Hodja's oracle advanced by leaps and bounds, because his fame as a good magician had already been spread throughout the city by some touts of his, who went round the neighbourhoods extolling his fearful and terrible feats."
+        },
+        {
+          "type": "text",
+          "value": "Esref's clientele was so dense that it worried even his rival, Arap Hodja. But Esref, with his characteristic cunning, managed to appease Arap Hodja by sending him clients, with the declaration that he recognised him as a greater magician and seer than himself. Thus the clash of the two hodjas, which for a moment seemed to threaten, was averted, and the business of both spread day by day."
+        },
+        {
+          "type": "text",
+          "value": "Indeed, besides the people of Thessaloniki, and especially the women of the poorer districts, crowds of villagers from the interior had begun to flock to Esref's oracle, asking for his help to bring off marriage matches, to cure animals and to drive evil spirits out of the bodies of the possessed."
+        },
+        {
+          "type": "text",
+          "value": "But the affair had gone rather too far, and after the arrest of Arap Hodja, Esref, fearing that he too would be arrested, hastened to abandon the neighbourhoods around Vardaris and take refuge in the Ippodromio district, where he soon opened his new oracle on Agapitou Street, improved and enhanced this time."
+        },
+        {
+          "type": "text",
+          "value": "Esref Hodja, understanding that “the show” always plays an important part in the public's perception and “impresses” the naive better, took care this time to decorate his den with various exotic ornaments."
+        },
+        {
+          "type": "text",
+          "value": "He found a dead snake and used its skin as the symbol of his oracle, hung a skull above his divan and took care to leave a dim light in the private room of the oracle, which completed the atmosphere of mystery that reigned there."
+        },
+        {
+          "type": "text",
+          "value": "And the magician's clients were not slow to visit this new oracle too, bringing others as well — which gave new life to the enterprise. The Hodja, left without a competitor after the arrest of Arap Hodja, “impressed” everyone, of whatever social class, selling the herbs of love at 200 drachmas a portion, and his other charms and spices at much higher prices. All the same, the hodja did not scorn small change either: for five and ten drachmas he gave advice, interpretations of dreams and other information of a prophetic nature."
+        },
+        {
+          "type": "text",
+          "value": "Alongside his other clients, Esref also served many ladies of the aristocracy of Athens, who addressed themselves to him by letter asking for his help in return for a handsome fee."
+        },
+        {
+          "type": "heading",
+          "value": "THE ARREST OF THE MAGICIAN"
+        },
+        {
+          "type": "text",
+          "value": "But just as the arrest of Arap Hodja put an end to that man's career, so the day before yesterday the hour struck for Esref Hodja too, the hour of arrest and of closing the shop."
+        },
+        {
+          "type": "text",
+          "value": "Indeed, the Pursuit Squad, having information that a great many people from Thessaloniki and the provinces had fallen victim to this charlatan, watched the oracle and in the afternoon of the day before yesterday arrested the magician in the act, while he was invoking the demons of hell for the salvation of the young son of the villager Dimitrios Doumtsos from Giannitsa, who was suffering from… demonic possession."
+        },
+        {
+          "type": "text",
+          "value": "The Hodja was taken to the Pursuit Squad, where he was subjected to a long interrogation by Mr Petmezas, until he confessed that he was a seer and that he offered his lights to those who needed them."
+        },
+        {
+          "type": "text",
+          "value": "The search of his oracle turned up, besides the snakeskin, a voluminous correspondence with aristocratic ladies of Athens and Thessaloniki, all of which was seized."
+        },
+        {
+          "type": "text",
+          "value": "There are also various photographs of young ladies and young men. A certain Maria from Athens writes to the magician that the spells did nothing for her, perhaps because they had crossed the sea, and begs him to come to Athens, because Michalis, who was mad about Vasiliki, now does not even want to see her."
+        },
+        {
+          "type": "text",
+          "value": "Among the magician's agents is also the barber D. Charamzalis from Giouzovo of Giannitsa."
+        },
+        {
+          "type": "text",
+          "value": "[Photograph caption:] The… magician Esref Hodja."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Makedonia",
+          "title": "Makedonia newspaper",
+          "year": "1934",
+          "date": "09.11.1934",
+          "page": "p. 5"
+        }
+      ],
+      "tags": [
+        "magician",
+        "hodja",
+        "Thessaloniki",
+        "Vardaris",
+        "love herbs",
+        "possessed",
+        "skull",
+        "snakeskin",
+        "arrest",
+        "Pursuit Squad"
+      ],
+      "locationTags": [
+        "Greece",
+        "Macedonia",
+        "Agapitou Street, Ippodromio, Thessaloniki"
+      ],
+      "mainArea": "Macedonia",
+      "subLocation": "Agapitou Street, Ippodromio, Thessaloniki",
+      "lat": 40.6367,
+      "lng": 22.9508,
+      "seo": {
+        "metaTitle": "Esref Hodja, the magician of Thessaloniki (1934) | haunted.gr",
+        "metaDescription": "Thessaloniki, 1934: Esref Hodja, a fake magician from Kurdistan, sold love herbs and exorcised the possessed in a den with a skull and a snakeskin.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/oi-athloi-enos-psevdomagou-apo-to-kourdistan-esref-chotzas-thessaloniki-1934",
+        "keywords": [
+          "magician Thessaloniki 1934",
+          "hodja magic Greece",
+          "love herbs",
+          "exorcism Giannitsa",
+          "Arap Hodja"
+        ]
+      }
+    },
+    {
+      "id": 755,
+      "slug": "mia-evraia-magissa-pou-anastatose-pollous-sympolites-kavala-1937",
+      "title": "A Jewish “witch” who alarmed many townspeople - Kavala 1937",
+      "author": "O Adiakritos, Eleftheros Kiryx",
+      "date": "1937-08-30",
+      "excerpt": "A middle-aged Jewish woman from Volos arrives in Kavala and a legend is woven around her of devils, invisible nets, unknown herbs and bottles that bring calamity when they break. Children run to hide when she passes. Only Miss S. mocks her — until one night a bottle breaks outside her house.",
+      "image": {
+        "src": "/images/efimerides/mia-evraia-magissa-pou-anastatose-pollous-sympolites-kavala-1937.webp",
+        "alt": "The headline “A piece of… the Middle Ages – A… Jewish witch who alarmed many fellow townspeople”, Eleftheros Kiryx of Kavala, 30 August 1937"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "A piece of… the Middle Ages"
+        },
+        {
+          "type": "text",
+          "value": "A… JEWISH WITCH WHO ALARMED MANY FELLOW TOWNSPEOPLE"
+        },
+        {
+          "type": "text",
+          "value": "Is there… Jewish sorcery? — Practical and superstitious Israelites. — The Jewish woman Ch., who came from Volos to Kavala. — Legends, myths, fears and panic. — The mysterious liquids, the herbs, the xotika and the aerika. — Where the witch meets her match. — Miss S., who… defamed her. — An attempt at revenge that failed."
+        },
+        {
+          "type": "text",
+          "value": "And the witch vanished… into thin air!"
+        },
+        {
+          "type": "text",
+          "value": "Did you know, dear fellow townspeople, that there is also… Jewish sorcery? That the eminently practical and down-to-earth descendants of Israel believe in sprites, air spirits and ghosts, and even invoke them? I bet that you did not know it, just as I did not, I who am distinguished for my terrible and fearsome wisdom… And yet the Israelites too have their sorcery in the age we live in, and indeed in Kavala, where we move about. The following true incident, which happened the day before yesterday on Omirou Street, upset and stirred many people, who did not expect such unheard-of things, with Israelites as both perpetrators and victims."
+        },
+        {
+          "type": "text",
+          "value": "The beginning of this strange story, which gives off a medieval mustiness, is rather simple and clear. It darkens, grows gloomy and becomes mysterious only in the middle and at the end. But let us take things in order."
+        },
+        {
+          "type": "text",
+          "value": "The middle-aged Jewish woman Ch. came recently from Volos to Kavala. Of rather humble origin, and not knowing Hebrew, that is, her mother tongue, she was very religious and very superstitious. Every time she entered or left her house she whispered something — most probably incantations. Her pointed chin with its sparse hairs trembled constantly. Her coming here was due to family reasons unrelated to the main matter. Nevertheless some Israelite townspeople, who had heard something from Volos about their coreligionist, were displeased when they met her. Some older ones even exchanged uneasy and timid words."
+        },
+        {
+          "type": "text",
+          "value": "A legend then began to be woven around Ch. A strange, improbable legend, which spoke of spells and of… devils, of superhuman powers that could be unleashed and destroy, of invisible nets in which Ch. could enclose her enemies, of unknown plants and alchemical liquids whose use had disastrous results, of bottles which, when they broke, scattered irreparable harm."
+        },
+        {
+          "type": "text",
+          "value": "It often happened, when the inscrutable Ch. passed through certain neighbourhoods, that the little children ran panic-stricken to their homes, while their poor mothers called them in despair. This too happened: certain superstitious Jews begged Ch. not to pass near their houses. And Ch. agreed to the request in exchange for the humiliation of those who had made it: she ordered them, that is, to stop the endless discussions around her name."
+        },
+        {
+          "type": "text",
+          "value": "Ch. was rather good-natured. But her good heart also filled her with simplicity. Imaginative, naive, she believed in the dark powers that others had revealed to her and seriously thought that she was a privileged person, whom everyone had to respect and obey. Otherwise punishment became imperative, as divine justice."
+        },
+        {
+          "type": "text",
+          "value": "But the unbeliever who would take on Ch. was found. It was the very well-known society lady, the Israelite Miss S., who, holding liberal views, began to speak ill of Ch. and to castigate those who paid attention to her."
+        },
+        {
+          "type": "text",
+          "value": "— These are not serious things, she said again and again everywhere. To pay attention to this “loca” (madwoman), when what she needs is a chasing away that she will remember all her life!"
+        },
+        {
+          "type": "text",
+          "value": "— But my dear, others remarked with a vague awe, so many people who take her for an extraordinary phenomenon, are they stupid?"
+        },
+        {
+          "type": "text",
+          "value": "— They are stupid, of course, the young lady would say, growing angry and stubborn."
+        },
+        {
+          "type": "text",
+          "value": "Thus the opposition became systematic. And Ch., beside herself, swore revenge. One night, slipping mysteriously down the slope of Miss S.'s house, she threw onto the paved street and broke a bottle of liquids of unknown composition and rare herbs. For her undertaking to be effective, however, no one was to see her. But the noise of the broken bottle woke the neighbours. The Misses F., sisters, the neighbourhood grocer and others ran to the spot to alert Miss S., while Ch. vanished like lightning into the narrow alleys."
+        },
+        {
+          "type": "text",
+          "value": "— Wake up, S… dear, they have put a spell on you!"
+        },
+        {
+          "type": "text",
+          "value": "— What a calamity has befallen us, my God!"
+        },
+        {
+          "type": "text",
+          "value": "— My dear, did you ever see such wickedness!"
+        },
+        {
+          "type": "text",
+          "value": "Miss S. woke up with her family in terror, thinking that there was a fire. When she learned what had happened, however, she was relieved and laughed, while the others looked at her with admiration."
+        },
+        {
+          "type": "text",
+          "value": "— I shall settle her with the police, she threatened in the end. The very idea, terrifying people at such an hour!"
+        },
+        {
+          "type": "text",
+          "value": "Police intervention was not needed, however, because since then Ch. has disappeared… by stealth!"
+        },
+        {
+          "type": "text",
+          "value": "O ADIAKRITOS [“The Indiscreet One”]"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Eleftheros Kiryx (Kavala)",
+          "title": "Eleftheros Kiryx (Kavala) newspaper",
+          "year": "1937",
+          "date": "30.08.1937",
+          "page": "p. 3",
+          "details": "Signed “O Adiakritos” [The Indiscreet One]"
+        }
+      ],
+      "tags": [
+        "witch",
+        "Kavala",
+        "Jewish community",
+        "bottle",
+        "herbs",
+        "curse",
+        "superstition",
+        "revenge"
+      ],
+      "locationTags": [
+        "Greece",
+        "Macedonia",
+        "Kavala"
+      ],
+      "mainArea": "Macedonia",
+      "subLocation": "Kavala",
+      "lat": 40.937,
+      "lng": 24.4129,
+      "seo": {
+        "metaTitle": "The “witch” of Kavala and the broken bottle (1937) | haunted.gr",
+        "metaDescription": "Kavala, 1937: rumours of devils, invisible nets and cursed bottles surround a newcomer to the Jewish community, until a bottle breaks in the night.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/mia-evraia-magissa-pou-anastatose-pollous-sympolites-kavala-1937",
+        "keywords": [
+          "witch of Kavala",
+          "Jewish folklore Greece",
+          "Kavala 1937",
+          "curse bottle",
+          "Greek superstition"
+        ]
+      }
+    },
+    {
+      "id": 757,
+      "slug": "ta-magika-filtra-gia-erotevmenous-syllipsi-magissas-cholargos-1939",
+      "title": "Magic potions for lovers: a witch arrested in Cholargos - 1939",
+      "author": "I Thessalia",
+      "date": "1939-05-05",
+      "excerpt": "A 39-year-old widow in Cholargos, near the Pericharou stop, gave magic potions for a fee to women separated from their husbands and to girls in love. The police arrested her for sorcery and charlatanism; it was not the first time, and she was known under three names.",
+      "image": {
+        "src": "/images/efimerides/ta-magika-filtra-gia-erotevmenous-syllipsi-magissas-cholargos-1939.webp",
+        "alt": "The short news item “Magic potions for lovers – Witch arrested”, I Thessalia, 5 May 1939"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "MAGIC POTIONS FOR LOVERS — WITCH ARRESTED"
+        },
+        {
+          "type": "text",
+          "value": "Eleni, widow of Efthymios Ntouros, aged 39, was arrested on charges of sorcery and charlatanism. The arrested woman, who lived in Cholargos, near the Pericharou stop, posed as a witch and received women, to whom she gave magic potions for a fee."
+        },
+        {
+          "type": "text",
+          "value": "Those who went to her were mainly estranged wives who had separated from their husbands, or young women in love. To the former she promised that she would reconcile them with their husbands by the power of her magic potion, and to the others that she would manage to marry them to the men they loved."
+        },
+        {
+          "type": "text",
+          "value": "Ntourou has been arrested in the past for similar activity and has a police record under the names Eleni Pantazidou or Menidiatou or Ntourou."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Thessalia (Volos)",
+          "title": "I Thessalia (Volos) newspaper",
+          "year": "1939",
+          "date": "05.05.1939",
+          "page": "p. 1",
+          "details": "News from Athens"
+        }
+      ],
+      "tags": [
+        "witch",
+        "magic potions",
+        "love potion",
+        "love spells",
+        "arrest",
+        "charlatanism",
+        "Cholargos"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Cholargos, Pericharou stop"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Cholargos, Pericharou stop",
+      "lat": 38.0003,
+      "lng": 23.7967,
+      "seo": {
+        "metaTitle": "Greek love potions: a witch arrested (1939) | haunted.gr",
+        "metaDescription": "Cholargos, Athens, 1939: a 39-year-old widow known under three names is arrested for selling love potions to separated wives and girls in love.",
+        "canonical": "https://haunted.gr/en/efimerides/mageia/ta-magika-filtra-gia-erotevmenous-syllipsi-magissas-cholargos-1939",
+        "keywords": [
+          "Greek love potion",
+          "love spells Greece",
+          "witch arrested Athens 1939",
+          "Cholargos witch",
+          "magic potions"
+        ]
+      }
+    },
+    {
+      "id": "146",
+      "title": "2023 - Nikolas Ntourtourekas: The 'Spy Spell' and the 'Dark' Ritual That Led to the Death of the 19-Year-Old",
+      "slug": "nikolas-ntourtourekas-ksorki-kataskopeysis-skoteini-teleti-thanatos-19xronou",
+      "author": "in.gr newsroom",
+      "date": "2023-11-25",
+      "excerpt": "New revelations about the circumstances of death of the 19-year-old student in Spata, linked to black magic rituals.",
+      "locationTags": [
+        "Spata"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Spata",
+      "lat": 37.9628,
+      "lng": 23.9153,
+      "image": {
+        "src": "/images/efimerides/nikolas-ntourtourekas-2023.webp",
+        "alt": "Nikolas Ntourtourekas and ritual objects"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "The family of 19-year-old student Nikolas Ntourtourekas, who was found dead in his room in Spata on July 14, 2022, is seeking answers about the objects he left behind, disputing the possibility of suicide."
+        },
+        {
+          "type": "text",
+          "value": "According to the program 'Light in the Tunnel', his mother found him hanged in his bedroom wardrobe, with his hands tied behind his back."
+        },
+        {
+          "type": "text",
+          "value": "The findings indicate involvement in black magic and occult rituals. A handwritten note was found titled 'Spy Spell', which appears to have been written the night of July 13th, during the year's largest full moon."
+        },
+        {
+          "type": "text",
+          "value": "In the dining room there were two red chairs and dark symbols, suggesting the possible presence of another person during the ritual."
+        },
+        {
+          "type": "text",
+          "value": "The note contained instructions for a ritual aimed at 'spying' on someone's feelings, with reference to specific ingredients. The last comment read: 'Leave it aside, ready for the next morning'. The next morning, Nikolas was found dead."
+        },
+        {
+          "type": "text",
+          "value": "His father mentioned that Nikolas had shown interest in Satanism, while his brother noticed distant behavior and involvement in dark practices, such as using black candles and drawing pentagrams."
+        }
+      ],
+      "source": "Adapted from: https://www.in.gr/2023/11/25/greece/nikolas-ntourtourekas-ksorki-kataskopeysis-kai-skoteini-teleti-pou-odigise-ston-thanato-ton-19xrono/",
+      "tags": [
+        "Mysterious Deaths",
+        "Black Magic",
+        "Spata",
+        "Spy Spell",
+        "Greece"
+      ],
+      "seo": {
+        "metaTitle": "Nikolas Ntourtourekas: Spy Spell Spata 2023 | Magic | haunted.gr",
+        "metaDescription": "Mysterious death of 19-year-old Nikolas Ntourtourekas in Spata 2022. Handwritten spy spell, black candles and pentagram discovered in his room.",
+        "canonical": "https://haunted.gr/efimerides/mageia/nikolas-ntourtourekas-ksorki-kataskopeysis-skoteini-teleti-thanatos-19xronou",
+        "keywords": [
+          "Nikolas Ntourtourekas Spata",
+          "spy spell",
+          "black magic Spata",
+          "mysterious death 2022",
+          "black magic ritual Attica",
+          "black candles pentagram",
+          "newspapers magic",
+          "magic Spata",
+          "dark ritual death",
+          "2023",
+          "Satanism Attica",
+          "magic Greece"
+        ],
+        "structuredData": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "2023 - Nikolas Ntourtourekas: The 'Spy Spell' and the 'Dark' Ritual That Led to the Death of the 19-Year-Old",
+          "description": "New revelations about the death of the 19-year-old in Spata and the black magic rituals related to the case.",
+          "inLanguage": "en",
+          "datePublished": "2023-11-25",
+          "dateModified": "2023-11-25",
+          "author": {
+            "@type": "Person",
+            "name": "Σύνταξη in.gr"
+          },
+          "image": "https://haunted.gr/images/efimerides/nikolas-ntourtourekas-2023.webp",
+          "articleSection": "Mysterious Deaths",
+          "keywords": [
+            "Mysterious Deaths",
+            "Spata",
+            "Black Magic",
+            "Spy Spell",
+            "Nikolas Ntourtourekas"
+          ],
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://haunted.gr/efimerides/mageia/nikolas-ntourtourekas-ksorki-kataskopeysis-skoteini-teleti-thanatos-19xronou"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "haunted.gr",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://haunted.gr/haunted-logo.webp"
+            }
+          },
+          "spatialCoverage": {
+            "@type": "Place",
+            "name": "Attica",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Spata"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 37.9628,
+              "longitude": 23.9153
+            }
+          }
+        }
+      }
     }
   ],
   "seo": {

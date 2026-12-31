@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 import { Section } from "@/components/section";
 
@@ -144,27 +144,23 @@ function getSections(locale: "el" | "en"): LocalizedSection[] {
   ];
 }
 
-export const metadata: Metadata = {
-  title: "Σχετικά με εμάς",
-  description:
-    "Διαβάστε για την αποστολή, το περιεχόμενο και τους στόχους του Haunted.gr.",
-  alternates: {
-    canonical: "https://haunted.gr/about-us",
-  },
-  openGraph: {
-    images: [DEFAULT_OG_IMAGE],
-    title: "Haunted.gr - Σχετικά με εμάς",
+const META = {
+  el: {
+    title: "Σχετικά με το Haunted.gr",
     description:
-      "Ενημερωθείτε για την αποστολή και τα αρχεία της κοινότητας Haunted.gr.",
-    url: "https://haunted.gr/about-us",
+      "Τι είναι το haunted.gr: ανεξάρτητο αρχείο ελληνικής λαογραφίας, παλιών εφημερίδων και ψυχικών ερευνών, με πηγές σε κάθε καταγραφή.",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Haunted.gr - Σχετικά με εμάς",
+  en: {
+    title: "About Haunted Greece",
     description:
-      "Ενημερωθείτε για την αποστολή και τα αρχεία της κοινότητας Haunted.gr.",
+      "About haunted.gr: an independent archive of Greek folklore, historical newspapers and psychical research, with sources for every record.",
   },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getRequestLocale();
+  return pageMetadata({ path: "/about-us", locale, ...META[locale] });
+}
 
 export default async function AboutPage() {
   const locale = await getRequestLocale();

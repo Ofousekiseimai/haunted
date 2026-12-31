@@ -1,7 +1,8 @@
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import type { Metadata } from "next";
 
 import { Section } from "@/components/section";
+import { getRequestLocale } from "@/lib/locale-server";
+import { pageMetadata } from "@/lib/seo";
 
 type TermsSection = {
   title: string;
@@ -10,7 +11,7 @@ type TermsSection = {
   paragraphsAfterBullets?: string[];
 };
 
-const sections: TermsSection[] = [
+const SECTIONS_EL: TermsSection[] = [
   {
     title: "1. Πνευματικά Δικαιώματα",
     paragraphs: [
@@ -59,32 +60,83 @@ const sections: TermsSection[] = [
   },
 ];
 
-export const metadata: Metadata = {
-  title: "Όροι Χρήσης",
-  description: "Διαβάστε τους όρους χρήσης και τις προϋποθέσεις του Haunted.gr.",
-  alternates: {
-    canonical: "https://haunted.gr/terms",
+const SECTIONS_EN: TermsSection[] = [
+  {
+    title: "1. Copyright",
+    paragraphs: [
+      "All content on Haunted.gr (articles, images, graphics, maps, interactive elements, texts) is protected by Greek and international copyright law. Copying, republishing, distributing or modifying it without prior written permission is strictly prohibited.",
+      "Excerpts attributed to sources are an exception. They are quoted with respect for their creators and, where possible, link to a page where the original work can be bought.",
+    ],
   },
-  openGraph: {
-    title: "Haunted.gr - Όροι Χρήσης",
-    description: "Οι όροι λειτουργίας και χρήσης της πλατφόρμας Haunted.gr.",
-    url: "https://haunted.gr/terms",
-    images: [DEFAULT_OG_IMAGE],
+  {
+    title: "2. Disclaimer",
+    paragraphs: [
+      "The content of Haunted.gr is based on historical sources, folklore records, published books and newspapers, and testimonies of the past. We accept no responsibility for the accuracy or complete documentation of the information, since much of it concerns traditions, oral narratives and phenomena that cannot be proven.",
+      "Haunted.gr does not promote or encourage belief in metaphysical phenomena, nor the adoption of dangerous behaviour related to them. Visitors use the information entirely at their own risk.",
+    ],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Haunted.gr - Όροι Χρήσης",
-    description: "Οι όροι λειτουργίας και χρήσης της πλατφόρμας Haunted.gr.",
+  {
+    title: "3. Policy on Map Locations",
+    paragraphs: [
+      "The “Paranormal Map” of Greece is an artistic and folkloric depiction of areas associated with local traditions, legends, stories or testimonies of a metaphysical nature. It is not a visitor guide or a recommendation to travel to specific places.",
+      "Haunted.gr accepts no responsibility for any accident, trespass or problem that results from visiting locations shown on the map. The map is used at the user's sole risk.",
+    ],
+  },
+  {
+    title: "4. Content Submitted by Users (mobile app only)",
+    paragraphs: [
+      "Users will be able to send personal experiences or stories through the upcoming mobile app. Haunted.gr reserves the right to review, modify or reject any content judged to be:",
+    ],
+    bullets: ["Inaccurate", "Misleading", "Incompatible with the purposes of the platform"],
+    paragraphsAfterBullets: [
+      "Sending content amounts to granting a licence to use and publish it on Haunted.gr, without any financial or other claim by the sender.",
+    ],
+  },
+  {
+    title: "5. Restriction of Access",
+    paragraphs: ["Haunted.gr reserves the right to suspend, temporarily or permanently, the access of users who:"],
+    bullets: [
+      "Violate the terms of use",
+      "Misuse the services",
+      "Attempt to undermine the smooth operation of the platform",
+    ],
+  },
+  {
+    title: "6. Changes to the Terms",
+    paragraphs: [
+      "Haunted.gr reserves the right to modify any of the above terms without prior notice. We recommend reviewing this page regularly. Continued use of the website after changes to the terms implies acceptance of them.",
+    ],
+  },
+];
+
+const META = {
+  el: {
+    title: "Όροι Χρήσης",
+    description: "Διαβάστε τους όρους χρήσης και τις προϋποθέσεις του Haunted.gr.",
+  },
+  en: {
+    title: "Terms of Use",
+    description: "Read the terms of use and conditions of Haunted.gr.",
   },
 };
 
-export default function TermsPage() {
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getRequestLocale();
+  return pageMetadata({ path: "/terms", locale, ...META[locale] });
+}
+
+export default async function TermsPage() {
+  const locale = await getRequestLocale();
+  const sections = locale === "en" ? SECTIONS_EN : SECTIONS_EL;
+
   return (
     <Section className="container max-w-3xl space-y-12" customPaddings="py-12 lg:py-20">
       <header className="space-y-4 text-center">
-        <h1 className="text-4xl font-bold text-n-1">Όροι Χρήσης &amp; Προϋποθέσεις</h1>
+        <h1 className="text-4xl font-bold text-n-1">{locale === "en" ? "Terms of Use" : "Όροι Χρήσης & Προϋποθέσεις"}</h1>
         <p className="text-base text-n-3">
-          Πλαίσιο λειτουργίας, αποποίησης ευθύνης και προστασίας της κοινότητας Haunted.gr.
+          {locale === "en"
+            ? "How Haunted.gr operates, its disclaimer and the protection of its community."
+            : "Πλαίσιο λειτουργίας, αποποίησης ευθύνης και προστασίας της κοινότητας Haunted.gr."}
         </p>
       </header>
 

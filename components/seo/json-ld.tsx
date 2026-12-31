@@ -1,19 +1,12 @@
 import type { ArticleSource } from "@/components/article/article-sources";
 import type { Article } from "@/lib/content";
-import { getArticleDates } from "@/lib/seo";
+import type { Locale } from "@/lib/locale";
+import { SITE_URL, absoluteUrl, getArticleDates } from "@/lib/seo";
 
-const SITE_URL = "https://haunted.gr";
 const WEBSITE_ID = `${SITE_URL}/#website`;
 const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 
 type JsonValue = Record<string, unknown> | Record<string, unknown>[];
-
-function absolute(path: string) {
-  if (path.startsWith("http://") || path.startsWith("https://")) {
-    return path;
-  }
-  return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
-}
 
 /** Renders one JSON-LD block. `<` is escaped so text can never close the tag. */
 export function JsonLd({ data }: { data: JsonValue }) {
@@ -46,10 +39,11 @@ export function siteJsonLd(description: string) {
         "@type": "Organization",
         "@id": ORGANIZATION_ID,
         name: "haunted.gr",
+        alternateName: "Haunted Greece",
         url: SITE_URL,
-        logo: absolute("/haunted-logo.webp"),
+        logo: absoluteUrl("/haunted-logo.webp"),
         description,
-        publishingPrinciples: absolute("/about-us"),
+        publishingPrinciples: absoluteUrl("/about-us"),
         knowsAbout: [
           "Ελληνική λαογραφία",
           "Βρυκόλακες",
@@ -58,6 +52,10 @@ export function siteJsonLd(description: string) {
           "Καλικάντζαροι",
           "Εταιρεία Ψυχικών Ερευνών",
           "Άγγελος Τανάγρας",
+          "Greek folklore",
+          "Greek vampires (vrykolakas)",
+          "Greek Society for Psychical Research",
+          "Paranormal phenomena in Greece",
         ],
         sameAs: ["https://www.instagram.com/haunted.gr/"],
       },
@@ -67,15 +65,18 @@ export function siteJsonLd(description: string) {
 
 type Crumb = { name: string; path: string };
 
-function breadcrumbList(url: string, crumbs: Crumb[]) {
+function breadcrumbList(url: string, crumbs: Crumb[], locale: Locale) {
   return {
     "@type": "BreadcrumbList",
     "@id": `${url}#breadcrumb`,
-    itemListElement: [{ name: "Αρχική", path: "/" }, ...crumbs].map((crumb, index) => ({
+    itemListElement: [
+      { name: locale === "en" ? "Home" : "Αρχική", path: "/" },
+      ...crumbs,
+    ].map((crumb, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: crumb.name,
-      item: absolute(crumb.path),
+      item: absoluteUrl(crumb.path, locale),
     })),
   };
 }
@@ -88,18 +89,20 @@ type ListEntry = { name: string; path: string; image?: string };
  */
 export function collectionJsonLd({
   path,
+  locale,
   name,
   description,
   crumbs,
   items,
 }: {
   path: string;
+  locale: Locale;
   name: string;
   description?: string;
   crumbs: Crumb[];
   items: ListEntry[];
 }) {
-  const url = absolute(path);
+  const url = absoluteUrl(path, locale);
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -109,7 +112,7 @@ export function collectionJsonLd({
         url,
         name,
         description,
-        inLanguage: "el",
+        inLanguage: locale,
         isPartOf: { "@id": WEBSITE_ID },
         breadcrumb: { "@id": `${url}#breadcrumb` },
         mainEntity: {
@@ -118,13 +121,13 @@ export function collectionJsonLd({
           itemListElement: items.map((item, index) => ({
             "@type": "ListItem",
             position: index + 1,
-            url: absolute(item.path),
+            url: absoluteUrl(item.path, locale),
             name: item.name,
-            ...(item.image ? { image: absolute(item.image) } : {}),
+            ...(item.image ? { image: absoluteUrl(item.image) } : {}),
           })),
         },
       },
-      breadcrumbList(url, crumbs),
+      breadcrumbList(url, crumbs, locale),
     ],
   };
 }
@@ -132,16 +135,18 @@ export function collectionJsonLd({
 /** A page about one person. */
 export function profileJsonLd({
   path,
+  locale,
   title,
   description,
   person,
 }: {
   path: string;
+  locale: Locale;
   title: string;
   description: string;
   person: { name: string; alternateName: string[]; jobTitle: string };
 }) {
-  const url = absolute(path);
+  const url = absoluteUrl(path, locale);
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -151,15 +156,19 @@ export function profileJsonLd({
         url,
         name: title,
         description,
-        inLanguage: "el",
+        inLanguage: locale,
         isPartOf: { "@id": WEBSITE_ID },
         breadcrumb: { "@id": `${url}#breadcrumb` },
         mainEntity: { "@type": "Person", "@id": `${url}#person`, ...person },
       },
       breadcrumbList(url, [
-        { name: "Εταιρεία Ψυχικών Ερευνών", path: "/etaireia-psychikon-ereynon" },
+        {
+          name:
+            locale === "en" ? "Greek Society for Psychical Research" : "Εταιρεία Ψυχικών Ερευνών",
+          path: "/etaireia-psychikon-ereynon",
+        },
         { name: person.name, path },
-      ]),
+      ], locale),
     ],
   };
 }
@@ -204,16 +213,18 @@ export function articleJsonLd({
   subcategory,
   article,
   sources,
+  locale,
 }: {
   category: { slug: string; name: string };
   subcategory: { slug: string; name: string };
   article: Article;
   sources: ArticleSource[];
+  locale: Locale;
 }) {
   const collectionPath = `/${category.slug}/${subcategory.slug}`;
   const path = `${collectionPath}/${article.slug}`;
-  const url = absolute(path);
-  const dates = getArticleDates(category.slug, subcategory.slug, article.id);
+  const url = absoluteUrl(path, locale);
+  const dates = getArticleDates(category.slug, subcategory.slug, article.id, locale);
   const area = text(article.mainArea);
   const latitude = Number(article.lat ?? NaN);
   const longitude = Number(article.lng ?? NaN);
@@ -229,20 +240,22 @@ export function articleJsonLd({
         mainEntityOfPage: url,
         headline: article.title.trim(),
         description: article.seo?.metaDescription ?? article.excerpt,
-        image: article.image?.src ? absolute(article.image.src) : undefined,
-        inLanguage: "el",
+        image: article.image?.src ? absoluteUrl(article.image.src) : undefined,
+        inLanguage: locale,
         articleSection: subcategory.name,
+        translationOfWork:
+          locale === "en" ? { "@id": `${absoluteUrl(path)}#article` } : undefined,
         datePublished: dates.published,
         dateModified: dates.modified,
-        author: { "@type": "Organization", name: "haunted.gr", url: absolute("/about-us") },
+        author: { "@type": "Organization", name: "haunted.gr", url: absoluteUrl("/about-us") },
         publisher: {
           "@type": "Organization",
           "@id": ORGANIZATION_ID,
           name: "haunted.gr",
           url: SITE_URL,
-          logo: { "@type": "ImageObject", url: absolute("/haunted-logo.webp") },
+          logo: { "@type": "ImageObject", url: absoluteUrl("/haunted-logo.webp") },
         },
-        isPartOf: { "@id": `${absolute(collectionPath)}#page` },
+        isPartOf: { "@id": `${absoluteUrl(collectionPath, locale)}#page` },
         citation: citations.length ? citations : undefined,
         contentLocation: area
           ? {
@@ -259,7 +272,7 @@ export function articleJsonLd({
         { name: category.name, path: `/${category.slug}` },
         { name: subcategory.name, path: collectionPath },
         { name: article.title.trim(), path },
-      ]),
+      ], locale),
     ],
   };
 }

@@ -11,6 +11,7 @@ import {
   type LaografiaSubcategory,
 } from "./laografia";
 import { DEFAULT_LOCALE, type Locale } from "./content";
+import { translateCategoryLabel } from "./translations";
 
 const LATITUDE_BOUNDS = {
   min: 34.8,
@@ -186,11 +187,11 @@ export async function getEfimeridesMapData(locale: Locale = DEFAULT_LOCALE) {
   };
 
   efimeridesSubcategories.forEach((subcategory) =>
-    appendSubcategoryData(subcategory, "efimerides", "Εφημερίδες"),
+    appendSubcategoryData(subcategory, "efimerides", translateCategoryLabel("efimerides", "Εφημερίδες", locale)),
   );
 
   etaireiaSubcategories.forEach((subcategory) =>
-    appendSubcategoryData(subcategory, "etaireia-psychikon-ereynon", "Εταιρεία Ψυχικών Ερευνών"),
+    appendSubcategoryData(subcategory, "etaireia-psychikon-ereynon", translateCategoryLabel("etaireia-psychikon-ereynon", "Εταιρεία Ψυχικών Ερευνών", locale)),
   );
 
   return {
@@ -225,7 +226,7 @@ export async function getLaografiaMapData(locale: Locale = DEFAULT_LOCALE) {
         title: article.title,
         slug: article.slug,
         categoryKey: "laografia",
-        categoryLabel: "Παραδόσεις",
+        categoryLabel: locale === "en" ? "Folklore" : "Παραδόσεις",
         subcategorySlug: subcategory.subcategorySlug ?? subcategory.slug,
         subcategoryLabel: subcategory.subcategory,
         lat: lat!,

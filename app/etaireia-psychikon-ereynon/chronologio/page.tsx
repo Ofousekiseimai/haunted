@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 
+import { localizePath } from "@/lib/locale";
+import { getRequestLocale } from "@/lib/locale-server";
+
 export const metadata: Metadata = {
   title: "Χρονολόγιο Εταιρείας Ψυχικών Ερευνών",
   description:
@@ -14,6 +17,6 @@ export const metadata: Metadata = {
   },
 };
 
-export default function ChronologioPage() {
-  redirect("/chronologia/etaireia-psychikon-ereynon");
+export default async function ChronologioPage() {
+  redirect(localizePath("/chronologia/etaireia-psychikon-ereynon", await getRequestLocale()));
 }

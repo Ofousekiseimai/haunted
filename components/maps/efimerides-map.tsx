@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 
 import { MapExplorer } from "./map-explorer";
 import { MapField } from "./map-field";
+import { useLocale } from "@/components/ui/locale-link";
 import type { MapArticle, SubcategoryOption } from "@/lib/maps";
 
 type EfimeridesMapProps = {
@@ -45,6 +46,7 @@ function matchesLocation(article: MapArticle, selectedLocation: string) {
 }
 
 export function EfimeridesInteractiveMap({ articles, subcategories }: EfimeridesMapProps) {
+  const en = useLocale() === "en";
   const [selectedSubcategory, setSelectedSubcategory] = useState<string>("all");
   const [selectedLocation, setSelectedLocation] = useState<string>("all");
 
@@ -57,10 +59,10 @@ export function EfimeridesInteractiveMap({ articles, subcategories }: Efimerides
 
   const locationOptions = useMemo(() => {
     return [
-      { value: "all", label: "Όλες οι περιοχές" },
+      { value: "all", label: en ? "All locations" : "Όλες οι περιοχές" },
       ...getLocationOptions(filteredBySubcategory),
     ];
-  }, [filteredBySubcategory]);
+  }, [filteredBySubcategory, en]);
 
   const filteredArticles = useMemo(() => {
     return filteredBySubcategory.filter((article) => matchesLocation(article, selectedLocation));
@@ -72,19 +74,19 @@ export function EfimeridesInteractiveMap({ articles, subcategories }: Efimerides
     <MapExplorer
       totalCount={totalArticles}
       articles={filteredArticles}
-      unit="τεκμήρια"
+      unit={en ? "records" : "τεκμήρια"}
       filters={
         <div className="map-filters">
           <MapField
             id="ef-subcategory"
-            label="Θεματική ενότητα"
+            label={en ? "Subject" : "Θεματική ενότητα"}
             value={selectedSubcategory}
             onChange={(value) => {
               setSelectedSubcategory(value);
               setSelectedLocation("all");
             }}
             options={[
-              { value: "all", label: "Όλες οι κατηγορίες" },
+              { value: "all", label: en ? "All categories" : "Όλες οι κατηγορίες" },
               ...subcategories.map((subcategory) => ({
                 value: subcategory.value,
                 label: `${subcategory.label} (${subcategory.articleCount})`,
@@ -94,7 +96,7 @@ export function EfimeridesInteractiveMap({ articles, subcategories }: Efimerides
 
           <MapField
             id="ef-location"
-            label="Περιοχή"
+            label={en ? "Location" : "Περιοχή"}
             value={selectedLocation}
             onChange={setSelectedLocation}
             options={locationOptions}

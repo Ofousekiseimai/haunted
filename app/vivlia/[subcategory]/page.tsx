@@ -5,6 +5,7 @@ import { BookCard } from "@/components/books/book-card";
 import { Section } from "@/components/section";
 import { SectionHeader } from "@/components/section-header";
 import { getAllBookSubcategoryParams, getBooksSubcategory } from "@/lib/books";
+import { pageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/locale-server";
 
 type PageParams = {
@@ -31,29 +32,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const title = data.seo?.metaTitle ?? data.subcategory;
   const description =
     data.seo?.metaDescription ??
-    `Δες ${data.articles.length} βιβλία από την κατηγορία ${data.subcategory}.`;
-  const canonical = data.seo?.canonical ?? `/vivlia/${data.subcategorySlug ?? subcategory}`;
-  const keywords = data.seo?.keywords;
+    (locale === "en"
+      ? `${data.articles.length} books: ${data.subcategory}.`
+      : `Δες ${data.articles.length} βιβλία από την κατηγορία ${data.subcategory}.`);
 
-  return {
+  return pageMetadata({
+    path: `/vivlia/${data.subcategorySlug ?? subcategory}`,
+    locale,
     title,
     description,
-    keywords,
-    alternates: {
-      canonical,
-    },
-    openGraph: {
-      type: "website",
-      title,
-      description,
-      url: canonical,
-    },
-    twitter: {
-      card: "summary",
-      title,
-      description,
-    },
-  };
+    keywords: data.seo?.keywords,
+  });
 }
 
 export default async function BooksSubcategoryPage({ params }: PageProps) {
@@ -68,11 +57,13 @@ export default async function BooksSubcategoryPage({ params }: PageProps) {
   return (
     <Section className="container space-y-12" customPaddings="py-12 lg:py-20">
       <SectionHeader
-        eyebrow="Βιβλία"
+        eyebrow={locale === "en" ? "Books" : "Βιβλία"}
         title={data.subcategory}
         description={
           data.seo?.metaDescription ??
-          `Εξερεύνησε επιλεγμένα βιβλία για την ενότητα ${data.subcategory}.`
+          (locale === "en"
+            ? `Selected books: ${data.subcategory}.`
+            : `Εξερεύνησε επιλεγμένα βιβλία για την ενότητα ${data.subcategory}.`)
         }
       />
 

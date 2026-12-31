@@ -20,5 +20,5 @@ export async function RandomArticles({ currentArticleId }: RandomArticlesProps) 
     return null;
   }
 
-  return <MoreArticles heading={`Περισσότερα άρθρα`} articles={articles} />;
+  return <MoreArticles heading={locale === "en" ? "More records" : "Περισσότερα άρθρα"} articles={articles} />;
 }

@@ -1,34 +1,28 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 import { LaografiaMapShell } from "@/components/maps/laografia-map-shell";
+import { MapIndex } from "@/components/maps/map-index";
 import { getLaografiaMapData } from "@/lib/maps";
 import { getRequestLocale } from "@/lib/locale-server";
 
-const CANONICAL_URL = "https://haunted.gr/chartis-laografia";
-
-export const metadata: Metadata = {
-  title: "Λαογραφικός Χάρτης Ελλάδας",
-  description:
-    "Χαρτογράφηση παραδόσεων, αφηγήσεων και μαρτυριών για παράξενα φαινόμενα ανά την Ελλάδα.",
-  alternates: {
-    canonical: CANONICAL_URL,
-  },
-  openGraph: {
-    images: [DEFAULT_OG_IMAGE],
-    type: "website",
+const META = {
+  el: {
     title: "Λαογραφικός Χάρτης Ελλάδας",
     description:
-      "Πλοήγηση σε λαογραφικές καταγραφές με φίλτρα κατηγοριών και γεωγραφικών περιοχών.",
-    url: CANONICAL_URL,
+      "Διαδραστικός χάρτης της ελληνικής λαογραφίας: βρυκόλακες, νεράιδες, στοιχειά και άλλες παραδόσεις στον τόπο όπου καταγράφηκαν, με φίλτρα.",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Λαογραφικός Χάρτης Ελλάδας",
+  en: {
+    title: "Map of Greek folklore: vampires, nereids and spirits",
     description:
-      "Πλοήγηση σε λαογραφικές καταγραφές με φίλτρα κατηγοριών και γεωγραφικών περιοχών.",
+      "Interactive map of Greek folklore: vampires, nereids, haunting spirits and other legends placed where they were recorded, with filters by category and region.",
   },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getRequestLocale();
+  return pageMetadata({ path: "/chartis-laografia", locale, ...META[locale] });
+}
 
 type PageProps = {
   searchParams: Promise<{
@@ -53,13 +47,16 @@ export default async function LaografiaMapPage({ searchParams }: PageProps) {
           <div>
             <div className="shead__kicker">
               <span className="mark" aria-hidden="true" />
-              <span className="mono">Παραδόσεις</span>
+              <span className="mono">{locale === "en" ? "Folklore" : "Παραδόσεις"}</span>
             </div>
-            <h1 className="shead__title">Λαογραφικός Χάρτης</h1>
+            <h1 className="shead__title">
+              {locale === "en" ? "Folklore Map of Greece" : "Λαογραφικός Χάρτης"}
+            </h1>
           </div>
           <p className="shead__desc">
-            Παραδόσεις, αφηγήσεις και μαρτυρίες, χαρτογραφημένες ανά περιφέρεια
-            και οικισμό.
+            {locale === "en"
+              ? "Legends, tales and testimonies, mapped by region and settlement."
+              : "Παραδόσεις, αφηγήσεις και μαρτυρίες, χαρτογραφημένες ανά περιφέρεια και οικισμό."}
           </p>
         </div>
       </div>
@@ -69,6 +66,8 @@ export default async function LaografiaMapPage({ searchParams }: PageProps) {
         subcategories={subcategories}
         initialSubcategory={initialSubcategory}
       />
+
+      <MapIndex articles={articles} locale={locale} />
     </>
   );
 }

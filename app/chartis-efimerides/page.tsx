@@ -1,34 +1,28 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 import { EfimeridesMapShell } from "@/components/maps/efimerides-map-shell";
+import { MapIndex } from "@/components/maps/map-index";
 import { getEfimeridesMapData } from "@/lib/maps";
 import { getRequestLocale } from "@/lib/locale-server";
 
-const CANONICAL_URL = "https://haunted.gr/chartis-efimerides";
-
-export const metadata: Metadata = {
-  title: "Διαδραστικός Χάρτης Εφημερίδων",
-  description:
-    "Περιηγηθείτε σε αρχειακά δημοσιεύματα από τον ελληνικό Τύπο με γεωγραφικά φίλτρα και θεματικές ενότητες.",
-  alternates: {
-    canonical: CANONICAL_URL,
-  },
-  openGraph: {
-    images: [DEFAULT_OG_IMAGE],
-    type: "website",
+const META = {
+  el: {
     title: "Διαδραστικός Χάρτης Εφημερίδων",
     description:
-      "Γεωγραφική χαρτογράφηση δημοσιευμάτων για μεταφυσικά φαινόμενα, εγκλήματα και τελετές από τον ελληνικό Τύπο.",
-    url: CANONICAL_URL,
+      "Περιηγηθείτε σε αρχειακά δημοσιεύματα από τον ελληνικό Τύπο με γεωγραφικά φίλτρα και θεματικές ενότητες.",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Διαδραστικός Χάρτης Εφημερίδων",
+  en: {
+    title: "Map of paranormal phenomena and haunted places in Greece",
     description:
-      "Γεωγραφική χαρτογράφηση δημοσιευμάτων για μεταφυσικά φαινόμενα, εγκλήματα και τελετές από τον ελληνικό Τύπο.",
+      "Interactive map of haunted houses, poltergeists, witches and mediums across Greece, built from old newspaper reports, with filters by subject and location.",
   },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getRequestLocale();
+  return pageMetadata({ path: "/chartis-efimerides", locale, ...META[locale] });
+}
 
 export default async function EfimeridesMapPage() {
   const locale = await getRequestLocale();
@@ -41,18 +35,23 @@ export default async function EfimeridesMapPage() {
           <div>
             <div className="shead__kicker">
               <span className="mark" aria-hidden="true" />
-              <span className="mono">Εφημερίδες</span>
+              <span className="mono">{locale === "en" ? "Newspapers" : "Εφημερίδες"}</span>
             </div>
-            <h1 className="shead__title">Χάρτης Συμβάντων</h1>
+            <h1 className="shead__title">
+              {locale === "en" ? "Map of Paranormal Greece" : "Χάρτης Συμβάντων"}
+            </h1>
           </div>
           <p className="shead__desc">
-            Δημοσιεύματα του ελληνικού Τύπου, τοποθετημένα εκεί όπου καταγράφηκαν.
-            Φιλτράρετε ανά θεματική ενότητα και περιοχή.
+            {locale === "en"
+              ? "Reports from the Greek press, placed where they happened. Filter by subject and location."
+              : "Δημοσιεύματα του ελληνικού Τύπου, τοποθετημένα εκεί όπου καταγράφηκαν. Φιλτράρετε ανά θεματική ενότητα και περιοχή."}
           </p>
         </div>
       </div>
 
       <EfimeridesMapShell articles={articles} subcategories={subcategories} />
+
+      <MapIndex articles={articles} locale={locale} />
     </>
   );
 }

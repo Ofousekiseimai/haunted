@@ -162,6 +162,11 @@ async function _getSubcategoryData(
   subcategorySlug: string,
   locale: Locale = DEFAULT_LOCALE,
 ): Promise<SubcategoryData | null> {
+  // "vrikolakes.en" is a file name, not an address: it served a copy of the page.
+  if (subcategorySlug.includes(".")) {
+    return null;
+  }
+
   const localeSuffix = locale === "el" ? "" : `.${locale}`;
   const baseDir = path.join(DATA_ROOT, categoryKey);
 
@@ -198,11 +203,24 @@ async function _getSubcategoryData(
   const canonicalBasePath = `/${categoryKey}/${sanitizedSubcategorySlug}`;
   const fallbackKeywords = data.seo?.keywords;
 
-  const articles = Array.isArray(data.articles)
-    ? await batchedMap(data.articles, async (article, index) => {
+  // A translation lives at the address of its original (/en/… + the same slug),
+  // so the slug comes from the Greek record. A record that was taken out of the
+  // Greek file is out of the English one too.
+  const original =
+    locale === "el"
+      ? null
+      : await readJsonFile<SubcategoryData>(path.join(baseDir, `${subcategorySlug}.json`));
+  const records = (Array.isArray(data.articles) ? data.articles : []).flatMap((article) => {
+    if (!original) return [{ article, source: article }];
+    const source = original.articles.find((entry) => String(entry.id) === String(article.id));
+    return source ? [{ article, source }] : [];
+  });
+
+  const articles = records.length
+    ? await batchedMap(records, async ({ article, source }, index) => {
         const slug = ensureSlug(
-          typeof article.slug === "string" ? article.slug : undefined,
-          `${article.title ?? "article"}-${article.id ?? index + 1}`,
+          typeof source.slug === "string" ? source.slug : undefined,
+          `${source.title ?? "article"}-${source.id ?? index + 1}`,
         );
 
         const image = await normalizeArticleImage(article.image);
@@ -286,7 +304,7 @@ export async function getArticleFromCategory(
 export async function getAllSubcategories(categoryKey: string, locale: Locale = "el") {
   try {
     const dir = path.join(DATA_ROOT, categoryKey);
-    const files = (await fs.readdir(dir)).filter((file) => file.endsWith(".json"));
+    const files = (await fs.readdir(dir)).filter((file) => file.endsWith(".json") && file !== "index.json");
 
     // Group by base slug so we can pick the locale-specific file when available.
     const grouped = new Map<string, { base?: string; locales: Record<string, string> }>();
@@ -329,7 +347,7 @@ export async function getAllSubcategories(categoryKey: string, locale: Locale = 
 
     const entries = await Promise.all(
       selectedFiles.map(async (file) => {
-        const fileSlug = file.replace(/\.json$/, "");
+        const fileSlug = file.replace(/(\.[a-z]{2})?\.json$/, "");
         const entry = await getSubcategoryData(categoryKey, fileSlug, locale);
         return {
           entry,
@@ -377,7 +395,7 @@ export function cleanMetaTitle(title: string | undefined): string | undefined {
   let stripped = title.replace(/(\s*\|\s*haunted\.gr\s*)+$/i, "").trim();
   // "… | Βρυκόλακες" repeats the collection; drop it when it pushes the title
   // past what a result page shows.
-  if (stripped.length > 50 && stripped.includes("|")) {
+  while (stripped.length > 50 && stripped.includes("|")) {
     stripped = stripped.slice(0, stripped.lastIndexOf("|")).trim();
   }
   if (!stripped) {
@@ -478,4 +496,14 @@ function applyArticleSeoDefaults(
     ...article,
     seo: normalizedSeo,
   };
+}
+
+/** Whether a record has an English version, and so an /en address. */
+export async function isTranslated(
+  categoryKey: string,
+  subcategorySlug: string,
+  id: string | number,
+) {
+  const english = await getSubcategoryData(categoryKey, subcategorySlug, "en");
+  return Boolean(english?.articles.some((article) => String(article.id) === String(id)));
 }

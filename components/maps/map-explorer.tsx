@@ -3,6 +3,7 @@
 import { useState, type ReactNode } from "react";
 
 import { GreeceMap } from "./greece-map";
+import { useLocale } from "@/components/ui/locale-link";
 import type { MapArticle } from "@/lib/maps";
 
 type MapExplorerProps = {
@@ -10,7 +11,7 @@ type MapExplorerProps = {
   articles: MapArticle[];
   totalCount: number;
   /** Plural noun for the counter, e.g. "τεκμήρια" / "καταγραφές". */
-  unit?: string;
+  unit: string;
 };
 
 function year(article: MapArticle) {
@@ -27,7 +28,8 @@ function year(article: MapArticle) {
  * into something you can actually search: the list is the same filtered set,
  * and picking a row flies the plate to it.
  */
-export function MapExplorer({ filters, articles, totalCount, unit = "τεκμήρια" }: MapExplorerProps) {
+export function MapExplorer({ filters, articles, totalCount, unit }: MapExplorerProps) {
+  const en = useLocale() === "en";
   const [focused, setFocused] = useState<MapArticle | null>(null);
 
   return (
@@ -45,7 +47,7 @@ export function MapExplorer({ filters, articles, totalCount, unit = "τεκμή�
 
         <div className="map-panel__list">
           {articles.length === 0 && (
-            <p className="map-panel__empty mono">Κανένα τεκμήριο για αυτά τα φίλτρα</p>
+            <p className="map-panel__empty mono">{en ? "No records match these filters" : "Κανένα τεκμήριο για αυτά τα φίλτρα"}</p>
           )}
           {articles.map((article) => (
             <button

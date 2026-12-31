@@ -25,5 +25,5 @@ export async function RelatedArticles({
     return null;
   }
 
-  return <MoreArticles heading={`Περισσότερα από την ίδια ενότητα`} articles={articles} />;
+  return <MoreArticles heading={locale === "en" ? "More from this collection" : "Περισσότερα από την ίδια ενότητα"} articles={articles} />;
 }

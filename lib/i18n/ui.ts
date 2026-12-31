@@ -12,19 +12,19 @@ function pick(copy: LocaleString, locale: Locale) {
 export function getHomeCopy(locale: Locale) {
   return {
     heroTagline: pick(
-      { el: "Αρχείο Λαογραφίας και Ειδήσεων του Παραφυσικού", en: "Laographic  & Paranormal News Archive" },
+      { el: "Αρχείο Λαογραφίας και Ειδήσεων του Παραφυσικού", en: "Archive of Greek Folklore and the Paranormal" },
       locale,
     ),
     sections: {
       laografia: {
         heading: pick(
-          { el: "Παραδόσεις & Λαογραφία", en: "Folklore & Tradition" },
+          { el: "Παραδόσεις & Λαογραφία", en: "Greek Folklore" },
           locale,
         ),
         description: pick(
           {
             el: "Συλλογές για στοιχειά, νεράιδες, βρυκόλακες και πλάσματα της ελληνικής παράδοσης.",
-            en: "Collections about spirits, fairies, vampires, and creatures from Greek folklore.",
+            en: "Vampires, nereids, haunting spirits and the other creatures of Greek folklore.",
           },
           locale,
         ),
@@ -209,7 +209,7 @@ export function getFooterCopy(locale: Locale) {
     ),
     maps: pick({ el: "Χάρτες", en: "Maps" }, locale),
     folkloreMap: pick({ el: "Χάρτης Λαογραφίας", en: "Folklore Map" }, locale),
-    articlesMap: pick({ el: "Χάρτης Εφημερίδων", en: "Articles Map" }, locale),
+    articlesMap: pick({ el: "Χάρτης Εφημερίδων", en: "Newspaper Map" }, locale),
     terms: pick({ el: "Όροι Χρήσης", en: "Terms of Use" }, locale),
     privacy: pick({ el: "Πολιτική Απορρήτου", en: "Privacy Policy" }, locale),
     about: pick({ el: "Σχετικά", en: "About Us" }, locale),

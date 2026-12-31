@@ -8,7 +8,7 @@
       "id": "703",
       "slug": "oi-lafrostoixeiotoi-kai-ta-stoixeia-tis-rodou",
       "title": "The Lafrostoixeiotoi and the Stoixeia of Rhodes",
-      "author": "Χριστόδουλος Παπαχριστοδούλου",
+      "author": "Christodoulos Papachristodoulou",
       "date": "1963-01-01",
       "excerpt": "A record from Rhodes about the stoixeia known as 'Anarathes' that dwell in ruins, trees, and rivers, and the 'lafrostoixeiotoi' — people who claim to have seen them.",
       "mainArea": "Rhodes",
@@ -35,10 +35,10 @@
       "sources": [
         {
           "type": "article",
-          "name": "Χριστόδουλος Παπαχριστοδούλου",
-          "title": "Λαογραφικά Σύμμεικτα Ρόδου",
-          "journal": "Λαογραφία Δελτίον της Ελληνικής Λαογραφικής Εταιρίας",
-          "volume": "Τόμος ΚΑ",
+          "name": "Christodoulos Papachristodoulou",
+          "title": "Folklore Miscellany of Rhodes",
+          "journal": "Laografia, Bulletin of the Hellenic Folklore Society",
+          "volume": "Vol. 21",
           "year": "1963",
           "pages": "214"
         }
@@ -284,7 +284,7 @@
         },
         {
           "type": "text",
-          "value": "Category — Victims of Injustice (Adikoχaménoi)"
+          "value": "Category — Victims of Injustice (Adikochaménoi)"
         },
         {
           "type": "text",
@@ -1068,7 +1068,7 @@
     {
       "id": "92",
       "slug": "stoicheioma-athina-1895",
-      "title": "1895 — Haunted House in Athens (Newspaper Estia)",
+      "title": "Haunted house in Athens: the newspaper Estia, 1895",
       "author": "",
       "date": "1895",
       "excerpt": "A report on a haunted house in Athens: nocturnal noises and a voice presaging death, published in the newspaper 'Estia' on 19 June 1895.",
@@ -1115,7 +1115,7 @@
         "Greece"
       ],
       "seo": {
-        "metaTitle": "1895 — Haunted House in Athens | Newspaper Estia | Stoicheia",
+        "metaTitle": "Haunted house in Athens: the newspaper Estia, 1895 | haunted.gr",
         "metaDescription": "Newspaper 'Estia', 19 June 1895: report of a haunted house in Athens with nocturnal noises and a farewell voice presaging a death. A rare press document on Greek folk belief.",
         "keywords": [
           "haunted house Athens 1895",
@@ -1377,7 +1377,7 @@
         "Feneos"
       ],
       "image": {
-        "src": "/images/laografia/machi-stoicheion.webp",
+        "src": "/images/laografia/stoicheia-mahi.webp",
         "alt": ""
       },
       "content": [
@@ -1678,7 +1678,7 @@
         "Samos"
       ],
       "image": {
-        "src": "/images/laografia/samos-stoicheio.webp",
+        "src": "/images/laografia/kakes petres.webp",
         "alt": ""
       },
       "content": [
@@ -1691,7 +1691,15 @@
           "value": "Then, from another bush, a strange creature emerged — bright crimson and resembling a pig. The man fled at a run, but the creature began to pursue him. He could hear its heavy footsteps behind him as he ran, and the wretched man was saved only by ducking into a small chapel that he found in his path."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Epameinondas Stamatiadis",
+          "title": "Samiaka – The Folklore of Samos, vol. E",
+          "year": "1966",
+          "pages": "329"
+        }
+      ],
       "tags": [
         "Samos",
         "stoicheia",
@@ -1762,7 +1770,7 @@
         "Samos"
       ],
       "image": {
-        "src": "/images/laografia/samos-stoicheio.webp",
+        "src": "/images/laografia/kazani-xrisafi.webp",
         "alt": ""
       },
       "content": [
@@ -1771,7 +1779,15 @@
           "value": "At the place called 'Agios Panteleimonas', near the village of Kastana, some believe that three stoicheia guard a great cauldron filled with gold."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Epameinondas Stamatiadis",
+          "title": "Samiaka – The Folklore of Samos, vol. E",
+          "year": "1966",
+          "pages": "329"
+        }
+      ],
       "tags": [
         "Samos",
         "stoicheia",
@@ -1842,7 +1858,7 @@
         "Samos"
       ],
       "image": {
-        "src": "/images/laografia/samos-stoicheio.webp",
+        "src": "/images/laografia/stoixeio-mouria.webp",
         "alt": ""
       },
       "content": [
@@ -1851,7 +1867,15 @@
           "value": "In Vathy there is a mulberry tree from which a man fell and broke his leg, a woman fell and died, and a little girl fell and suffered a serious fracture. For this reason, many consider it to be the dwelling of a malevolent stoicheio."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Epameinondas Stamatiadis",
+          "title": "Samiaka – The Folklore of Samos, vol. E",
+          "year": "1966",
+          "pages": "329"
+        }
+      ],
       "tags": [
         "Samos",
         "stoicheia",
@@ -2033,7 +2057,15 @@
           "value": "But if one forgets and mounts without the phrase, the creature may suddenly place a pentagram on their head — and from that moment they cannot easily escape; they are carried wherever it wills, as if cursed."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "281"
+        }
+      ],
       "tags": [
         "Crete",
         "stoicheia",
@@ -2121,7 +2153,15 @@
           "value": "And into the trunk, at the moment of cutting, they wedge a stone to stop the soul of the tree from rushing out violently — for otherwise it would harm them and split them in two at the waist, bringing severe back pains."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "131"
+        }
+      ],
       "tags": [
         "Kozani",
         "stoicheia",
@@ -2209,7 +2249,15 @@
           "value": "His father, Papagiannis, immediately had the walnut tree cut down so that the stoicheio would not suffocate his son — and the boy recovered."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "131-132"
+        }
+      ],
       "tags": [
         "Trikala",
         "stoicheia",
@@ -2310,7 +2358,15 @@
           "value": "When something falls and cannot be found, it is taken by the house spirit, which keeps it and gives back its value many times over in another form. But when complaints are made, the spirit grows angry — and if they do not leave the house, misfortunes follow."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "188"
+        }
+      ],
       "tags": [
         "Zakynthos",
         "stoicheia",
@@ -2402,7 +2458,15 @@
           "value": "Everyone sleeping in the house ran to see what had happened to him, and he told them — but the stoicheio had vanished."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "159"
+        }
+      ],
       "tags": [
         "Samos",
         "stoicheia",
@@ -2486,7 +2550,15 @@
           "value": "And in the well called 'Karavas', the stoicheio takes the form of a cat that sits weaving."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "191"
+        }
+      ],
       "tags": [
         "Naxos",
         "stoicheia",
@@ -2583,7 +2655,15 @@
           "value": "That night she saw him in a dream. She woke at dawn, left for town, and never returned to the village out of fear."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "191"
+        }
+      ],
       "tags": [
         "Zakynthos",
         "stoicheia",
@@ -2679,7 +2759,15 @@
           "value": "We set off, I by the threshing floors and he by Kalimpaki. Before he had got far, I hear — bang! “Aha,” I say to myself, “Tasis has got what was coming to him.” I run out ahead. “Hey, Tasis,” I shout to him, “what happened to you?” I see him gasping for breath. Thump! — he collapsed on the ground. “Come, tell me what is the matter with you?” I say to him. “Leave me be, Gerogiannis,” he says to me, “everything Nikolos told me has come upon me. As I was going along I came down to the little stream, right down at Kalimpaki, at the ford. I look, and I see a great basket in front of the ford. As you know, above and below there is thick scrub — it blocked my road. I turn back in a headlong scramble. Backwards, forwards! What was I to do? To read the exorcisms — I did not know them; the Lord’s Prayer backwards — I did not know it. I thought of the late old Thodora, old Sardelis’s mother, who used to say: ‘My child, you walk about at night. If anything comes upon you, load your gun backwards, with your left hand, and fire it, and you kill the stoicheio.’ Ah, I say. Steady, heart, stay where you are! I turn my hands behind me, empty my pistol, load it with my left hand, I stand — I let fly at it once; and I see it go vroom, vroom, vroom, rolling off downhill to the devil. Aha! I did for it, and here I got my breath back. Do you see the wretched thing lying down there since the old days?”"
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "194 - 195"
+        }
+      ],
       "tags": [
         "Oichalia",
         "Messenia",
@@ -2770,7 +2858,15 @@
           "value": "But she harms no one."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "195"
+        }
+      ],
       "tags": [
         "Eleusis",
         "Attica",
@@ -2857,7 +2953,15 @@
           "value": "There, drums are often heard — and the shepherds who hear them say: 'The Rematianoi are having a wedding again.'"
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "196"
+        }
+      ],
       "tags": [
         "Agrinio",
         "Aetolia-Acarnania",
@@ -2948,7 +3052,15 @@
           "value": "And now the bridge tilts first to the right, then to the left — and every stranger who crosses it is overcome by weeping, for before they cross, some sudden misfortune always finds them."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": "197"
+        }
+      ],
       "tags": [
         "Tyrnavos",
         "Thessaly",
@@ -3040,7 +3152,15 @@
           "value": "During the battle, however, the hidden man once accidentally struck his own allies. They then called out the signal: 'Kommos in your hands!' — and the man understood his mistake and did not strike his allies again."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": " 201"
+        }
+      ],
       "tags": [
         "Lampeia",
         "Elis",
@@ -3122,7 +3242,15 @@
           "value": "Every midday at Zagora a bell rings that cannot be seen — and ghosts gather there."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": " 214"
+        }
+      ],
       "tags": [
         "Andros",
         "stoicheia",
@@ -3206,7 +3334,15 @@
           "value": "At midday — and especially at the height of summer — the 'Mesimeriates' appear there: certain phantoms named after the hour at which they emerge."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": " 214"
+        }
+      ],
       "tags": [
         "Milos",
         "stoicheia",
@@ -3302,7 +3438,15 @@
           "value": "When it had gone on, he too came down to go to his house. As he was passing through a vaulted passage, he reached out and touched a man; he gropes here, he gropes there — he had lost him. Well, he got home with barely a breath of life in him. He had had his fill of it."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
+          "year": "1904",
+          "pages": " 218"
+        }
+      ],
       "tags": [
         "Symi",
         "Dodecanese",
@@ -3366,13 +3510,13 @@
       "author": "",
       "date": "",
       "excerpt": "An account from Phocis of a marsh-dwelling spirit that terrified local villagers with its wailing — believed to have appeared when the swamp was being drained. It was never heard again after drainage was complete.",
-      "mainArea": "Phocis",
+      "mainArea": "Fokida",
       "subLocation": "Agoriani",
       "lat": 38.6125,
       "lng": 22.2014,
       "locationTags": [
         "Agoriani",
-        "Phocis"
+        "Fokida"
       ],
       "image": {
         "src": "/images/laografia/to-therio-tis-agorianis-i-to-stoicheio-tou-valtou.webp",
@@ -3400,10 +3544,17 @@
           "value": "In the end, the drainage proceeded — and after the waters were channelled away, the stoicheio was never heard again."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Nikolaos G. Politis",
+          "title": "Laografia, Bulletin of the Hellenic Folklore Society",
+          "pages": "402-403"
+        }
+      ],
       "tags": [
         "Agoriani",
-        "Phocis",
+        "Fokida",
         "stoicheia",
         "Greek folklore",
         "Greece"
@@ -3486,10 +3637,17 @@
           "value": "This account of the destructive illness of animals was recorded at the dictation of the shepherd Spyros Tsamadias, aged 25, from Artotini, Doris."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Dim. Loukopoulos",
+          "title": "Aetolian Folklore Miscellany – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": ""
+        }
+      ],
       "tags": [
         "Artotina",
-        "Phocis",
+        "Fokida",
         "stoicheia",
         "Greek folklore",
         "Greece"
@@ -3572,7 +3730,14 @@
           "value": "They fought for a long time, and in the end the stoicheio of Ampliani won. After that, it went and preyed upon the people of Neochori. For this reason the Neochoriotai rose up and fled, and built the new village of Neochori."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Dim. Loukopoulos",
+          "title": "Aetolian Folklore Miscellany – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "443"
+        }
+      ],
       "tags": [
         "Ampliani",
         "Evrytania",
@@ -3654,7 +3819,14 @@
           "value": "Once the stoicheio of Avoriani fought with the stoicheio of Arachova (in Nafpaktia) at the Fragkopoulos spring, and in the end the stoicheio of Avoriani won. In the battle, every tree was uprooted — and they remain uprooted to this day."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Dim. Loukopoulos",
+          "title": "Aetolian Folklore Miscellany – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "444"
+        }
+      ],
       "tags": [
         "Avoriani",
         "Aetolia-Acarnania",
@@ -3719,13 +3891,13 @@
       "author": "",
       "date": "",
       "excerpt": "A tradition from Paliokátouno (modern Krokylio): the village's stoicheio battles the stoicheio of Pentagiou on the mountain ridges above.",
-      "mainArea": "Phocis",
+      "mainArea": "Fokida",
       "subLocation": "Krokylio",
       "lat": 38.4994,
       "lng": 22.1333,
       "locationTags": [
         "Krokylio",
-        "Phocis"
+        "Fokida"
       ],
       "image": {
         "src": "/images/laografia/polemos-stoicheion-sto-krokylio.webp",
@@ -3741,10 +3913,17 @@
           "value": "The tradition was recorded by notary Georgios Papazachariou from Paliokátouno."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Dim. Loukopoulos",
+          "title": "Aetolian Folklore Miscellany – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "444"
+        }
+      ],
       "tags": [
         "Krokylio",
-        "Phocis",
+        "Fokida",
         "stoicheia",
         "Greek folklore",
         "Greece"
@@ -3806,13 +3985,13 @@
       "author": "",
       "date": "",
       "excerpt": "A tradition from Kriatsi, Phocis: the village's stoicheio battles the stoicheio of Voitsa (modern Elatovrysi, Aetolia-Acarnania).",
-      "mainArea": "Phocis",
+      "mainArea": "Fokida",
       "subLocation": "Kriatsi",
       "lat": 38.4736,
       "lng": 22.1,
       "locationTags": [
         "Kriatsi",
-        "Phocis"
+        "Fokida"
       ],
       "image": {
         "src": "/images/laografia/polemos-stoicheion-sto-kriatsi.webp",
@@ -3828,10 +4007,17 @@
           "value": "The tradition was recorded from many inhabitants of Kriatsi."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Dim. Loukopoulos",
+          "title": "Aetolian Folklore Miscellany – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "444"
+        }
+      ],
       "tags": [
         "Kriatsi",
-        "Phocis",
+        "Fokida",
         "stoicheia",
         "Greek folklore",
         "Greece"
@@ -3914,7 +4100,14 @@
           "value": "The tradition was recorded from Antonios Liogios, aged 65, from Kastania."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Dim. Loukopoulos",
+          "title": "Aetolian Folklore Miscellany – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "445"
+        }
+      ],
       "tags": [
         "Kastania",
         "Aetolia-Acarnania",
@@ -4000,7 +4193,14 @@
           "value": "The tradition was recorded from Antonios Liogios, aged 65, from Kastania."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Dim. Loukopoulos",
+          "title": "Aetolian Folklore Miscellany – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "445"
+        }
+      ],
       "tags": [
         "Ahladokastro",
         "Aetolia-Acarnania",
@@ -4086,7 +4286,14 @@
           "value": "Sometimes the stoicheio of Sinista would go down to the river and fight with the stoicheio of Klepa — and sometimes one would win, sometimes the other."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Dim. Loukopoulos",
+          "title": "Aetolian Folklore Miscellany – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "445-446"
+        }
+      ],
       "tags": [
         "Perdikóvrysi",
         "Aetolia-Acarnania",
@@ -4172,7 +4379,14 @@
           "value": "In earlier times it emerged more often. Dogs chased it and barked at it — but no human can see it. This thing is called an Iskios."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Dim. Loukopoulos",
+          "title": "Aetolian Folklore Miscellany – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "446"
+        }
+      ],
       "tags": [
         "Perdikóvrysi",
         "Aetolia-Acarnania",
@@ -4254,7 +4468,14 @@
           "value": "Tasios Mantas was riding his donkey across the plain of the Tsakonika. Ahead of him he saw ten black donkeys with black-clad riders. Terror drained the blood from his face. To escape, he struck his donkey and turned it back — and from that day on he no longer goes out at night."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "K. I. Mantzouranis",
+          "title": "Traditions of Kynouria (from Vourvoura) – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "471"
+        }
+      ],
       "tags": [
         "Vourvoura",
         "Arcadia",
@@ -4352,7 +4573,14 @@
           "value": "The village stoicheia were seen by the elders, and many had spoken with them."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "K. I. Mantzouranis",
+          "title": "Traditions of Kynouria (from Vourvoura) – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "466"
+        }
+      ],
       "tags": [
         "Vourvoura",
         "Arcadia",
@@ -4462,7 +4690,14 @@
           "value": "The stoicheio replied that the wound had healed completely — but what he had said to it had not passed, and never would."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "K. I. Mantzouranis",
+          "title": "Traditions of Kynouria (from Vourvoura) – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
+          "pages": "466"
+        }
+      ],
       "tags": [
         "Vourvoura",
         "Arcadia",
@@ -4601,7 +4836,14 @@
           "value": "And he escaped from the stoicheio, and it paid him most generously."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "I. P. Stamatoulis",
+          "title": "Miscellany – Laografia, Bulletin of the Hellenic Folklore Society, vol. 3",
+          "pages": "670-671"
+        }
+      ],
       "tags": [
         "Trikala",
         "Corinthia",
@@ -4687,7 +4929,15 @@
           "value": "The Kaoukaki hides by day and emerges at night to harass people who are sitting outside. No one dares to pass through that area after sunset."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Anastasios Vrontis",
+          "title": "Rodiaka",
+          "year": "1939",
+          "pages": "55"
+        }
+      ],
       "tags": [
         "Rhodes",
         "Dodecanese",
@@ -4774,7 +5024,15 @@
           "value": "And to this day the people of Siana refuse to pass there at night, for fear that the Charamallas will consume them."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Anastasios Vrontis",
+          "title": "Rodiaka",
+          "year": "1939",
+          "pages": "55"
+        }
+      ],
       "tags": [
         "Siana",
         "Rhodes",
@@ -4863,7 +5121,15 @@
           "value": "Within three days he was dead. From the roots the oak grew back and became a great tree again — and no one dares cut it."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Anastasios Vrontis",
+          "title": "Rodiaka",
+          "year": "1939",
+          "pages": "55"
+        }
+      ],
       "tags": [
         "Archangelos",
         "Rhodes",
@@ -4948,7 +5214,15 @@
           "value": "In our grandparents' time, mainly at night near springs, wells, roads, and other places, many stoicheia (phantoms) roamed and were seen by people. Those who saw them fell ill from the visions — wasting away for nothing, spending money in vain on cures. Many died that way, and others were left paralyzed."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Giorgos Th. Tsompanliotis",
+          "title": "Folklore of Kyani, Evros – Archive of the Thracian Folklore and Language Treasury, vol. 39",
+          "year": "1976",
+          "pages": "250"
+        }
+      ],
       "tags": [
         "Kyani",
         "Evros",
@@ -5043,7 +5317,15 @@
           "value": "In daylight it is futile to dig, because the treasure disappears."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "P. Doulos",
+          "title": "Thrakika, vol. 41",
+          "year": "1967",
+          "pages": "118"
+        }
+      ],
       "tags": [
         "Praggion",
         "Didymoteicho",
@@ -5128,7 +5410,15 @@
           "value": "A house, they say, is 'stoicheio'd' during its founding when a rooster is slaughtered so that its blood runs into the foundations. Many times treasure has also been found inside houses or in various other places, discovered through dreams."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Chrysi Christidou",
+          "title": "Thrakika, vol. 42: Folklore of the Towns and Villages of Didymoteicho and Soufli",
+          "year": "1968",
+          "pages": "249"
+        }
+      ],
       "tags": [
         "Lagos",
         "Evros",

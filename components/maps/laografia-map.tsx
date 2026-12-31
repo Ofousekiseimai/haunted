@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 
 import { MapExplorer } from "./map-explorer";
 import { MapField } from "./map-field";
+import { useLocale } from "@/components/ui/locale-link";
 import type { MapArticle, SubcategoryOption } from "@/lib/maps";
 
 type LaografiaMapProps = {
@@ -59,6 +60,7 @@ export function LaografiaInteractiveMap({
   subcategories,
   initialSubcategory,
 }: LaografiaMapProps) {
+  const en = useLocale() === "en";
   const [selectedSubcategory, setSelectedSubcategory] = useState<string>(
     initialSubcategory ?? "all",
   );
@@ -74,10 +76,10 @@ export function LaografiaInteractiveMap({
 
   const mainAreaOptions = useMemo(() => {
     return [
-      { value: "all", label: "Όλες οι περιφέρειες" },
+      { value: "all", label: en ? "All regions" : "Όλες οι περιφέρειες" },
       ...getMainAreaOptions(filteredBySubcategory),
     ];
-  }, [filteredBySubcategory]);
+  }, [filteredBySubcategory, en]);
 
   const resolvedMainArea = useMemo(() => {
     return mainAreaOptions.some((option) => option.value === selectedMainAreaRaw)
@@ -94,10 +96,10 @@ export function LaografiaInteractiveMap({
 
   const subLocationOptions = useMemo(() => {
     return [
-      { value: "all", label: "Όλοι οι οικισμοί" },
+      { value: "all", label: en ? "All settlements" : "Όλοι οι οικισμοί" },
       ...getSubLocationOptions(filteredByMainArea),
     ];
-  }, [filteredByMainArea]);
+  }, [filteredByMainArea, en]);
 
   const resolvedSubLocation = useMemo(() => {
     return subLocationOptions.some((option) => option.value === selectedSubLocationRaw)
@@ -115,12 +117,12 @@ export function LaografiaInteractiveMap({
     <MapExplorer
       totalCount={totalArticles}
       articles={filteredArticles}
-      unit="καταγραφές"
+      unit={en ? "records" : "καταγραφές"}
       filters={
         <div className="map-filters">
           <MapField
             id="la-subcategory"
-            label="Κατηγορία"
+            label={en ? "Category" : "Κατηγορία"}
             value={selectedSubcategory}
             onChange={(value) => {
               setSelectedSubcategory(value);
@@ -128,7 +130,7 @@ export function LaografiaInteractiveMap({
               setSelectedSubLocationRaw("all");
             }}
             options={[
-              { value: "all", label: "Όλες οι κατηγορίες" },
+              { value: "all", label: en ? "All categories" : "Όλες οι κατηγορίες" },
               ...subcategories.map((subcategory) => ({
                 value: subcategory.value,
                 label: `${subcategory.label} (${subcategory.articleCount})`,
@@ -138,7 +140,7 @@ export function LaografiaInteractiveMap({
 
           <MapField
             id="la-mainarea"
-            label="Περιφέρεια"
+            label={en ? "Region" : "Περιφέρεια"}
             value={resolvedMainArea}
             onChange={(value) => {
               setSelectedMainAreaRaw(value);
@@ -149,7 +151,7 @@ export function LaografiaInteractiveMap({
 
           <MapField
             id="la-sublocation"
-            label="Τοποθεσία"
+            label={en ? "Location" : "Τοποθεσία"}
             value={resolvedSubLocation}
             onChange={setSelectedSubLocationRaw}
             options={subLocationOptions}

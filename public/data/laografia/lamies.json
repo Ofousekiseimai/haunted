@@ -129,7 +129,7 @@
     },
     {
       "id": "228",
-      "title": " Η Κουτσοχέρια - Καρύταινα Γορτυνίας",
+      "title": "Η Κουτσοχέρια - Καρύταινα Γορτυνίας",
       "slug": "i-koutsocheria-karytaina-gortynias",
       "author": "Νικόλαος Γ. Πολίτης",
       "date": "1904-01-01",
@@ -169,7 +169,7 @@
         "Ελλάδα"
       ],
       "seo": {
-        "metaTitle": " Η Κουτσοχέρια - Καρύταινα Γορτυνίας | Λάμιες | haunted.gr",
+        "metaTitle": "Η Κουτσοχέρια - Καρύταινα Γορτυνίας | Λάμιες | haunted.gr",
         "metaDescription": "Παραδοσιακή αφήγηση για την εμφάνιση της Κουτσοχεριάς στα νερά της Καρύταινας Γορτυνίας. Μυθική γυναίκα με απλωμένα μαλλιά στο ποτάμι — ελληνική λαογραφία.",
         "canonical": "https://haunted.gr/laografia/lamies/i-koutsocheria-karytaina-gortynias",
         "keywords": [
@@ -466,7 +466,7 @@
     },
     {
       "id": "231",
-      "title": "Λάμνα του Κορωπίου ",
+      "title": "Λάμνα του Κορωπίου",
       "slug": "i-lamna-tou-koropiou",
       "author": "Νικόλαος Γ. Πολίτης",
       "date": "1904-01-01",
@@ -505,7 +505,7 @@
         "Ελλάδα"
       ],
       "seo": {
-        "metaTitle": "Λάμνα του Κορωπίου  | Λάμιες | haunted.gr",
+        "metaTitle": "Λάμνα του Κορωπίου | Λάμιες | haunted.gr",
         "metaDescription": "Λαϊκή αφήγηση για τη λάμνα που εμφανιζόταν στο πηγάδι του Κορωπίου, ρουφούσε αίμα ζώων και θανατώθηκε από χωρικό. Λαογραφία Αττικής — ελληνική παράδοση.",
         "canonical": "https://haunted.gr/laografia/lamies/i-lamna-tou-koropiou",
         "keywords": [
@@ -1545,10 +1545,6 @@
       ],
       "lat": 40.5,
       "lng": 21.5,
-      "image": {
-        "src": "/images/laografia/syndesi-lamias-drakou-melete-george-frederick-abbott.webp",
-        "alt": ""
-      },
       "content": [
         {
           "type": "text",

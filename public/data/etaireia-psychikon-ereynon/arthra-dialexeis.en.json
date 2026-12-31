@@ -37,14 +37,14 @@
         },
         {
           "type": "text",
-          "value": "Eleni Zakynthinoy, Elpida Pavlatou, Marina and Daphne. In addition to these, a crowd of distinguished amateurs will also regularly participate: Miss Kleio, the most famous telekinetic medium, Mrs. Sivylla, Mrs. Char. Perakaki, Miss Megareios and Mr. I. Nikolaidis."
+          "value": "Eleni Zakynthinou, Elpida Pavlatou, Marina and Daphne. In addition to these, a crowd of distinguished amateurs will also regularly participate: Miss Kleio, the most famous telekinetic medium, Mrs. Sivylla, Mrs. Char. Perakaki, Miss Megareios and Mr. I. Nikolaidis."
         },
         {
           "type": "text",
           "value": "The results will be posted at the Society."
         }
       ],
-      "source": "Εφημερίδα Εμπρός - 11 Σεπτεμβρίου 1946 (σελ. 2)",
+      "source": "Empros - 11 September 1946 (p. 2)",
       "tags": [
         "Athens",
         "New York",
@@ -138,7 +138,7 @@
           "value": "The Professor of Physiology, Mr. Dontas, notified Mr. Tanagras through his associate Mr. Kotsautis that he is offering the University laboratory at the disposal of the congress."
         }
       ],
-      "source": "Εφημερίδα Εμπρος - 14 Ιουλίου 1930",
+      "source": "Empros - 14 July 1930",
       "tags": [
         "Athens",
         "University of Athens",
@@ -206,7 +206,7 @@
       "id": "154",
       "title": "1959 - Tanagras' Letter: Psychophysiology and Spiritualism - Eleftheria",
       "slug": "epistoli-tanagra-1959-psychophysiologia-pnevmatismos",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1959-10-31",
       "excerpt": "Tanagras' reply to the newspaper Eleftheria regarding scientific spiritualism.",
       "mainArea": "Athens",
@@ -254,7 +254,7 @@
           "value": "Angelos Tanagras."
         }
       ],
-      "source": "Εφημερίδα Ελευθερία - 31 Οκτωβρίου 1959 (σελ. 4)",
+      "source": "Eleftheria - 31 October 1959 (p. 4)",
       "tags": [
         "Athens",
         "Articles & Lectures",
@@ -338,7 +338,7 @@
       },
       "content": [
         {
-          "type": "text",
+          "type": "heading",
           "value": "YESTERDAY'S INTERESTING ANNOUNCEMENTS"
         },
         {
@@ -366,7 +366,7 @@
           "value": "Subsequently, a scientific address was delivered by Dr. Angelos Fourdounaris, a phrenologist and pathologist in Berlin."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "THE TRANSMISSION OF THOUGHT"
         },
         {
@@ -382,7 +382,7 @@
           "value": "Mr. Tanagras, returning to the same subject, explained that thought transmission must be distinguished into: transmission of simple emotion, intellectual impression, aesthetic emotion, image, and others."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "OTHER ANNOUNCEMENTS"
         },
         {
@@ -414,7 +414,7 @@
           "value": "At the end of the session, Messrs. Winter, Esterkauer and Gilburg also spoke."
         }
       ],
-      "source": " Εφημερίδα Σκριπ - 23 Απριλίου 1930",
+      "source": "Skrip - 23 April 1930",
       "tags": [
         "Athens",
         "Articles & Lectures",
@@ -515,7 +515,7 @@
           "value": "67B Aristotelous Street"
         }
       ],
-      "source": "Εφημερίδα Εμπρος 20-12-1947 σελ.2",
+      "source": "Empros 20-12-1947 p. 2",
       "tags": [
         "Athens",
         "Articles & Lectures",
@@ -578,7 +578,7 @@
       "id": "431",
       "title": "Mr. Tanagras on Mediums - 1934",
       "slug": "tanagras-gia-ta-medium-1934",
-      "author": "Αγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1934-09-02",
       "excerpt": "The Society for Psychical Research warns that the information provided by mediums should not always be considered as definitive truths",
       "locationTags": [
@@ -621,8 +621,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1934",
           "pages": ""
         }
@@ -696,7 +696,7 @@
       "id": "397",
       "title": "Psychical Phenomena and Criminal Investigation Police",
       "slug": "psychika-fainomena-kai-egklimatologiki-astynomia",
-      "author": "Ν.Α Αρχιμανδρίτης - Αστυνομικός Διευθυντής Α",
+      "author": "N. A. Archimandritis, Police Director",
       "date": "1955-03-15",
       "excerpt": "Lecture on the use of psychical phenomena in criminal investigation police, with emphasis on psychological analysis and lawful practices.",
       "locationTags": [
@@ -796,8 +796,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Ν.Α Αρχιμανδρίτης",
-          "title": "Αστυνομικά Χρονικά",
+          "name": "N. A. Archimandritis",
+          "title": "Astynomika Chronika [Police Chronicles]",
           "year": "15-3-1955",
           "pages": "2129-2136"
         }
@@ -864,7 +864,7 @@
       "id": "403",
       "title": "The Difference Between Clairvoyance and Telepathy – The Case of Pavlos Nirvanas",
       "slug": "diafora-dioraseos-kai-telepatheias-periptosi-pavlou-nirvana",
-      "author": "Άγνωστος",
+      "author": "Unknown",
       "date": "1956-08-01",
       "excerpt": "Explanation of the difference between telepathy and clairvoyance with theoretical analysis and a practical example from the case of Pavlos Nirvanas.",
       "locationTags": [
@@ -906,8 +906,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 77",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 77",
           "year": "1956",
           "pages": "3736"
         }
@@ -980,7 +980,7 @@
       "id": "406",
       "title": "The Curiosities of Clairvoyance - Angelos Tanagras",
       "slug": "ta-perierga-tis-dioraseos",
-      "author": "Άγνωστος",
+      "author": "Unknown",
       "date": "1956-10-01",
       "excerpt": "Description of three cases of clairvoyance involving premonitions of illnesses, deaths and dangers, with references to psychodynamic phenomena.",
       "mainArea": "Greece",
@@ -1030,8 +1030,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγνωστος",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 81",
+          "name": "Unknown",
+          "title": "Astynomika Chronika [Police Chronicles], issue 81",
           "year": "1956",
           "pages": "3950-3951"
         }
@@ -1096,7 +1096,7 @@
       "id": "407",
       "title": "What is Telepathic Suggestion - Angelos Tanagras",
       "slug": "ti-einai-i-telepathitiki-ypovoli",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1956-02-15",
       "excerpt": "Examination of the rare phenomenon of telepathic suggestion through experiments and real cases recorded by the Society for Psychical Research.",
       "mainArea": "Greece",
@@ -1141,8 +1141,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 66",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 66",
           "year": "1956",
           "pages": "3202-3204"
         }
@@ -1207,7 +1207,7 @@
       "id": "408",
       "title": "Various Forms of Telepathy - Angelos Tanagras",
       "slug": "diafores-morfes-telepatheias",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1956-02-01",
       "excerpt": "Analysis of various cases of telepathy with representational and notifying characteristics, recorded by the Society for Psychical Research.",
       "mainArea": "Greece",
@@ -1249,8 +1249,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 65",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 65",
           "year": "1956",
           "pages": "3156-3159"
         }
@@ -1315,7 +1315,7 @@
       "id": "410",
       "title": "Psychometric Phenomena - Angelos Tanagras",
       "slug": "ta-psychometrika-phainomena",
-      "author": "Άγνωστος",
+      "author": "Unknown",
       "date": "1957-06-01",
       "excerpt": "Exploration of the phenomenon of psychometry — the ability to read the past through objects that carry the psychic emissions of the people who touched them.",
       "locationTags": [
@@ -1384,8 +1384,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Αγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 99",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 99",
           "year": "1957",
           "pages": "4809"
         }
@@ -1457,7 +1457,7 @@
       "id": "411",
       "title": "The Effect of Suggestion on Pregnant Women - Angelos Tanagras",
       "slug": "i-epidrasi-tis-ypovolis-stis-egkyous",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1957-01-01",
       "excerpt": "Description of the phenomenon of suggestion's effect on pregnant women and how intense impressions can influence the fetus, with historical and medical examples.",
       "locationTags": [
@@ -1519,8 +1519,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 87",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 87",
           "year": "1957",
           "pages": "4230-4233"
         }
@@ -1590,7 +1590,7 @@
       "id": "414",
       "title": "The Exploiters of Psychical Phenomena",
       "slug": "oi-ekmetalleutes-ton-psychikon-fainomenon",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1953-09-01",
       "excerpt": "Text by the Society of Psychophysiology warning the public about fraudsters who exploit the credulity and pain of people, presenting methods of deception and proposals for the protection of citizens from pseudo-mediums, pseudo-magicians and pseudo-healers.",
       "locationTags": [
@@ -1660,8 +1660,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 7",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 7",
           "year": "1953",
           "pages": "319-320"
         }
@@ -1731,7 +1731,7 @@
       "id": "415",
       "title": "The Cure of Love Through Suggestion",
       "slug": "therapeia-erota-me-tin-ypovoli",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1957-04-01",
       "excerpt": "Two cases of 'stigmatic self-wounding' — Love as intense auto-suggestion — Hypnotic suggestion, the only cure for the lovesick",
       "locationTags": [
@@ -1796,7 +1796,7 @@
           "value": "The explanation, as in all similar phenomena, is auto-suggestion, that is the effect of idea upon matter. The intense impression was what caused the dermal alterations in the carpenter."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Love as auto-suggestion"
         },
         {
@@ -1852,7 +1852,7 @@
           "value": "Very few other forms of auto-suggestion, apart from the romantic, have such dramatic results."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The cure"
         },
         {
@@ -1915,8 +1915,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 93",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 93",
           "year": "1957",
           "pages": "4528-4530"
         }
@@ -1988,7 +1988,7 @@
       "id": "416",
       "title": "Astonishing Cases of Psychometry",
       "slug": "katapliktikes-periptoseis-psychometrias",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1957-10-01",
       "excerpt": "What is the 'zopyron'. The creaking beam that warns of… dollars arriving! How we can impregnate surrounding objects with psychic energy. The Epipsychidion.",
       "locationTags": [
@@ -2158,8 +2158,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 105",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 105",
           "year": "1957",
           "pages": "1501-1502"
         }
@@ -2229,7 +2229,7 @@
       "id": "417",
       "title": "Do the Dead Speak, or the Soul of the Living?",
       "slug": "miloun-oi-pethamenoi-i-psychi-ton-zontanon-anthropon",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1957-05-01",
       "excerpt": "— What is the 'necrobiosis' of memories. — The coal miner who suddenly became a painter. — The explanation of the phenomenon —",
       "locationTags": [
@@ -2461,8 +2461,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 95",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 95",
           "year": "1957",
           "pages": "4619-4621"
         }
@@ -2530,7 +2530,7 @@
       "id": "418",
       "title": "Autosuggestion Can Cause Death!",
       "slug": "i-afthypoboli-mporei-na-proxenisei-thanato",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1957-06-01",
       "excerpt": "The case of Captain D. Berotis, who died following a powerful suggestion, and other astonishing cases of minor accidents as a result of suggestion, demonstrate the danger of predictions.",
       "locationTags": [
@@ -2767,8 +2767,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 97",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 97",
           "year": "1957",
           "pages": "4701-4703"
         }
@@ -2833,7 +2833,7 @@
       "id": "420",
       "title": "Telepathy Between Diseased Brains",
       "slug": "tilepathia-metaxy-nosiron-egkefalon",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1956-03-01",
       "excerpt": "Representational Telepathy of veterinarian D. Dimosthenous — How physician Lorandos inadvertently suggested — The strange case of former ambassador A. Papadiamantopoulos",
       "locationTags": [
@@ -3019,8 +3019,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 67",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 67",
           "year": "1956",
           "pages": "3255-3257"
         }
@@ -3090,7 +3090,7 @@
       "id": "421",
       "title": "The 'Grey Shadow' That Heralds Our Death",
       "slug": "stachtia-skia-pou-symvolizei-ton-thanato-mas",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1956-06-15",
       "excerpt": "How certain mediums predict our death — The psychic 'rays' that penetrate matter — Clairvoyance and Rhabdomancy.",
       "locationTags": [
@@ -3282,8 +3282,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 74",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 74",
           "year": "1956",
           "pages": "3591-3593"
         }
@@ -3355,7 +3355,7 @@
       "id": "423",
       "title": "The Human Mystery",
       "slug": "to-anthropino-mystirio",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1955-06-01",
       "excerpt": "—What is man in nature? —Do we too have superhuman abilities? —Man, a lesser god. —What is the purpose of psychical research?",
       "locationTags": [
@@ -3386,7 +3386,7 @@
           "value": "But what are these strange phenomena and how is their investigation conducted?"
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The history of psychic phenomena"
         },
         {
@@ -3577,8 +3577,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 51",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 51",
           "year": "1955",
           "pages": "2460-2463"
         }
@@ -3644,7 +3644,7 @@
       "id": "424",
       "title": "The Psychodynamism of the Dying",
       "slug": "psychodynamismos-psychorragounton",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1955-08-15",
       "excerpt": "One of the forms of Telepathy is the Telekinetic, which proves that the psychodynamism of the dying has mechanical force at the moment of death.",
       "locationTags": [
@@ -3718,8 +3718,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 54",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 54",
           "year": "1955",
           "pages": "2600-2602"
         }
@@ -3789,7 +3789,7 @@
       "id": "425",
       "title": "Do the Dead Communicate with the Living?",
       "slug": "epikoinvwnian-nekron-me-zontes",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1955-10-01",
       "excerpt": "Do the dead communicate with the living? Summary. Psychic waves. Prognosis of the assassination of Prime Minister Th. Deligiannis.",
       "locationTags": [
@@ -3880,8 +3880,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 57",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 57",
           "year": "1955",
           "pages": "2748-2750"
         }
@@ -3952,7 +3952,7 @@
       "id": "426",
       "title": "Auditory Hallucination",
       "slug": "akoustiki-pseydaistisi",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1955-10-15",
       "excerpt": "Danger of experimenting with hysterical mediums. Transfer of impressions to P. Nirvanas. Cases of auditory hallucination. Case of telepathy through hypnosis.",
       "locationTags": [
@@ -4002,8 +4002,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά - Τεύχος 58",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 58",
           "year": "1955",
           "pages": "2794-2796"
         }
@@ -4077,7 +4077,7 @@
       "id": "427",
       "title": "Intuitive Individuals (MEDIUMS)",
       "slug": "daiesthitika-atomata-mentioum",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1955-07-15",
       "excerpt": "An examination of the superhuman properties of the human body through the phenomena of telepathy, clairvoyance and psychometry, with emphasis on the concept of the medium as a living radium.",
       "locationTags": [
@@ -4091,7 +4091,7 @@
       },
       "content": [
         {
-          "type": "text",
+          "type": "heading",
           "value": "Our Superhuman Properties"
         },
         {
@@ -4115,7 +4115,7 @@
           "value": "Another proof of these our superhuman properties is the functioning of the organism and its organs, the marvellous details of nutrition, self-defence, healing, and development, which constitute in part the subconscious of the soul."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The Purpose of Psychical Research"
         },
         {
@@ -4151,7 +4151,7 @@
           "value": "Is there a finer victory than this for a new science in its first steps? And the donation of the daughter of the late national benefactor Emm. Benakis, Mrs Alexandra K. Choremi, who undertook to secure the continuity of the work at the twenty-fifth anniversary, completes this victory."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Psychophysiology as a science"
         },
         {
@@ -4194,8 +4194,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά Τεύχος 52",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 52",
           "year": "1955",
           "pages": "2509-2511"
         }
@@ -4323,8 +4323,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1933",
           "pages": "3"
         }
@@ -4439,7 +4439,7 @@
           "value": "This could be prevented in Greece if the bill long since submitted by the Society for Psychical Research were to be voted upon — a bill that would not permit anyone to act as a medium in Greece, and even less as a prophet, without first sitting an examination before the Society for Psychical Research, which is the sole competent body to assess the psychic qualities of individuals, to certify what faculties each medium possesses, and what services they may offer the public."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "WHAT MRS. LAÏLA REPLIES"
         },
         {
@@ -4462,8 +4462,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1936",
           "pages": "5"
         }
@@ -4602,8 +4602,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ημερήσιος Κήρυξ",
-          "title": "Εφημερίδα Ημερήσιος Κήρυξ",
+          "name": "Imerisios Kiryx",
+          "title": "Imerisios Kiryx newspaper",
           "year": "1934",
           "pages": "4"
         }
@@ -4755,8 +4755,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Χρονογράφος",
-          "title": "Εφημερίδα Χρονογράφος",
+          "name": "Chronografos",
+          "title": "Chronografos newspaper",
           "year": "1926",
           "pages": "1"
         }
@@ -4894,7 +4894,7 @@
           "value": "Those who attended the sessions of the International Congress of Psychical Sciences, which was held last year in Athens and in which the most eminent scientists and scholars from the entire world participated, will have heard numerous similar cases announced and presented in the light of science."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "APPARITIONS"
         },
         {
@@ -4945,8 +4945,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Μακεδονία",
-          "title": "Εφημερίδα Μακεδονία",
+          "name": "Makedonia",
+          "title": "Makedonia newspaper",
           "year": "1931",
           "pages": "3"
         }
@@ -5040,7 +5040,7 @@
       },
       "content": [
         {
-          "type": "text",
+          "type": "heading",
           "value": "THE PANIC OF THE VILLAGERS - AN INTERVIEW WITH MR. TANAGRAS"
         },
         {
@@ -5077,14 +5077,14 @@
         },
         {
           "type": "text",
-          "value": "— Almost as in the verified case from Kastoria, confirmed the year before last by the Society for Psychical Research, the phenomena of which were published in detail in the journal 'Psychikai Erevnai' of 1925."
+          "value": "— Almost as in the verified case from Kastoria, confirmed the year before last by the Society for Psychical Research, the phenomena of which were published in detail in the journal 'Psychikai Ereynai' of 1925."
         },
         {
           "type": "text",
           "value": "So, while there the destruction occurred in a square shape, with one side 2–3 centimetres and the other half and one cubit, here the destruction, according to our information, occurred in perfectly regular geometric shapes: squares, polygons, stars, etc. It also appears that various people there repeated the phenomenon experimentally."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "THEY BOILED THE CORPSE"
         },
         {
@@ -5147,8 +5147,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Έθνος",
-          "title": "Εφημερίδα Έθνος",
+          "name": "Ethnos",
+          "title": "Ethnos newspaper",
           "year": "1926",
           "pages": "3"
         }
@@ -5308,8 +5308,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Η Απογευματινή",
-          "title": "Εφημερίδα Η Απογευματινή",
+          "name": "Apogevmatini",
+          "title": "Apogevmatini newspaper",
           "year": "1938",
           "pages": "1"
         }
@@ -5382,7 +5382,7 @@
       "id": "475",
       "title": "Vampires in the Cemetery – What Science Says About the Phenomena (1931)",
       "slug": "vrykolakes-sto-nekrotafeio-1931",
-      "author": "Άγνωστος",
+      "author": "Unknown",
       "date": "1931-10-11",
       "excerpt": "The scientific explanation of phenomena attributed to vampires. Apparent death, folk legends, and the position of modern psychical science.",
       "mainArea": "Greece",
@@ -5452,7 +5452,7 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Η Βραδυνή",
+          "name": "I Vradyni",
           "date": "1931-10-11"
         }
       ],
@@ -5480,7 +5480,7 @@
       "id": "480",
       "title": "Training the Gendarmerie in Psychic Phenomena - 1938",
       "slug": "ekpaidefsi-chorofylakis-psychika-fainomena-1938",
-      "author": "Ακρόπολις",
+      "author": "Akropolis",
       "date": "1938-05-11",
       "excerpt": "Angelos Tanagras inaugurates systematic training of the Gendarmerie in psychic phenomena and their contribution to criminology, following the telekinetic incidents of Thasos.",
       "image": {
@@ -5557,7 +5557,7 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
+          "name": "Akropolis",
           "year": "1938",
           "date": "1938-05-11",
           "pages": "3-4"
@@ -5632,7 +5632,7 @@
       "title": "Is It Possible to Steal the Secret of the Atomic Bomb? - 1947",
       "slug": "klopi-mystikoy-atomikis-vomvas-1947",
       "date": "1947-01-04",
-      "source": "Έθνος",
+      "source": "Ethnos",
       "excerpt": "The President of the Society for Psychophysiology, Angelos Tanagras, examines whether it is possible to steal the secret of the atomic bomb through telepathy and mediums, based on the results of long-distance telepathy experiments.",
       "image": {
         "src": "/images/efimerides/klopi-atomiki-vomva.webp",
@@ -5709,8 +5709,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Έθνος",
-          "title": "Εφημερίδα Έθνος",
+          "name": "Ethnos",
+          "title": "Ethnos newspaper",
           "year": "1947",
           "pages": "04.01.1947"
         }
@@ -5743,7 +5743,7 @@
       "title": "Telepathy Tutorial of Athens - 1934",
       "slug": "frontistirio-tilepathias-athinon-1934",
       "date": "1934-01-17",
-      "source": "Η Βραδυνή",
+      "source": "I Vradyni",
       "excerpt": "The Society for Psychical Research inaugurated a Telepathy Tutorial for university graduates, with exercises in telepathy, psychometry, and telekinetic movement of a magnetic needle.",
       "image": {
         "src": "/images/efimerides/frontistirio-tilepatheias.webp",
@@ -5780,8 +5780,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Η Βραδυνή",
-          "title": "Εφημερίδα Η Βραδυνή",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
           "year": "1934",
           "pages": "17.01.1934"
         }
@@ -5814,7 +5814,7 @@
       "title": "Tanagras Requests Police Intervention - 1933",
       "slug": "tanagras-zita-epemvasi-astynomias-1933",
       "date": "1933-11-12",
-      "source": "Ανεξάρτητος",
+      "source": "Anexartitos",
       "excerpt": "The president of the Society for Psychical Research, Angelos Tanagras, requests police intervention to arrest all pseudo-sorcerers and unworthy mediums, while explaining the difference between genuine telepathy and fraud.",
       "image": {
         "src": "/images/efimerides/tanagrasepemvasi-astynomias.webp",
@@ -5915,8 +5915,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ανεξάρτητος",
-          "title": "Εφημερίδα Ανεξάρτητος",
+          "name": "Anexartitos",
+          "title": "Anexartitos newspaper",
           "year": "1933",
           "pages": "12.11.1933"
         }
@@ -5950,7 +5950,7 @@
       "title": "All Cephalonians Are Mediums - A. Tanagras - 1933",
       "slug": "kefallonitess-medium-tanagras-1933",
       "date": "1933-10-14",
-      "source": "Ελιά",
+      "source": "Elia",
       "excerpt": "Angelos Tanagras presents the new medium Elpida Pavlatou and explains why he believes Cephalonians have exceptional intuitive properties, attributing the phenomenon to an unknown radioactivity of the island's soil.",
       "image": {
         "src": "/images/efimerides/kefallonitess-medium-tanagras-1933.webp",
@@ -6007,8 +6007,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ελιά",
-          "title": "Εφημερίδα Ελιά",
+          "name": "Elia",
+          "title": "Elia newspaper",
           "year": "1933",
           "pages": "14.10.1933"
         }
@@ -6033,6 +6033,1713 @@
           "Tanagras Cephallonia 1933",
           "Society for Psychical Research Cephallonia",
           "psychic phenomena Ionian Islands"
+        ]
+      }
+    },
+    {
+      "id": 718,
+      "slug": "prosexete-tous-agyrtes-tou-pnevmatismou-tanagras-1933",
+      "title": "The spiritualists: beware of the charlatans of spiritualism – A. Tanagras - 1933",
+      "author": "Athinaios (Nea Genea)",
+      "date": "1933-04-08",
+      "excerpt": "On the occasion of an announcement by the Society of Psychophysiology about frauds by mediums and quack doctors, Angelos Tanagras explains how charlatans deceive the naive and warns that spiritualism and suggestion do not cure organic diseases.",
+      "image": {
+        "src": "/images/efimerides/tanagras-agyrtes-pnevmatismou-1933.webp",
+        "alt": "The article “The spiritualists – What Mr Tanagras says” in Nea Genea, 8 April 1933"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "Letter from Athens"
+        },
+        {
+          "type": "text",
+          "value": "THE SPIRITUALISTS"
+        },
+        {
+          "type": "text",
+          "value": "Beware of the charlatans of spiritualism. How they deceive naive people. What Mr Tanagras says."
+        },
+        {
+          "type": "text",
+          "value": "ATHENS, April. — A recent announcement by the Society of Psychophysiology, concerning cases of fraud by mediums and quack doctors, gave us occasion to ask for some explanations from the most competent representative of the society in this matter, Mr Angelos Tanagras."
+        },
+        {
+          "type": "text",
+          "value": "It is known that lately many people, especially women, have fallen victim to their own naivety and believed the promises skilfully served to them by types of charlatans known to the police, who promise to cure every… disease by means of spiritualism. And the evil becomes even greater when one considers that among these types are quite a few of the mediums whom the society itself specially trained."
+        },
+        {
+          "type": "text",
+          "value": "Cases of such frauds at the expense of naive people have of course always occurred, but lately they have multiplied so much that they now constitute a public danger."
+        },
+        {
+          "type": "text",
+          "value": "What has also contributed to this is that certain genuine mediums, trained by the society to extend its work and to spread psychical research in practice throughout the country, have lately begun to commit such frauds. As is evident, the purpose for which the Society trains them is purely scientific; but many of these mediums, once they are properly trained, think in a very practical way of exploiting their abilities and begin to deceive people, extracting considerable sums from the naive."
+        },
+        {
+          "type": "text",
+          "value": "The public must bear in mind, however, that, if suggestion may sometimes have healing properties in some purely mental illnesses, it cannot possibly have a therapeutic effect on organic ailments, as the various swindlers promise."
+        },
+        {
+          "type": "text",
+          "value": "But those who decide to play this game at the expense of the naive know their job well. They know, for example, how to astound their victim by guessing by telepathy some thoughts passing through his mind at that moment, by revelations about his life or even by invoking the spirits of his dead relatives, whom the victims do not see, but the mediums do see… stroking their hair. A few such displays are of course enough to convince the naive of the miraculous power of the medium or quack doctor they have before them. Besides, who can dispute that someone who has the power to bring down from heaven an army of spirits is able to cure, let us say, an appendicitis or marsh fevers?"
+        },
+        {
+          "type": "text",
+          "value": "Beware, then: neither suggestion nor spiritualism cures anything. And if someone should be found to promise you that he will suddenly cure your hernia without an operation, ask the police to intervene, for it seems that they alone are indicated as a radical remedy against charlatans."
+        },
+        {
+          "type": "text",
+          "value": "ATHINAIOS"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Nea Genea",
+          "title": "Nea Genea newspaper",
+          "year": "1933",
+          "date": "08.04.1933",
+          "page": "p. 1"
+        }
+      ],
+      "tags": [
+        "Angelos Tanagras",
+        "spiritualism",
+        "medium",
+        "fraud",
+        "charlatans",
+        "quack doctors",
+        "suggestion",
+        "Greek Society for Psychical Research",
+        "1933"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Tanagras on fake mediums and charlatans (1933) | haunted.gr",
+        "metaDescription": "Greece, 1933: Angelos Tanagras explains how charlatans of spiritualism and fake mediums deceive the naive, and why neither suggestion nor spirits cure disease.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/prosexete-tous-agyrtes-tou-pnevmatismou-tanagras-1933",
+        "keywords": [
+          "fake mediums Greece",
+          "Angelos Tanagras spiritualism",
+          "charlatans",
+          "suggestion therapy",
+          "Greek Society for Psychical Research"
+        ]
+      }
+    },
+    {
+      "id": 744,
+      "slug": "to-ektoplasma-tou-irakleiou-dialexi-tanagra-1925",
+      "title": "The ectoplasm of Heraklion: Angelos Tanagras's lecture at the Academy - 1925",
+      "author": "I Elliniki",
+      "date": "1925-11-02",
+      "excerpt": "In the hall of the Academy, Angelos Tanagras describes the experiments with the medium Filodiki in Heraklion, Crete: the “second hand” in the dark room, the sitting with teachers and doctors who signed a report, and the locked door that opened by itself in the house of Professor Gkyzis half an hour before a death.",
+      "image": {
+        "src": "/images/efimerides/to-ektoplasma-tou-irakleiou-dialexi-tanagra-1925.webp",
+        "alt": "The news item “The ectoplasm of Heraklion – Speaker: Mr Ang. Tanagras” on the front page of I Elliniki, 2 November 1925"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "YESTERDAY'S SPIRITUALIST LECTURE"
+        },
+        {
+          "type": "text",
+          "value": "THE ECTOPLASM OF HERAKLION"
+        },
+        {
+          "type": "text",
+          "value": "SPEAKER: MR ANG. TANAGRAS"
+        },
+        {
+          "type": "text",
+          "value": "In the hall of the Academy and before a large and distinguished audience, Mr Tanagras, who directs the work of the Greek Society for Psychical Research, analysed the phenomena of telekinetic telepathy and presented the investigations and experiments that science has made so far to certify the existence of the soul."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras referred to the medium Filodiki, who lives in Heraklion, Crete, and presents ectoplasmic phenomena, which are due to the dynamism of the individual."
+        },
+        {
+          "type": "text",
+          "value": "In the experimental investigations carried out with Filodiki in Heraklion it was ascertained that a part of the individual's dynamism goes outside, moves and acts as another, conscious individual."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras described the repeated experiments in full detail. In order to be convinced of the phenomenon himself, in the first experiment with Filodiki he stayed alone in a room without curtains, without carpets, without much furniture under which another person could be hiding. He shut the door of the room hermetically himself, so as to rule out the claim that during the experiment someone else had come in without being noticed because of the darkness, since the experiment cannot take place in a lighted room."
+        },
+        {
+          "type": "text",
+          "value": "“I took the medium”, said Mr Tanagras, “gripped her feet firmly between my own and held her hands tightly. At once I noticed that the medium began to breathe very deeply every two minutes. I asked why she was breathing like that, and she, with the usual rapidity of her speech — for she is an entirely uneducated girl — answered: ‘I am not breathing deeply. I am breathing as always.’ At the same moment I felt the movements of another, second individual, which followed the movements of the medium. This second individual took hold of my hands in the same way as the medium was holding them. I asked Filodiki again why she was making these movements, and she answered me, in the same tone as before, that she was making absolutely no movement. I took hold of the hand of the ectoplasm and little by little managed to ascertain that it was a second person.”"
+        },
+        {
+          "type": "heading",
+          "value": "The second sitting"
+        },
+        {
+          "type": "text",
+          "value": "The speaker then referred to the doubts of other scientists about the existence of ectoplasm, and recounted how on the following day, together with Mr Farantatos, Mr Kontonikolakis and Mr Akylas, teachers at the Heraklion Gymnasium, the doctors Vogiatzakis and Markatatos, the treasurer G. Stavrou and Nivas, president of the municipal council of Heraklion, he went to the house where Filodiki lived and held a second, scientific sitting. In this new experiment Mr Tanagras stood at the other end of the room and let Mr Farantatos ascertain the presence of the ectoplasm for himself."
+        },
+        {
+          "type": "text",
+          "value": "Indeed, Mr Farantatos felt a second hand touching him and certified the presence of a second individual. Astonished, he cried out that another individual was beside the medium and asked Mr Tanagras to turn on the light. Those present acknowledged that a part of man's dynamism goes outside and acts independently, as a conscious being. The sitting then ended and everyone signed the relevant report, drawn up on the spot."
+        },
+        {
+          "type": "heading",
+          "value": "The door that opens"
+        },
+        {
+          "type": "text",
+          "value": "The speaker then explained the phenomena in which, while we are walking in the street and thinking of some friend or acquaintance, suddenly, a few steps further on, we see this person before us; and how it happens that, before a death, mirrors, pictures or window panes break, or bangs are heard from various objects. These phenomena are explained scientifically as the result of telekinetic telaesthesia."
+        },
+        {
+          "type": "text",
+          "value": "He even mentioned a specific example, which happened to the university professor Mr Gkyzis. Some time ago, while his family were sitting in a room of the middle apartment of their house, the door of which was locked, they suddenly saw it open with a bang, without even the sound of the lock having been heard first. Frightened, they all got up, went to the upper apartment and shut themselves in there. A little later Mr Gkyzis came home and announced that an uncle of theirs had died. It was afterwards ascertained that the uncle's death had occurred half an hour after the opening of the locked door."
+        },
+        {
+          "type": "text",
+          "value": "Finally, Mr Tanagras spoke to the large audience about the continuing investigations of science, which aim to certify the existence of the soul and its immortality, and concluded by expressing the conviction that very soon this too will be certified, not with theories but with experiments that can be repeated at any moment."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Elliniki",
+          "title": "I Elliniki newspaper",
+          "year": "1925",
+          "date": "02.11.1925",
+          "page": "p. 1",
+          "details": "“Yesterday’s lecture on spiritualism – The ectoplasm of Heraklion”"
+        }
+      ],
+      "tags": [
+        "ectoplasm",
+        "Angelos Tanagras",
+        "Filodiki",
+        "medium",
+        "Heraklion",
+        "telekinesis",
+        "telepathy",
+        "lecture",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "The ectoplasm of Heraklion, Crete (1925) | haunted.gr",
+        "metaDescription": "Athens, 1925: Angelos Tanagras lectures on the medium Filodiki of Crete, a “second hand” felt in the dark, and a locked door that opened before a death.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/to-ektoplasma-tou-irakleiou-dialexi-tanagra-1925",
+        "keywords": [
+          "ectoplasm Crete",
+          "medium Filodiki",
+          "Angelos Tanagras lecture",
+          "psychical research Greece",
+          "Heraklion paranormal"
+        ]
+      }
+    },
+    {
+      "id": 747,
+      "slug": "to-mystirio-tis-vaskanias-ta-mentioum-zontana-radia-tanagras-1933",
+      "title": "The mystery of the evil eye: mediums as living radium – Angelos Tanagras - 1933",
+      "author": "Angelos Tanagras (Ellinikon Mellon)",
+      "date": "1933-07-13",
+      "excerpt": "Angelos Tanagras explains the evil eye as psychic energy emitted by certain individuals, and recounts how in a town of northern Greece a little girl “struck by the evil eye”, with a fever of 40 degrees, recovered two hours after an old woman's healing ritual — the woman, as it turned out, being the daughter of a powerful medium.",
+      "image": {
+        "src": "/images/efimerides/to-mystirio-tis-vaskanias-ta-mentioum-zontana-radia-tanagras-1933.webp",
+        "alt": "The article “The mystery of the evil eye – Mediums, living radium” by Ang. Tanagras in Ellinikon Mellon, 13 July 1933, with a photograph of eyes"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "PSYCHICAL PHENOMENA"
+        },
+        {
+          "type": "text",
+          "value": "THE MYSTERY OF THE EVIL EYE"
+        },
+        {
+          "type": "text",
+          "value": "MEDIUMS, LIVING RADIUM – ASTONISHING INCIDENTS"
+        },
+        {
+          "type": "text",
+          "value": "Healing mediums. – A characteristic example. – What it is that we call “miracles”. – In antiquity. – The “Therapeutae” and the “Essenes”. – The properties of psychodynamism"
+        },
+        {
+          "type": "text",
+          "value": "BY MR ANGELOS TANAGRAS"
+        },
+        {
+          "type": "text",
+          "value": "I described in my previous article how I was convinced experimentally that there are individuals who manage, by the influence of their gaze, either to make others look at them or to make them stumble and fall. Miss Kleio Georgiou who, as we said, acts from a distance on the magnetic needle and was studied last year at the Physics laboratory of the University, is the living proof that the body of some individuals emits a kind of curious conscious energy, which is the cause of the evil eye."
+        },
+        {
+          "type": "heading",
+          "value": "An example"
+        },
+        {
+          "type": "text",
+          "value": "I personally have experience of the following event: I was in a town of northern Greece, a guest of the president of the local medical association, when at noon the nanny brought his two-year-old daughter back from her walk unwell."
+        },
+        {
+          "type": "text",
+          "value": "We both examined her, but found nothing. The nanny insisted, however, that she had been “given the evil eye”, because a gentleman whose eyebrows met had caressed her and asked whose child she was. We laughed, of course, and prescribed some medicines, which did not, however, prevent the fever from rising to 40 degrees and staying there."
+        },
+        {
+          "type": "text",
+          "value": "The next day I found an old woman beside the little girl, and her mother, distressed, said to me:"
+        },
+        {
+          "type": "text",
+          "value": "— I know that you will laugh at me… but I am a mother, and I have seen children get well so many times when the evil eye is lifted, that you will forgive me."
+        },
+        {
+          "type": "text",
+          "value": "I then wished to be present at the scene, which is in any case very well known, with various variations, among the whole Greek people. The old woman took a few burning coals, threw cloves on them, said some prayers over the child and gave her a little water to drink, in which she had quenched a coal. That was the whole treatment."
+        },
+        {
+          "type": "text",
+          "value": "But I, as a psychophysiologist, was struck by the strong concentration and complete abstraction (reduction of consciousness) of the old woman while she was praying. It is known that a necessary condition for producing psychical phenomena (telepathy, clairvoyance and so on) is precisely this reduction of consciousness. In any case, the father and I exchanged an ironic look at the “magic” we had watched, and went out for a walk."
+        },
+        {
+          "type": "text",
+          "value": "Two hours later, however, when we returned, the child was completely free of fever and sleeping peacefully."
+        },
+        {
+          "type": "text",
+          "value": "— You may say what you like, “coincidence”, the mother told me then. But I have seen so many similar cases in the children of my friends, I have seen this “coincidence” repeated so regularly, that I no longer believe in it…"
+        },
+        {
+          "type": "text",
+          "value": "I then asked to examine the old woman, and the results of my examination were as follows: her father had died an alcoholic, while her mother was a powerful medium, for she regularly presented telepathic phenomena; it was from her that she too had her healing power."
+        },
+        {
+          "type": "text",
+          "value": "The words she said at the moment of lifting the evil eye were meaningless, almost incoherent repetitions of ordinary prayers. She herself, moreover, felt that it was not the words that brought about the result, because other friends of hers, to whom she had passed them on, had used them without benefit. The reason was that they were not mediums. They did not have the healing psychic emission, which produces what we call “miracles”."
+        },
+        {
+          "type": "heading",
+          "value": "Among the ancients too"
+        },
+        {
+          "type": "text",
+          "value": "It should be noted that similar healing mediums were known to all peoples from the remotest antiquity. The “priests of Asclepius”, the “Therapeutae”, who healed by the laying on of hands, the Essenes — a kind of Pythagoreans on the shores of the Dead Sea, with whom Christ too is said to have studied — and even today the magician-priests of savage peoples, were all such mediums, more or less powerful."
+        },
+        {
+          "type": "text",
+          "value": "The psychodynamism (the soul) of man possesses superhuman properties, which manifest themselves, whenever a special organism (a medium) is involved, at every “reduction of consciousness”. Such properties are telepathy, clairvoyance, telekinesis (haunted houses), psychobolia (the evil eye) and so on, as described at length in the journal “Psychikai Ereynai” [Psychical Research]."
+        },
+        {
+          "type": "text",
+          "value": "Mediums should be regarded as privileged organisms, which in certain circumstances emit a psychic radiation (psychobolia; misprinted in the newspaper as “psychophobia”), which produces superhuman phenomena. Mediums are a kind of living radium."
+        },
+        {
+          "type": "text",
+          "value": "ANG. TANAGRAS"
+        },
+        {
+          "type": "text",
+          "value": "[Photograph caption:] Types of eyes that do not have the power to cast the evil eye."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Ellinikon Mellon",
+          "title": "Ellinikon Mellon newspaper",
+          "year": "1933",
+          "date": "13.07.1933",
+          "page": "p. 2",
+          "details": "Column “Psychical phenomena”"
+        }
+      ],
+      "tags": [
+        "evil eye",
+        "mati",
+        "xematiasma",
+        "Angelos Tanagras",
+        "medium",
+        "healing mediums",
+        "psychobolia",
+        "Kleio Georgiou",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "The Greek evil eye explained by Tanagras (1933) | haunted.gr",
+        "metaDescription": "What is the Greek evil eye (mati, vaskania)? In 1933 Angelos Tanagras called it psychic energy and described the healing of a child by xematiasma.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/to-mystirio-tis-vaskanias-ta-mentioum-zontana-radia-tanagras-1933",
+        "keywords": [
+          "Greek evil eye",
+          "mati evil eye meaning",
+          "xematiasma",
+          "vaskania",
+          "evil eye cure Greece",
+          "psychobolia Tanagras"
+        ]
+      }
+    },
+    {
+      "id": 753,
+      "slug": "oi-ypnotistes-magoi-kai-agyrtes-kanoun-chryses-douleies-stin-athina-ouranis-1935",
+      "title": "Hypnotists, magicians and charlatans do a roaring trade in Athens – Kostas Ouranis - 1935",
+      "author": "Kostas Ouranis (Ethnikos Kiryx)",
+      "date": "1935-06-01",
+      "excerpt": "Kostas Ouranis describes the Athens of mediums and hypnotists: photographs of “famous” mediums in the shop windows of Stadiou Street, a couple on Ioulianou Street who earned 30,000 drachmas a month, the police ban — and the indirect, unintended responsibility of Angelos Tanagras for this fashion.",
+      "image": {
+        "src": "/images/efimerides/oi-ypnotistes-magoi-kai-agyrtes-kanoun-chryses-douleies-stin-athina-ouranis-1935.webp",
+        "alt": "The headline “Hypnotists, magicians and charlatans do a roaring trade in Athens” by Kostas Ouranis in the illustrated Ethnikos Kiryx, June 1935"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE SIGNS OF DECLINE"
+        },
+        {
+          "type": "text",
+          "value": "HYPNOTISTS, MAGICIANS AND CHARLATANS DO A ROARING TRADE IN ATHENS"
+        },
+        {
+          "type": "text",
+          "value": "The multitude of mediums and exploiters of gullibility provokes the intervention of the police"
+        },
+        {
+          "type": "text",
+          "value": "BY OUR CONTRIBUTOR MR KOSTAS OURANIS"
+        },
+        {
+          "type": "text",
+          "value": "There are of course many hypnotists and mediums in New York too and in America in general. But in Athens their number has become so great in proportion to the population, and their quality so suspect, that recently the police found themselves obliged to forbid them to practise their profession. They left free only the amateurs of both sexes, whom scientific curiosity drives to hypnotic experiments."
+        },
+        {
+          "type": "text",
+          "value": "At first glance it seems rather paradoxical how, in an age so materialistic, so little metaphysical as ours, all these spiritualists, hypnotists, mediums and “prophets of the future” of every kind, who have flooded the world — and Athens —, can find a response. But if one thinks about it a little, one will see that there is nothing paradoxical in it, that the thing is quite natural. In times of decline, in times when every deep faith has collapsed within human souls, when tomorrow has become uncertain and a wind of anxiety and discouragement blows over the world, the crowds of naive and ignorant people have always sought in “divination” a consolation, a support, a guide for their faltering lives. Never, for example, did so many seers, hermetic philosophers and cultivators of the so-called “occult” sciences appear in the world as in the Hellenistic age, that is, the age when the classical Greek spirit had ceased to illuminate the world and Rome no longer had the strength to impose her “iron” peace on the three continents she had conquered…"
+        },
+        {
+          "type": "text",
+          "value": "Such an age of decline is ours too. The world is faltering, faith has collapsed, the present is extremely unstable and the future something more than uncertain. It was therefore natural that various schemers and profiteers should be found, dressed in a supposedly scientific mantle, to exploit human gullibility and the weakness man has felt since time immemorial for knowing his future. The psychological atmosphere, as I said, was more than suitable… Except that in Athens at least (the imitative spirit which the modern Greek shows in his enterprises is, after all, well known!) their number soon became so great that it alarmed the police, who saw the number of victims of all these charlatans swelling — victims who resorted, after the event, to the police stations to denounce them…"
+        },
+        {
+          "type": "text",
+          "value": "Indeed, until a short time ago passers-by on Stadiou Street, gazing at the shop windows, saw among the goods on display photographs that were neither of stars of the theatre nor of women musicians, as in the past, but showed young women, some reclining in an armchair with their eyes closed and others with their faces contorted by anguish or horror. Beneath these photographs were a few handwritten words, and the passers-by, bending down, read that these women were “famous” mediums. Beneath this title there was always also the address of their residence, and on some photographs the information too that these mediums “receive from 3 to 7 p.m.”."
+        },
+        {
+          "type": "text",
+          "value": "These mediums, together with their partners the hypnotists, undertook to give their visitors every kind of information, not only about their future, about their dead loved ones, about the fidelity of their husband or wife, but also about the honesty of their business partners or even about the rise and fall of shares on the Stock Exchange!…"
+        },
+        {
+          "type": "text",
+          "value": "But one did not see these photographs only in shop windows. One saw them in the newspapers too, and one saw them being handed out in the street by little bootblacks. This persistent advertising had its effect. The Athenians ran to the mediums and their “scientific” hypnotists. The magicians, the card readers, the coffee readers, the fakirs — all those who until a few years ago shared among themselves the gullibility of the common people and… their hundred-drachma notes — saw their star grow pale and the star of the mediums and hypnotists rise to the zenith. It was these whom people now preferred, in these that they had greater confidence."
+        },
+        {
+          "type": "text",
+          "value": "What was the reason for this? A mere fashion? No. The reason was deeper. It lay in the scientific mantle worn by these charlatans, a mantle borrowed from… Angelos Tanagras, the president of the Greek Society for Psychical Research. Ah, do not imagine that Mr Tanagras had these charlatans under his aegis, that it was he who gave them their “scientific” diplomas! Mr Tanagras neither had nor could possibly have had any connection with these charlatans. His contribution to people's running to the mediums and their hypnotists is entirely indirect — and unintended. But here it is: Mr Tanagras, with his hypnotic experiments, with his interviews in the newspapers, with his books in which he studies and explains psychical phenomena, with the fame he created around his name thanks to one of these books, which attracted the attention of the various Societies for Psychical Research of the world, was the indirect occasion both for professional mediums to multiply in Athens and for people to run to them. Hypnotists and mediums reckoned that, since there was so much talk about Mr Tanagras's experiments, the ground was now prepared for the exploitation of human gullibility. And people, who naturally were in no position to distinguish between Mr Tanagras's experiments and the supposed divining powers of the professional mediums, ran to the latter, misled by the prestige which Mr Tanagras, by his studies, had given to hypnotic phenomena…"
+        },
+        {
+          "type": "text",
+          "value": "Thus the capital was literally filled with these charlatans and their… female partners, who set themselves up not only in the working-class districts but also in the aristocratic ones, and… were minting money, as the people say. What is curious in this affair is how even good society, the supposedly educated, took the bait of these charlatans. But this is not the place for me to undertake the explanation of this phenomenon. The fact is that they did take it — and with the same ease as the common people. Luxury cars were parked outside the mediums' front doors, and the steps of their houses were climbed by the wives of big merchants, stockbrokers, bankers and senior government officials. I was told that one couple of hypnotist and medium, established on aristocratic Ioulianou Street, earned around thirty thousand drachmas a month!… And it seems that they were not the only ones."
+        },
+        {
+          "type": "text",
+          "value": "Faced with this wave of charlatans, and after, as I said, many complaints from people who, suitably “cooked” — as the French say — by them, had left on the mediums' table not merely a few hundred-drachma notes but quite a few thousands, the police decided to intervene."
+        },
+        {
+          "type": "text",
+          "value": "Disregarding the scientific explanations which the hypnotists and mediums wished to give when they were summoned to stop their lucrative experiments, the police expressly forbade the advertising of mediums and hypnotists who received people at home for a fee, and at the same time began to hunt relentlessly those whom, quite rightly, they considered the chief protagonists of this charlatanry: the hypnotists, who in most cases were also exploiters of the mediums themselves. Indeed, quite often these hypnotists are men who entangle in their amorous nets nervous young women, whom they promote to mediums and whose organism they gradually wreck by continual hypnotising, without giving them even half of their earnings. Not to mention that these hypnotists not infrequently happen to be old acquaintances of the police, with a record."
+        },
+        {
+          "type": "text",
+          "value": "The result of the police intervention was that today one no longer sees in the shop windows of Stadiou Street those enlarged photographs of women with closed eyes and an anguished expression, just as one no longer sees the advertisements in striking letters which they published in the newspapers."
+        },
+        {
+          "type": "text",
+          "value": "But does this mean that hypnotists and mediums have ceased to exist? We would be very naive if we believed it. A simple police ban does not put an end to so profitable a profession, nor is it enough to stop human gullibility — not to say foolishness — which is boundless. Mediums and hypnotists do not appear officially today, but this does not mean that they do not continue to exist behind the scenes. I have even heard it said that the best business they ever did was during the latest revolution. Indeed, many people — among the Liberals, naturally — considering that the government communiqués were not telling the truth about the situation, ran to learn it from the mediums!…"
+        },
+        {
+          "type": "text",
+          "value": "KOSTAS OURANIS"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Ethnikos Kiryx (illustrated monthly)",
+          "title": "Ethnikos Kiryx (illustrated monthly) newspaper",
+          "year": "1935",
+          "date": "01.06.1935",
+          "page": "pp. 6, 9",
+          "details": "Column “The signs of decline”"
+        }
+      ],
+      "tags": [
+        "hypnotists",
+        "mediums",
+        "charlatans",
+        "magicians",
+        "fraud",
+        "police",
+        "Angelos Tanagras",
+        "Kostas Ouranis",
+        "Stadiou Street",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Mediums and hypnotists of Athens – Ouranis (1935) | haunted.gr",
+        "metaDescription": "Athens, 1935: the poet Kostas Ouranis on the craze for mediums and hypnotists, their victims, the police ban and the role of Angelos Tanagras.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/oi-ypnotistes-magoi-kai-agyrtes-kanoun-chryses-douleies-stin-athina-ouranis-1935",
+        "keywords": [
+          "mediums in Athens 1935",
+          "Kostas Ouranis",
+          "hypnotists Greece",
+          "fake mediums",
+          "Angelos Tanagras"
+        ]
+      }
+    },
+    {
+      "id": 754,
+      "slug": "tha-idrythei-krematorio-stin-athina-o-tanagras-gia-tin-psychi-1936",
+      "title": "Will Athens finally have a crematorium? Angelos Tanagras speaks about the soul - 1936",
+      "author": "K. Vovolinis (Eleftheros Anthropos)",
+      "date": "1936-01-21",
+      "excerpt": "On the occasion of the debate on founding a crematorium in Athens, the president of the Greek Society for Psychical Research, Angelos Tanagras, comes out against cremation: he speaks of psychometry, of crime scenes where mediums see the event played out again, and of “something that remains” after death.",
+      "image": {
+        "src": "/images/efimerides/tha-idrythei-krematorio-stin-athina-o-tanagras-gia-tin-psychi-1936.webp",
+        "alt": "The headline “Will a crematorium finally be founded in Athens? – Mr Tanagras speaks about the soul” in Eleftheros Anthropos, 21 January 1936"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "INSTEAD OF BURIAL, INCINERATION"
+        },
+        {
+          "type": "text",
+          "value": "Will a “crematorium” finally be founded in Athens?"
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras speaks about the soul"
+        },
+        {
+          "type": "text",
+          "value": "“If it really exists, it cannot… be burned; but violent transformations must be avoided”"
+        },
+        {
+          "type": "heading",
+          "value": "He opposes the cremation of the dead"
+        },
+        {
+          "type": "text",
+          "value": "What would those engaged in psychical research think of the question that has arisen, the founding of a “crematorium”, and how would they describe the cremation of the dead? Necessary or not?"
+        },
+        {
+          "type": "text",
+          "value": "The science of psychophysiology, although still in its beginnings, has nevertheless taken certain positive steps, so that its own views on the question of founding a “crematorium” are equally interesting, all the more since they extend beyond the material world."
+        },
+        {
+          "type": "text",
+          "value": "Yesterday, therefore, we put the relevant questions to the president of the Greek Society for Psychical Research, Mr Angelos Tanagras, who, as you will see, is against the cremation of the dead and bases his views on the data that psychophysiological science has so far."
+        },
+        {
+          "type": "text",
+          "value": "— In psychophysiology, Mr Tanagras told us, there is a phenomenon called “psychometry”. Just as the magnet has the power to move metals, so too from the body there issues an emission that impregnates not only the clothes, the jewels and everything else a person wears, but also the whole surrounding environment. This phenomenon was studied a hundred years ago by the American professor Buchanan."
+        },
+        {
+          "type": "text",
+          "value": "Psychometry"
+        },
+        {
+          "type": "text",
+          "value": "And he explained to us more clearly:"
+        },
+        {
+          "type": "text",
+          "value": "“Mediums, when asked about some person, answer more easily when they have some object belonging to him. This phenomenon was studied by Buchanan, who discovered the impregnation."
+        },
+        {
+          "type": "text",
+          "value": "“The study of this phenomenon has shown that the dynamic impregnation seems to retain some memory, because psychometric mediums, by touching objects unknown to them, can with a high rate of success describe their owner."
+        },
+        {
+          "type": "text",
+          "value": "“Professor Fischer of the University of Prague, who specialised in the application of psychometry to criminology for the discovery of culprits, announced at the 3rd International Congress of Paris astounding experiments in which mediums, by touching weapons with which crimes had been committed or letters written by people who had died, described in detail the crimes, the character of the dead person and the scene in which the letter was written or the crime committed."
+        },
+        {
+          "type": "text",
+          "value": "“This phenomenon is demonstrated at our Society with Charcot's experiment.”"
+        },
+        {
+          "type": "text",
+          "value": "Something remains…"
+        },
+        {
+          "type": "text",
+          "value": "And the president of the Greek Society for Psychical Research continues:"
+        },
+        {
+          "type": "text",
+          "value": "— “In places where crimes took place and where people were buried who died a violent death or with a powerful fixed idea — ‘monoideism’, that is, love, hatred, avarice and so on — most curious phenomena have been observed when mediums approached. These phenomena consist either in the repetition of the scene of the crime or in the dead appearing to wander in that place — the miser, say, counting his money, the jealous man in the places where the object of his adoration lived, and so on."
+        },
+        {
+          "type": "text",
+          "value": "“The scenes appear like a drama. It is of course a matter of the influence of the idea upon some form of matter. By ‘idea’ we mean the memory of the impregnation, which we mentioned. We do not know whether the memory of the impregnation is affected by the approach of the medium and produces the phenomenon or whether, on the contrary, it shapes the psychodynamic emission of the medium, which is stimulated by the existing impregnation. It should be noted that these phenomena have been very well known since the most ancient times, and that the psychodynamic emission was named ‘Somatoeides’ [‘the corporeal’] by Plato.”"
+        },
+        {
+          "type": "heading",
+          "value": "Against cremation"
+        },
+        {
+          "type": "text",
+          "value": "“Of course, our knowledge of these phenomena — Mr Tanagras continues — cannot serve for a complete formulation of the question. Science has only just begun to study them. What is paramount, however, is the fact that something remains, at least for a certain time after death, in places where people were buried who died violently or with monoideisms."
+        },
+        {
+          "type": "text",
+          "value": "“For this reason, then, and given our complete ignorance of any certain explanation of the phenomena I mentioned, I think that the violent and abrupt transformations of the dead organism, such as incineration, should not be accepted."
+        },
+        {
+          "type": "text",
+          "value": "“Besides, we see that nature too in this matter does not bring about an abrupt, but a very slow decomposition."
+        },
+        {
+          "type": "text",
+          "value": "“As to whether the soul follows the adventures of the body after death, my answer is that it is not yet known whether a soul exists and what it is, if it does exist. But if a soul really does exist, then it certainly cannot be burned on the pyre."
+        },
+        {
+          "type": "text",
+          "value": "“In any case, I am against the incineration of the dead, which I do not consider advisable, since everything is still unknown and unexplored.”"
+        },
+        {
+          "type": "text",
+          "value": "As you see, then, psychophysiology opposes the cremation of the dead, waiting for the things that are conjectured to exist to be proved experimentally. But when will it be possible to prove them? Unknown. So much for the psychophysiological view."
+        },
+        {
+          "type": "text",
+          "value": "Next, however, we shall see the other views on the question."
+        },
+        {
+          "type": "text",
+          "value": "K. VOVOLINIS"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Eleftheros Anthropos",
+          "title": "Eleftheros Anthropos newspaper",
+          "year": "1936",
+          "date": "21.01.1936",
+          "page": "p. 2",
+          "details": "“Cremation instead of burial”"
+        }
+      ],
+      "tags": [
+        "crematorium",
+        "cremation",
+        "soul",
+        "psychometry",
+        "Angelos Tanagras",
+        "medium",
+        "haunted places",
+        "monoideism",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Tanagras on the soul, death and cremation (1936) | haunted.gr",
+        "metaDescription": "Athens, 1936: Angelos Tanagras opposes cremation. He speaks of psychometry, of haunted crime scenes replayed before mediums and of what remains after death.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/tha-idrythei-krematorio-stin-athina-o-tanagras-gia-tin-psychi-1936",
+        "keywords": [
+          "psychometry",
+          "haunted crime scenes",
+          "Angelos Tanagras soul",
+          "cremation Greece history",
+          "psychical research death"
+        ]
+      }
+    },
+    {
+      "id": 756,
+      "slug": "yparchei-psychiki-therapeftiki-energeia-psychovolia-tanagras-1937",
+      "title": "Is there a psychic healing energy? Angelos Tanagras on “healers” and psychobolia - 1937",
+      "author": "K. Vovolinis (Eleftheros Anthropos)",
+      "date": "1937-09-13",
+      "excerpt": "A girl in a village of Macedonia heals the sick and people speak of “holiness”. The president of the Greek Society for Psychical Research, Angelos Tanagras, explains the “healers”, the women who lift the evil eye and the miracles of the shrines by suggestion and psychobolia — and recounts how a young woman fed for six months through a tube opened her mouth after a simple suggestion at the Society's offices.",
+      "image": {
+        "src": "/images/efimerides/yparchei-psychiki-therapeftiki-energeia-psychovolia-tanagras-1937.webp",
+        "alt": "The headline “Is there a psychic healing energy?” with a photograph of eyes and the caption “The power of psychobolia is emitted mainly through the gaze”, Eleftheros Anthropos, 13 September 1937"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "SCIENCE AND MYSTERIOUS PHENOMENA"
+        },
+        {
+          "type": "text",
+          "value": "IS THERE A PSYCHIC HEALING ENERGY?"
+        },
+        {
+          "type": "text",
+          "value": "HOW THE POWER OF THE “HEALERS” IS EXPLAINED"
+        },
+        {
+          "type": "text",
+          "value": "The privileged individuals who exert a mysterious influence on the sick and achieve their cure. – The “historical facts” and the unexplained miracles. – Suggestion, autosuggestion and psychic “dynamolysis”."
+        },
+        {
+          "type": "text",
+          "value": "THE PRESIDENT OF THE GREEK SOCIETY FOR PSYCHICAL RESEARCH, MR TANAGRAS, SPEAKS"
+        },
+        {
+          "type": "text",
+          "value": "Is there a psychic healing energy?"
+        },
+        {
+          "type": "text",
+          "value": "This question has been asked countless times until now, and mainly in the cases where various individuals, endowed with “supernatural powers”, manage to cure — without any medicine or scientific intervention — their suffering fellow human beings. Not long ago, in a small village of Macedonia, a certain girl succeeded in saving several sick fellow villagers, so that people began to talk of her “holiness”!"
+        },
+        {
+          "type": "text",
+          "value": "But the girl of Macedonia is not the only case in Greece. Individuals with healing abilities have appeared from time to time in various parts of our country — as in the whole world — with one difference, however: that the causes of their “supernatural” powers had not been explained — apart from the simple explanations, or rather… misunderstandings, of the people — and that, moreover, they were often disputed and attributed to “charlatanism” and so on."
+        },
+        {
+          "type": "text",
+          "value": "But now that science has begun to interpret every “psychic energy”, it could not fail to concern itself with the “healers” too. And so one more dark veil is lifted from the “mysteries of the soul”, and things are interpreted which until a short time ago were thought to belong to spheres that cannot be investigated."
+        },
+        {
+          "type": "text",
+          "value": "But how are the psychic healing energies explained?"
+        },
+        {
+          "type": "text",
+          "value": "The answer is given by the president of the Greek Society for Psychical Research, Mr A. Tanagras, who, however, first of all establishes something which, although it is “as clear as daylight”, is always disputed by the “eternal doubting Thomases”:"
+        },
+        {
+          "type": "text",
+          "value": "— That from old times cures have been recorded through the personal influence of privileged individuals, says Mr Tanagras, is indisputable. History has preserved for us countless such cures, either in the form of historical events, which had a strong wider impact, or in the form of miracles of the various religions."
+        },
+        {
+          "type": "text",
+          "value": "“That from old times too there have been ‘healers’, that is, individuals endowed with healing power, has been known ever since human history has existed; and even today the magicians of savage peoples — who are more or less mediums with clairvoyant or dynamolytic properties, by which they impose themselves — often perform cures that leave scientific doctors amazed.”"
+        },
+        {
+          "type": "text",
+          "value": "And Mr Tanagras continues:"
+        },
+        {
+          "type": "text",
+          "value": "— Besides, it is enough to mention the miracles of Lourdes, of Tinos and of the various shrines of all religions — the tooth of Buddha in Ceylon, the miracles of Mecca and so on — for there to be no dispute."
+        },
+        {
+          "type": "text",
+          "value": "“Moreover, similar cures by psychic dynamolysis are used in all latitudes and in all small settlements by the women who lift the evil eye — individuals who happened to notice their property and exercise it without material reward, but simply ‘to do good’.”"
+        },
+        {
+          "type": "text",
+          "value": "— But how can these “miracles” be explained, Mr President?"
+        },
+        {
+          "type": "text",
+          "value": "— Ever since telekinetic phenomena and their scientific explanation were discovered, these cures, like the evil eye — psychobolia — have ceased to belong to the circle of traditions which one may pass by with a light conscience, and are no longer attributed to autosuggestion."
+        },
+        {
+          "type": "text",
+          "value": "“Naturally, telekinetic phenomena have not yet become the common property of intellectuals, because they began to be studied scientifically only fifty years ago. So there are those who dispute them, but this has no importance, since all the discoveries made to this day met the same fate at their beginning. Was not Pasteur too called a quack and a charlatan?”"
+        },
+        {
+          "type": "text",
+          "value": "— To what are the healing effects of psychic dynamolysis, or “psychobolia” as you, Mr Tanagras, have named this phenomenon, scientifically attributed?"
+        },
+        {
+          "type": "text",
+          "value": "— The foundations on which the probability of a healing effect of psychic dynamolysis can rest are, on the one hand, the phenomena of autosuggestion and suggestion and, on the other, the possibility of a direct and immediate effect of psychobolia on living tissues — even in organic lesions — so as to bring about their cure."
+        },
+        {
+          "type": "text",
+          "value": "And the president of the Greek Society for Psychical Research continues:"
+        },
+        {
+          "type": "text",
+          "value": "— The matter of suggestion has been the property of science since the last century; psychiatry in general makes use of it, and on it are based the methods of Coué, of “Christian Science” and so on, although their applications are limited. For in order for a suggestion to succeed and bring about the cure, suitable ground is needed: the ailment must be of a spastic, hysterical form — hysterical paralysis, blindness and so on — and the sufferer must be receptive to suggestion. Then, by the powerful influence of suggestion, the spasm is released and ailments sometimes of many years' standing, which had resisted every means of treatment, are cured as if by a miracle — “Take up thy bed, and walk”!"
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras mentions a great many cases of cure by suggestion, among them the following characteristic one: Miss Olga Kalyvitou, niece of the former inspector of the City Police, suffered from a “spasm of the masseter muscles”, which made her feeding exceedingly difficult — since for six months she took her food through a tube."
+        },
+        {
+          "type": "text",
+          "value": "On a chance visit of hers to the offices of the Greek Society for Psychical Research it was found that she was not only hypnotisable but also receptive to suggestion. And with a simple suggestion she opened her mouth at once, as the spasm that had resisted every treatment was released!"
+        },
+        {
+          "type": "text",
+          "value": "— But just as in hysterical blindness and so on suggestion brings about the release of the spasm and the normal functioning of the organ, concludes Mr Tanagras, so it can also provoke the nervous contraction of weakened nerves and restore circulation in slackened blood vessels. In this case it is a matter of the “dynamolyte”: that is, of the part of the creative energy which, when released under certain conditions by some privileged individuals, affects the tissues even in lesions and brings healing results."
+        },
+        {
+          "type": "text",
+          "value": "As you see, then, science has today explained something else that was thought to be sunk in deep darkness: the mystery of “psychic healing energy”."
+        },
+        {
+          "type": "text",
+          "value": "Vov."
+        },
+        {
+          "type": "text",
+          "value": "[Photograph caption:] The power of psychobolia is emitted mainly through the gaze."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Eleftheros Anthropos",
+          "title": "Eleftheros Anthropos newspaper",
+          "year": "1937",
+          "date": "13.09.1937",
+          "page": "pp. 3–4",
+          "details": "Column “Science and the mysterious phenomena”"
+        }
+      ],
+      "tags": [
+        "psychobolia",
+        "healers",
+        "suggestion",
+        "autosuggestion",
+        "evil eye",
+        "xematiasma",
+        "miracles",
+        "Angelos Tanagras",
+        "Macedonia",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Psychobolia and psychic healers – Tanagras (1937) | haunted.gr",
+        "metaDescription": "What is psychobolia? In 1937 Angelos Tanagras explains psychic healers, the Greek evil eye and shrine miracles by suggestion and the release of psychic energy.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/yparchei-psychiki-therapeftiki-energeia-psychovolia-tanagras-1937",
+        "keywords": [
+          "psychobolia",
+          "psychic healing Greece",
+          "Angelos Tanagras",
+          "evil eye cure",
+          "faith healers",
+          "miracles of Tinos",
+          "psychic healers"
+        ]
+      }
+    },
+    {
+      "id": 758,
+      "slug": "liges-aktines-fotos-ston-skoteino-kosmo-ton-psychikon-fainomenon-voudouris-1939",
+      "title": "A few rays of light on the dark world of psychical phenomena – Takis Voudouris - 1939",
+      "author": "Takis Voudouris (Anagennisis of Trikala)",
+      "date": "1939-12-29",
+      "excerpt": "An “experimenter” from Trikala explains to the readers of Anagennisis what psychical phenomena are and how they were classified at the 1935 international congress in Oslo, where Angelos Tanagras was president, gives Richet's definition and describes who become mediums — and why, according to one view, there are so many of them in Poland.",
+      "image": {
+        "src": "/images/efimerides/liges-aktines-fotos-ston-skoteino-kosmo-ton-psychikon-fainomenon-voudouris-1939.webp",
+        "alt": "The article “A few rays of light on the dark world of psychical phenomena” by Takis Voudouris on the front page of Anagennisis of Trikala, 29 December 1939"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "A FEW RAYS OF LIGHT ON THE DARK WORLD OF PSYCHICAL PHENOMENA"
+        },
+        {
+          "type": "text",
+          "value": "People in general follow the various psychical phenomena with distrust, doubts, suspicions and hesitation. And distrustful as we are, we attribute them to chance; whereas, if we pay attention to ourselves and observe our daily life, we shall see that most of the various incidents that happen to us are themselves also a psychical manifestation, based on some unknown and subconscious energy."
+        },
+        {
+          "type": "heading",
+          "value": "The phenomena and their classification"
+        },
+        {
+          "type": "text",
+          "value": "Psychical phenomena have been classified in many and various ways, but always imperfectly, because of the very nature of the phenomena. At the last International Congress, which took place in September 1935 in Oslo, Norway, and at which the honorary position of president was held by the president of the Greek Society for Psychical Research, Mr A. Tanagras, they confined themselves, in this respect, to distinguishing psychical phenomena into mental and physical."
+        },
+        {
+          "type": "text",
+          "value": "The mental ones include the two large groups of telepathy and hyperaesthesia or clairvoyance, and the group of personation. The physical ones — phenomena due to a cause that lies in the living body, under the influence of the spirit — include the phenomena of telergy; in short, the mechanical, physical and chemical effects of psychic force, which moulds animate forms and which is attributed to the phenomenal image of life."
+        },
+        {
+          "type": "text",
+          "value": "The great Richet gives the following definition: “Psychical science is the science whose object is phenomena, physical or psychological, due to unknown forces which appear endowed with intelligence or with properties of the mind”."
+        },
+        {
+          "type": "heading",
+          "value": "What mediums are"
+        },
+        {
+          "type": "text",
+          "value": "A medium is a living being, human or animal, that produces or assists psychical phenomena. In the human race there are mediums of all ages, from childhood to old age. The property may function continuously or at intervals. It may be the result of hereditary transmission or may appear suddenly. It may also acquire great regularity in some critical circumstances and disappear again gradually or suddenly. Illness and sexual activity can cause it to appear. It does not depend on sex, degree of intelligence or age; it is, however, more evident in sleepwalkers, in hysterics and generally in persons suffering from psychoses."
+        },
+        {
+          "type": "text",
+          "value": "In Poland mediums are numerous, and this is explained, in the opinion of many scientists, by the fact that in that country the Holy Inquisition was very little active in the Middle Ages, whereas in France and Spain thousands of mediums were burned on the charge of being possessed and sorcerers. It is probable that the property of mediumship was more frequent among savages than in civilised societies."
+        },
+        {
+          "type": "text",
+          "value": "Takis Voudouris"
+        },
+        {
+          "type": "text",
+          "value": "Experimenter"
+        },
+        {
+          "type": "text",
+          "value": "Honorary member of the Psychosociological Society"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Anagennisis (daily, Trikala)",
+          "title": "Anagennisis (daily, Trikala) newspaper",
+          "year": "1939",
+          "date": "29.12.1939",
+          "page": "p. 1"
+        }
+      ],
+      "tags": [
+        "psychical phenomena",
+        "medium",
+        "telepathy",
+        "clairvoyance",
+        "telergy",
+        "Charles Richet",
+        "Angelos Tanagras",
+        "Oslo congress 1935",
+        "Trikala",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Thessaly",
+        "Trikala"
+      ],
+      "mainArea": "Thessaly",
+      "subLocation": "Trikala",
+      "lat": 39.5557,
+      "lng": 21.7679,
+      "seo": {
+        "metaTitle": "What are psychical phenomena? A Greek view (1939) | haunted.gr",
+        "metaDescription": "Trikala, Greece, 1939: Takis Voudouris explains telepathy, clairvoyance and mediums, Richet's definition and the 1935 Oslo congress chaired by Angelos Tanagras.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/liges-aktines-fotos-ston-skoteino-kosmo-ton-psychikon-fainomenon-voudouris-1939",
+        "keywords": [
+          "Oslo congress psychical research 1935",
+          "Charles Richet definition",
+          "mediums in Poland",
+          "psychical phenomena Greece",
+          "Takis Voudouris"
+        ]
+      }
+    },
+    {
+      "id": 762,
+      "slug": "kyma-ypnotiston-kai-fakiron-stin-athina-i-stavrosi-tou-morsy-1932",
+      "title": "A wave of hypnotists and fakirs in Athens: the “crucifixion” of Morsy - 1932",
+      "author": "K. Faltaits (Eleftheros Anthropos)",
+      "date": "1932-11-03",
+      "excerpt": "The hypnotist Morsy —the former actor Chr. Mourkidis— asks to be crucified before the Athenian public, the “fakir” Chantecler offers to hang his 14-year-old daughter, and Angelos Tanagras gives a warning, recalling the Armenian fakir Saynto who was burned alive at a show in Larissa.",
+      "image": {
+        "src": "/images/efimerides/kyma-ypnotiston-kai-fakiron-stin-athina-i-stavrosi-tou-morsy-1932.webp",
+        "alt": "The report “A wave of hypnotists and fakirs in Athens!” with the photograph of Chantecler (Takis Voudouris), on the second page of Eleftheros Anthropos, 3 November 1932"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "After Morsy's proposal"
+        },
+        {
+          "type": "text",
+          "value": "A WAVE OF HYPNOTISTS AND FAKIRS IN ATHENS!"
+        },
+        {
+          "type": "text",
+          "value": "If Morsy is “crucified”, another threatens to hang his daughter without her coming to… any harm – The burning of a fakir in Larissa"
+        },
+        {
+          "type": "text",
+          "value": "More perhaps even than the political situation, a large part of the Athenian public is occupied these days with the question of the crucifixion of the hypnotist Morsy."
+        },
+        {
+          "type": "text",
+          "value": "As is known, the hypnotist Morsy, who is none other than the former actor Chr. Mourkidis, has upset public opinion with this strange demand which he expressed:"
+        },
+        {
+          "type": "text",
+          "value": "—I want you to crucify me before the Athenian public. Nothing will happen to me. I shall deaden my flesh myself and I shall not feel the pain."
+        },
+        {
+          "type": "text",
+          "value": "Yesterday, for almost the whole day, Mr Morsy had interviews with journalists, actors, curious people, various spiritualists and with the President of the Greek Society for Psychical Research, Mr Tanagras."
+        },
+        {
+          "type": "text",
+          "value": "—I want you to crucify me, Mr Morsy insisted. I shall hypnotise myself and I shall not feel pain."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras tried to prove to him how dangerous the experiment is."
+        },
+        {
+          "type": "text",
+          "value": "—If you lose your nerve, he told him, if at the moment they are nailing you or while you are nailed to the cross the power of autosuggestion abandons you, what will become of you then? The public will consider you a charlatan, and woe betide you."
+        },
+        {
+          "type": "text",
+          "value": "Mr Morsy insisted that his courage would not abandon him and that the power of his self-hypnosis would not be exhausted at the hour of the crucifixion, and there matters rested. Mr Morsy seemed somewhat convinced that, if the experiment of the crucifixion were to take place, it ought rather to be done in a limited circle of spectators: that is, with a few doctors, journalists and members of the Greek Society for Psychical Research, under the scientific supervision of Mr Tanagras. But despite Mr Morsy's apparent retreat from his original idea of being crucified before thousands of people, the hypnotist was still saying until last night that he must be crucified before the public."
+        },
+        {
+          "type": "text",
+          "value": "But in Athens there are other hypnotists or fakirs too, all Greek by race and origin, who nevertheless hide behind foreign pseudonyms, and who considered that Mr Morsy's trophy —even if theoretical— should not leave them at peace."
+        },
+        {
+          "type": "text",
+          "value": "Thus one of them, Chantecler —the fakir's pseudonym of the actor Mr Takis Voudouris— declared most categorically yesterday the following:"
+        },
+        {
+          "type": "text",
+          "value": "—If Morsy is crucified and stays hanging on the cross for two minutes, I am willing to hang my daughter Zoitsa by the neck, without her coming to any harm."
+        },
+        {
+          "type": "text",
+          "value": "Mr Voudouris made these statements at the “Omonoia” coffee house and repeated them to the journalists. But what, first of all, is Mr Chantecler? An actor and hypnotist, who gives hypnotic shows by hypnotising his fourteen-year-old daughter Zoitsa, who is a very good telepathic medium."
+        },
+        {
+          "type": "heading",
+          "value": "What Mr Tanagras says"
+        },
+        {
+          "type": "text",
+          "value": "Chantecler lives with his daughter in the Neos Kosmos district. Zoitsa is a thin little girl, almost sickly, who often serves in her father's experiments. But is it possible for a person to be hanged and not strangled? The father says yes. The daughter keeps silent, frightened. She cannot know anything. Mr Tanagras, however, tells us that such experiments must not be allowed to take place."
+        },
+        {
+          "type": "text",
+          "value": "—Crucifixion is possible, Mr Tanagras explains, and has succeeded elsewhere; about hanging I know nothing. But above all, in no case should experiments on the frail Zoitsa be allowed, neither in a limited nor in a wide circle; she is a very sickly girl. Neither the police nor anyone else must allow this."
+        },
+        {
+          "type": "text",
+          "value": "—And as for Mr Morsy?"
+        },
+        {
+          "type": "text",
+          "value": "—I told you that only in a limited circle would it be possible for the experiment of the crucifixion to take place, and then again with great danger. The anaesthesia of the flesh by self-hypnosis and the abolition of pain are absolutely possible, but it is not easy for the self-hypnotised person to hold out to the end. And that is the great danger. That is why such experiments must be done only before scientists and journalists, who will judge scientifically both the successful and the unsuccessful outcome of the experiment."
+        },
+        {
+          "type": "heading",
+          "value": "Burned alive"
+        },
+        {
+          "type": "text",
+          "value": "As an example of how dangerous these experiments are, Mr Tanagras mentions to us the burning and death of the Armenian fakir Saynto, which happened two years ago in Larissa, at a show. The unfortunate Saynto put on a shirt soaked in alcohol and set fire to it. But he had not managed to anaesthetise his body by autosuggestion, and his flesh caught fire. The man burned almost like a torch and died in horrible pain."
+        },
+        {
+          "type": "text",
+          "value": "The same experiment, but only with a little alcohol poured on cotton, had been performed earlier by Saynto before Mr Tanagras, and he had burned his mouth and jaw. Mr Tanagras had then advised him not to attempt any other such experiment, but the Armenian fakir did not listen and paid for his daring with his own life."
+        },
+        {
+          "type": "text",
+          "value": "But the famous Tahra Bey too, who, it should be noted, continues to triumph in France today, had attempted to burn himself with alcohol at a show he was giving in Athens, and was singed; he was saved only because the alcohol was heavily watered down."
+        },
+        {
+          "type": "heading",
+          "value": "The other hypnotists"
+        },
+        {
+          "type": "text",
+          "value": "Of the other hypnotists and fakirs whom we saw last night —and there are quite a few, as we said, who even give shows in the provinces or in Athens as well— only Mr Gilbert told us that Mr Morsy's experiment seems to him very difficult, although he does not rule out that it may be possible. He thinks, however —and this is his opinion— that Mr Morsy could not be crucified. On the contrary, the fakir Mr Ego and the fakir Malibe declared to us that they consider their colleague Morsy worthy of crucifixion."
+        },
+        {
+          "type": "text",
+          "value": "K. FALTAITS"
+        },
+        {
+          "type": "text",
+          "value": "The Chief of Police, Mr Papadimitriou, yesterday instructed the district medical officer, Mr Makridis, to examine the hypnotist Morsy and to pronounce whether he can perform the experiment of the “crucifixion”, for which he has asked the police for a permit. In any case the police will not grant him the permit."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Eleftheros Anthropos",
+          "title": "Eleftheros Anthropos newspaper",
+          "year": "1932",
+          "date": "03.11.1932",
+          "page": "p. 2"
+        }
+      ],
+      "tags": [
+        "hypnotism",
+        "fakirs",
+        "autosuggestion",
+        "Morsy",
+        "Chantecler",
+        "Takis Voudouris",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "telepathy",
+        "Larissa",
+        "Athens"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "The hypnotist who asked to be crucified (1932) | haunted.gr",
+        "metaDescription": "Athens, 1932: the hypnotist Morsy asks to be crucified in public, a rival offers to hang his own daughter, and Angelos Tanagras warns of a fakir's death.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/kyma-ypnotiston-kai-fakiron-stin-athina-i-stavrosi-tou-morsy-1932",
+        "keywords": [
+          "hypnotist crucifixion Athens 1932",
+          "fakir Greece",
+          "Tahra Bey",
+          "self-hypnosis",
+          "Angelos Tanagras"
+        ]
+      }
+    },
+    {
+      "id": 763,
+      "slug": "ta-psychika-mystiria-me-aformi-ta-fainomena-tis-gargarettas-1936",
+      "title": "The psychic mysteries: on the occasion of the spiritualist phenomena in Gargaretta - 1936",
+      "author": "K. Faltaits (I Ethniki)",
+      "date": "1936-09-13",
+      "excerpt": "On the occasion of the phenomena in Gargaretta, I Ethniki explains why August, September and October are “the season of ghosts”, recalls the spiritualist society “Charavgi” of Chr. Dimaratos and describes how Tanagras and the Greek Society for Psychical Research made educated Greeks stop laughing.",
+      "image": {
+        "src": "/images/efimerides/ta-psychika-mystiria-me-aformi-ta-fainomena-tis-gargarettas-1936.webp",
+        "alt": "The report “The psychic mysteries – On the occasion of the spirit phenomena in Gargaretta” with a photograph of a hypnotised medium, on the third page of I Ethniki, 13 September 1936"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE PSYCHIC MYSTERIES"
+        },
+        {
+          "type": "text",
+          "value": "ON THE OCCASION OF THE SPIRITUALIST PHENOMENA IN GARGARETTA"
+        },
+        {
+          "type": "text",
+          "value": "The three months of August, September and October make up the season of… ghosts – Events that remain unexplained by science – Characteristic incidents"
+        },
+        {
+          "type": "heading",
+          "value": "Strange phenomena in the provinces"
+        },
+        {
+          "type": "text",
+          "value": "There are seasons of spiritualist phenomena. September, as well as August and October, must be regarded as the season or the period in which most ghosts appear. It is curious, and no explanation has been given for this fact: how is it, that is, that most spiritualist phenomena occur in the autumn period?"
+        },
+        {
+          "type": "text",
+          "value": "Today, with the phenomena in Gargaretta, the general interest in the mysterious phenomena thought to come from the beyond has begun to grow lively. And tomorrow we shall have an increase, a growth of the interest, because spiritualist phenomena are contagious. Athens will mobilise Piraeus spiritually, Piraeus will mobilise Patras, Patras Kalamata, and so forth. We may see the phenomena extend to Central Greece, to Thessaly, to Macedonia, to the islands."
+        },
+        {
+          "type": "text",
+          "value": "It is the season that brings it, and it is also imitation. For ghosts too are imitators. When one phenomenon has manifested itself, a second is then observed, and a third, and a fifth, and a tenth. And not phenomena that are created falsely, but phenomena ascertained by people who are serious in every respect."
+        },
+        {
+          "type": "heading",
+          "value": "Ghosts in Greece"
+        },
+        {
+          "type": "text",
+          "value": "In recent years there has been in Greece a growing belief in spiritualist or psychical or psycho-spiritualist phenomena. The older distrust is tending to disappear, and we are returning to the time of sixty and fifty years ago, when spiritualism was, that time too, very much in fashion."
+        },
+        {
+          "type": "text",
+          "value": "Today there are many learned students of spiritualist phenomena. The “Greek Society for Psychical Research” has given a very great impetus. But before the “Society for Psychical Research” too we had the spiritualist organisation “Charavgi” [“Dawn”], which did much to cultivate spiritualism in Greece, scientifically and practically."
+        },
+        {
+          "type": "text",
+          "value": "The “Charavgi” Association, under the presidency of Mr Chr. Dimaratos, also published a magazine for many years, as well as special small books of spiritualist and psycho-spiritualist content."
+        },
+        {
+          "type": "text",
+          "value": "In general, thanks to these two associations, a great impetus was given to the spiritualist movement of Athens and the provinces, in the scientific field. Unfortunately the “Charavgi” Association did not survive, while the “Society for Psychical Research”, with very great activity thanks to its president, the physician Mr Tanagras, managed to acquire international standing. It is also owing to the “Society for Psychical Research” that an international congress of psychical research was convened in Athens four years ago, in which the best-known and most authoritative psychical researchers of Europe took part."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras's contribution to the questions that lie outside the jurisdiction of materialism has been great; astounding, we would say. His presence in the various parts of Greece where strange or mysterious phenomena were observed contributed to making educated people too begin to mock these things less."
+        },
+        {
+          "type": "text",
+          "value": "In former times educated Greeks, or those who pretended to be educated, used to mock. It was impossible to speak of some unexplained phenomenon without provoking the comments of the educated class. And the uneducated people too began to doubt. The old faith of the people was breaking, because the “lettered” did not believe. And since those jeered, the villager or the man of the people, so as not to be thought naive and backward, jeered too."
+        },
+        {
+          "type": "text",
+          "value": "Thus a wave of distrust was created, which did not help research. The researchers did not dare to speak, and spiritualism in Greece fell into obscurity for a long time. The ghosts did not dare to appear. No one dared to open a scientific discussion, for fear of being thought unscientific."
+        },
+        {
+          "type": "heading",
+          "value": "Spiritualism in Greece and elsewhere"
+        },
+        {
+          "type": "text",
+          "value": "Today things have changed, thanks to the scientific way in which Mr Tanagras and his other collaborators work. The events, both in Athens and in the provinces, are studied and checked. Educated people no longer laugh as they once did. There are even classes who believe and have the courage to say so."
+        },
+        {
+          "type": "text",
+          "value": "Besides, the materialist theory is no longer in fashion. Its scientific prestige has been shattered. The idea that everything is due to matter and that force is matter, something impossible, does not find many supporters today. Today it is accepted that force is the original state of matter and that matter is nothing other than a condensation of force."
+        },
+        {
+          "type": "text",
+          "value": "The theory, that is, has been overturned. What was formerly considered the beginning is now considered the end. The cause has become the effect and the effect the cause. That is why, moreover, the spiritualist phenomena that occur in Greece now receive the attention of many Greek scientists, especially our doctors, whereas before they received them only with irony."
+        },
+        {
+          "type": "text",
+          "value": "K. FALTAITS"
+        },
+        {
+          "type": "text",
+          "value": "[On the page are two photographs: “A medium in a state of hypnosis” and “The famous ‘little table’”.]"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Ethniki",
+          "title": "I Ethniki newspaper",
+          "year": "1936",
+          "date": "13.09.1936",
+          "page": "p. 3"
+        }
+      ],
+      "tags": [
+        "spiritualism",
+        "ghosts",
+        "psychical phenomena",
+        "Gargaretta",
+        "Charavgi",
+        "Christos Dimaratos",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "medium",
+        "table-turning"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Greece's season of ghosts: spiritualism in 1936 | haunted.gr",
+        "metaDescription": "Athens, 1936: why ghosts in Greece appear in autumn, the spiritualist society Charavgi, and how the Greek Society for Psychical Research won over sceptics.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/ta-psychika-mystiria-me-aformi-ta-fainomena-tis-gargarettas-1936",
+        "keywords": [
+          "ghosts in Greece",
+          "Greek spiritualism history",
+          "haunted Athens Gargaretta",
+          "Greek Society for Psychical Research",
+          "seance Greece"
+        ]
+      }
+    },
+    {
+      "id": 764,
+      "slug": "ta-psychika-fainomena-i-peiramatiki-tilepatheia-voudouris-1939",
+      "title": "Psychical phenomena: Experimental telepathy – Takis Voudouris - 1939",
+      "author": "Takis Voudouris (Thessaliki Foni, Karditsa)",
+      "date": "1939-11-17",
+      "excerpt": "On the day the “experimenter” Takis Voudouris gave a scientific meeting at the Titania cinema of Karditsa, Thessaliki Foni published on its front page his article on telepathy: the lentils you think of at the same moment as your wife, the brain as transmitter and receiver, and the telepathy experiments of Tanagras's Greek Society for Psychical Research between Athens, Berlin, London and Brussels.",
+      "image": {
+        "src": "/images/efimerides/ta-psychika-fainomena-i-peiramatiki-tilepatheia-voudouris-1939.webp",
+        "alt": "The article “Psychical phenomena – Experimental telepathy” by Takis Voudouris on the front page of Thessaliki Foni, 17 November 1939"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "PSYCHICAL PHENOMENA – EXPERIMENTAL TELEPATHY"
+        },
+        {
+          "type": "text",
+          "value": "In recent years an intensive investigation has begun into the various psychical phenomena presented by certain organisms, with the aim of ascertaining them and, as far as possible, explaining them."
+        },
+        {
+          "type": "text",
+          "value": "Unfortunately, however, all those who are seriously engaged with psychical phenomena have indeed given us some relative explanation, but without being able to assure us what cause produces them. All accept an enormous force, with many strange properties, which acts and feels outside the limits of the body; to this force Science today turns all its attention, and names it the subconscious."
+        },
+        {
+          "type": "text",
+          "value": "Does one mind influence another from a distance?"
+        },
+        {
+          "type": "text",
+          "value": "The various psychical phenomena, especially those of telepathy, spontaneous and experimental, have set science the question whether it is possible for one mind to influence another from a distance. Most people attribute these phenomena to coincidences and reject them without discussion, without studying them; but the phenomena themselves come to prove to us that they are anything but coincidental."
+        },
+        {
+          "type": "text",
+          "value": "Spontaneous telepathy cannot be disputed by anyone today, because, if we observe our daily life with some attention, we shall see many phenomena of spontaneous telepathy. For example, we are thinking of some friend of ours who is in Athens and talking about him with our company; but not much time passes and, while we are certain that our friend is in Athens, suddenly we see him before us. Such telepathic phenomena are countless."
+        },
+        {
+          "type": "text",
+          "value": "And something else. In the morning, as soon as your wife or your mother or your sister gets up, her first concern is to ask the master of the house what they are to cook, and she comes and says to you: “Shall we cook lentils today?” You are astonished to hear of this dish, because at that very moment you too were thinking of the same dish, and you say to her: “That is exactly what I wanted to tell you”. I could mention to you very many such things from our daily life, but I consider it superfluous, because almost all of us have experienced such phenomena."
+        },
+        {
+          "type": "text",
+          "value": "But what is going on, that this phenomenon should happen to us? The human brain, say various distinguished scientists, is at the same time a good transmitter and receiver. It can send and receive images and shapes; therefore one mind can act from a distance on another without the usual mediation of the senses."
+        },
+        {
+          "type": "text",
+          "value": "“There is nothing unscientific”, says the famous Flammarion, “nothing romantic, in accepting that a thought can act from a distance on a brain. Make the string of a violin or a piano sound, and at some distance another string of a violin or piano will vibrate and give out a sound; the undulation of the air is transmitted invisibly. Every living creature is a dynamic focus”, he says; “our thought is a dynamic act, there is no thought without the corresponding vibration of the brain. What is extraordinary if this movement is transmitted over a certain distance?” What happens is what happens also with the telephone and the wireless telegraph. But how can the majority of people accept these phenomena? Distrustful as they are, they attribute them to mere coincidences and nothing else."
+        },
+        {
+          "type": "heading",
+          "value": "Experimental telepathy"
+        },
+        {
+          "type": "text",
+          "value": "Just as in all civilised states Societies for Psychical Research have been founded, so in Greece too we have our own Society, with Angelos Tanagras as its soul, which for a decade now has been advancing by leaps and bounds in ascertaining and studying the various phenomena, and especially the telepathy of mediums."
+        },
+        {
+          "type": "text",
+          "value": "Certain organisms —the mediums— in a state of hypnosis have the power to visit places they have never even known, to find persons and describe them as if they had seen them many times, to tell us their thoughts… and even things that are going to happen. These phenomena appear in persons who are not physiologically well, and those engaged with the various psychical manifestations study these phenomena and give us the explanation that is possible."
+        },
+        {
+          "type": "text",
+          "value": "The Greek Society for Psychical Research has for about six years, with various mediums, applied experimental telepathy at a distance between Athens, Berlin, London, Brussels and other places, with astounding success. The way in which experimental telepathy is carried out has been published repeatedly by the daily and periodical press of Greece, in announcements made by the Society for Psychical Research through its distinguished and tireless President, and I consider it superfluous to describe it."
+        },
+        {
+          "type": "text",
+          "value": "So much, in brief, on telepathy."
+        },
+        {
+          "type": "text",
+          "value": "TAKIS VOUDOURIS"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Thessaliki Foni (daily, Karditsa)",
+          "title": "Thessaliki Foni (daily, Karditsa) newspaper",
+          "year": "1939",
+          "date": "17.11.1939",
+          "page": "p. 1"
+        }
+      ],
+      "tags": [
+        "telepathy",
+        "psychical phenomena",
+        "medium",
+        "subconscious",
+        "Camille Flammarion",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "Karditsa",
+        "Takis Voudouris"
+      ],
+      "locationTags": [
+        "Greece",
+        "Thessaly",
+        "Karditsa"
+      ],
+      "mainArea": "Thessaly",
+      "subLocation": "Karditsa",
+      "lat": 39.3651,
+      "lng": 21.9218,
+      "seo": {
+        "metaTitle": "Experimental telepathy: a Greek article (1939) | haunted.gr",
+        "metaDescription": "Karditsa, Greece, 1939: how telepathy works according to Takis Voudouris, and the experiments between Athens, Berlin, London and Brussels led by Tanagras.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/ta-psychika-fainomena-i-peiramatiki-tilepatheia-voudouris-1939",
+        "keywords": [
+          "experimental telepathy",
+          "telepathy experiments Athens London",
+          "Camille Flammarion telepathy",
+          "Greek Society for Psychical Research",
+          "Takis Voudouris"
+        ]
+      }
+    },
+    {
+      "id": 765,
+      "slug": "o-fyrer-itan-mentioum-diaflexi-tanagra-parnassos-1945",
+      "title": "“The Führer was a medium”: Tanagras's lecture on Hitler's premonitions - 1945",
+      "author": "Tachydromos (on the lecture by Angelos Tanagras)",
+      "date": "1945-11-24",
+      "excerpt": "Six months after the end of the war, Angelos Tanagras explains at the Parnassos society why Hitler was a “medium”: his friend Hanussen who was murdered, the vision in the hospital, the forced landing “to the left”, the dream of Hindenburg about the Russians and his “telepathic” domination over Göring.",
+      "image": {
+        "src": "/images/efimerides/o-fyrer-itan-mentioum-diaflexi-tanagra-parnassos-1945.webp",
+        "alt": "The report “The Führer was a medium – Impressive cases of Hitler's premonitions” on the front page of Tachydromos, 24 November 1945"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE FÜHRER WAS A MEDIUM"
+        },
+        {
+          "type": "text",
+          "value": "IMPRESSIVE CASES OF HITLER'S PREMONITIONS"
+        },
+        {
+          "type": "text",
+          "value": "The Russians who were Germans…"
+        },
+        {
+          "type": "text",
+          "value": "To be a “medium” and produce the strange phenomena of psychobolia, telepathy, telekinesis and so on, one needs a weakened organism and a shaken psychophysical balance, some disturbance that allows a “slight leakage” of the psychic radioactivity enclosed within the “atoms” of man, as in all the atoms of organic and inorganic nature. Hitler, then, was such a “medium”. This was revealed by Mr Ang. Tanagras in his latest lecture, at the Parnassos society of Athens."
+        },
+        {
+          "type": "text",
+          "value": "All of us of course know the frenzied impulses of this half-madman, who trampled on every human and moral concept, realising sadistically and callously the products of his obsession. But surely we did not imagine that he himself knew his properties and put them in the service of his egotistical pursuits."
+        },
+        {
+          "type": "text",
+          "value": "From a very young age the chancellor of the Reich dabbled in hypnotism, kept company with “mediums” and was a bosom friend of Hanussen, an exceptional medium, who followed him in all the stages of his political rise and, as they say, many times saved him from conspiracies that were being planned and which he discovered telepathically. But when the ambitious young man had become the all-powerful source of Nazi authority, Hanussen, who knew a great many suspicious secrets of his, was suddenly, mysteriously, found murdered."
+        },
+        {
+          "type": "text",
+          "value": "Let it be noted that Hanussen had visited Athens after the First World War and had given shows at the Municipal Theatre."
+        },
+        {
+          "type": "heading",
+          "value": "He had six toes"
+        },
+        {
+          "type": "text",
+          "value": "Well, to describe him in general, the Führer was abnormal in mind and body. On his right foot he had one toe too many. The right pupil of his eye was larger than the left. Intensely hysterical, with uncontrollable outbursts of anger, with terrible fits of rage, with tears at the ready and easy sobs. Unbelievable in his crises of fury, splendid in the theatre of tears when he wished to move people. At the same time, however, he possessed an all-powerful will, which allowed him in the early years to suppress and bridle every kind of outward display, true or false. In the last years this will sank beneath the waves of his mindless omnipotence, so that he was left at the mercy of blind passion."
+        },
+        {
+          "type": "text",
+          "value": "The phenomena that Hitler presented, according to Mr Tanagras, were visions, hallucinations, telepathy, clairvoyance and so on. On the basis of information from the accounts of the German-American journalist Karl von Wiegand, Mr Tanagras mentioned interesting examples and episodes that justify these descriptions."
+        },
+        {
+          "type": "text",
+          "value": "In the First World War, when he was a corporal, in the hospital where he was being treated for a gas attack, he saw a vision that told him: “You will make Germany great”. This vision followed him all his life. He believed in the command, and many times repeated that whatever he says and whatever he does he does as if hypnotised, under the influence of a higher power."
+        },
+        {
+          "type": "text",
+          "value": "Once when he was returning to Berlin by aeroplane, in the company of von Hess, they ran into terrible fog. At the same time they discovered that the petrol had run out. The pilot lost his head and turned the wheel to the right, for a forced landing at random. Hitler began to shout: “Left!” —without himself knowing why. They landed on a strip of field without much damage. To their right there was sea and certain disaster. After this, and after other such incidents, Hitler believed that his “clairvoyance” was a favour of divine providence, which had destined him to accomplish a great work…"
+        },
+        {
+          "type": "heading",
+          "value": "The dream that comes true"
+        },
+        {
+          "type": "text",
+          "value": "Another time he and Hindenburg were watching a military parade at Tempelhof. Suddenly Hindenburg, who was by then, as people commonly say, “in his dotage”, grew wild on seeing the German divisions: “Sie sind… Russen!” he cried. “These are Russians.” But on the night when Hitler declared war on Russia, the same scene was repeated in his dream. Hindenburg, frenzied and wild, pointed out to him the divisions that were parading, with the same hysterical cry: “Sie sind… Russen…” The dream, naturally, came true."
+        },
+        {
+          "type": "text",
+          "value": "In his refuge at Berchtesgaden, Adolf would lose himself for whole hours in solitary wanderings in the forest and, as if stripped of his material weight, fell into ecstasy, into blurred visions, into states of arbitrary insight, in which the sense of time and real life receded before the dangerous silence of his frenzy. When he returned, he would ask for persons or things that were not there, but which were to appear almost immediately. Hitler received their radiation telepathically."
+        },
+        {
+          "type": "text",
+          "value": "With these properties Hitler had managed to hypnotise those around him, as indeed the whole Nazi people, which obeyed mechanically and with brutish submission. Göring especially was a puppet at the nods and innermost thoughts of the dictator. Before him his will was paralysed; his thinking stopped. When he tried to explain himself, he found one solution: “My conscience is Hitler”. In spite of all this, Hitler not only did not like him, but also lost no opportunity, as with all his collaborators, to tear him to shreds. He had a poisonous irony, which he as a rule spent on Göring, especially on account of his weakness for loading his chest with decorations and hanging coloured ribbons round his neck."
+        },
+        {
+          "type": "heading",
+          "value": "He was witty too"
+        },
+        {
+          "type": "text",
+          "value": "One time, then —Mr Tanagras related— the ceremony of the launching of a new battleship was taking place in Kiel. Göring put his head out of the porthole to see what was going on. Hitler saw him from the deck and smiled: “This time Göring”, he told those around him, “must be very pleased. He has put a whole battleship round his neck”. (The great butcher was, you see, witty too!)"
+        },
+        {
+          "type": "text",
+          "value": "But above all the properties of his distorted psychological make-up it was callousness that prevailed. He relied on crime, he governed thanks to murders, he imposed himself by bloodshed and, without ever repenting or feeling compassion, he blew up the foundations of the world's edifice, caused the countless hecatombs of youth and, at the hour when there was no longer any Germany, beneath the ruins and the smoke, he celebrated his wedding with Eva Braun, gave a wedding dinner and issued orders for a small festive ceremony that was to follow and for a macabre preparation for suicide, which would at the same hour wipe out the traces of his abominable passage from the Earth!"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Tachydromos",
+          "title": "Tachydromos newspaper",
+          "year": "1945",
+          "date": "24.11.1945",
+          "page": "p. 1",
+          "details": "Continued on page 2"
+        }
+      ],
+      "tags": [
+        "Angelos Tanagras",
+        "lecture",
+        "Parnassos",
+        "medium",
+        "Hitler",
+        "Hanussen",
+        "telepathy",
+        "clairvoyance",
+        "premonitions",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Was Hitler a medium? Tanagras's 1945 lecture | haunted.gr",
+        "metaDescription": "Athens, 1945: Angelos Tanagras lectures on Hitler as a medium: the friendship with Hanussen, the hospital vision, premonitions and power over Göring.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/o-fyrer-itan-mentioum-diaflexi-tanagra-parnassos-1945",
+        "keywords": [
+          "Hitler medium",
+          "Hitler occult",
+          "Erik Jan Hanussen",
+          "Hitler premonitions",
+          "Angelos Tanagras lecture"
+        ]
+      }
+    },
+    {
+      "id": 767,
+      "slug": "psychikai-erevnai-mathima-kai-dialexi-tanagra-yparchei-metempsychosi-1950",
+      "title": "“Psychical Research”: a lesson on the moments before death and Tanagras's lecture “Does reincarnation exist?” - 1950",
+      "author": "Announcement (Akropolis)",
+      "date": "1950-11-11",
+      "excerpt": "An announcement by the Greek Society for Psychical Research in Akropolis: on Saturday a regular lesson by the physician Io. Koutalidis on psychical phenomena in the last moments of life, and on Sunday the lecture by Angelos Tanagras “Does reincarnation exist?”, at 67b Aristotelous Street.",
+      "image": {
+        "src": "/images/efimerides/psychikai-erevnai-mathima-kai-dialexi-tanagra-yparchei-metempsychosi-1950.webp",
+        "alt": "The announcement “Psychical Research” in the newspaper Akropolis, 11 November 1950"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "PSYCHICAL RESEARCH"
+        },
+        {
+          "type": "text",
+          "value": "Today, Saturday, at 5 o'clock, regular lesson: Psychical phenomena in the last moments before death. Sleepwalking. Antagonism and cooperation of the conscious and the subconscious, by the physician Mr Io. Koutalidis. How we can cultivate our psychical phenomena by ourselves. Geniuses."
+        },
+        {
+          "type": "text",
+          "value": "On Sunday, at 11 o'clock, lecture by Mr Ang. Tanagras: Does reincarnation exist? The objections of science. The philosophy of Theosophy."
+        },
+        {
+          "type": "text",
+          "value": "Admission free. 67b Aristotelous Street."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
+          "year": "1950",
+          "date": "11.11.1950",
+          "page": "p. 2"
+        }
+      ],
+      "tags": [
+        "Angelos Tanagras",
+        "reincarnation",
+        "deathbed phenomena",
+        "sleepwalking",
+        "theosophy",
+        "lecture",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens (67b Aristotelous Street)"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens (67b Aristotelous Street)",
+      "lat": 37.9925,
+      "lng": 23.7265,
+      "seo": {
+        "metaTitle": "Tanagras: “Does reincarnation exist?” (1950) | haunted.gr",
+        "metaDescription": "Athens, 1950: the Greek Society for Psychical Research announces a lesson on psychical phenomena at the moment of death and a lecture on reincarnation.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/psychikai-erevnai-mathima-kai-dialexi-tanagra-yparchei-metempsychosi-1950",
+        "keywords": [
+          "reincarnation lecture Athens",
+          "deathbed phenomena",
+          "theosophy Greece",
+          "Angelos Tanagras",
+          "Greek Society for Psychical Research"
+        ]
+      }
+    },
+    {
+      "id": 771,
+      "slug": "ypnotismos-ypovoli-afthypovoli-paraxena-anekdota-pissanos-1933",
+      "title": "Hypnotism, suggestion, autosuggestion and some rather strange anecdotes: the Pissanos scandal - 1933",
+      "author": "R. (Makedonia)",
+      "date": "1933-02-25",
+      "excerpt": "On the occasion of the scandal of the hypnotist Pissanos in Athens, Makedonia explains why a medium does not obey anything she finds unpleasant, mentions the “Tanagras theory” and recounts the experiment with the vial and the prank with the hemlock.",
+      "image": {
+        "src": "/images/efimerides/ypnotismos-ypovoli-afthypovoli-paraxena-anekdota-pissanos-1933.webp",
+        "alt": "Makedonia, 25 February 1933: “Hypnotism, suggestion, autosuggestion and some rather strange anecdotes”, with the photograph of the doctor who hypnotises his patients"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "ON THE OCCASION OF THE SCANDALS… — HYPNOTISM, SUGGESTION, AUTOSUGGESTION AND SOME RATHER STRANGE ANECDOTES — A DOCTOR'S NEW METHOD"
+        },
+        {
+          "type": "text",
+          "value": "After the scandals of a certain hypnotic Society of Athens, talk of hypnotism has come into fashion again! Everywhere hypnotism is being discussed, and everyone tries to incriminate Pissanos, who, they say, hypnotised the various female mediums and handed them over to various friends of his, who abused them…"
+        },
+        {
+          "type": "text",
+          "value": "We do not know where this affair will end; in any case we think that the wording, and even the very substance of the accusation, is scientifically mistaken. The science of hypnotism, which has made considerable progress both in Europe and in Greece —one theory of Mr Tanagras has even been accepted by the Germans and is called the “Tanagras theory”—, science, we say, rules out the possibility that by suggestion, by hypnotism, an offence, an immoral act and so on may be committed."
+        },
+        {
+          "type": "text",
+          "value": "The medium, according to the commonly accepted opinion, submits to the commands of the hypnotist only as long as pleasant feelings are involved. When the medium is ordered to do something she finds unpleasant, she at once protests or does not obey or even wakes up."
+        },
+        {
+          "type": "text",
+          "value": "Consequently, Mr Pissanos cannot order a hypnotised girl to plunge a knife into the heart of someone present. Nor of course can he order the same girl to give herself to a man. The medium will kill only when she likes to kill, will give herself to the man only when she wants to give herself to the man; otherwise she will protest, she will not obey."
+        },
+        {
+          "type": "text",
+          "value": "The science of criminal law does not accept that a crime can be committed by suggestion, nor what… the newspapers wrote the day before yesterday about Pissanos and his mediums!"
+        },
+        {
+          "type": "text",
+          "value": "But the question arises, which at first hearing seems paradoxical:"
+        },
+        {
+          "type": "text",
+          "value": "— Can a sick person be… ordered to be cured by suggestion?"
+        },
+        {
+          "type": "text",
+          "value": "The Germans, neither more nor less, accept that the answer is yes! They justify it, of course, but the justification does not concern us… The photograph shows us a German hypnotist treating… en masse the inmates of a whole sanatorium."
+        },
+        {
+          "type": "text",
+          "value": "The magazine from which we took this photograph gives no… further information. We know, however, that suggestion and autosuggestion have caused quite a few curious episodes — if the expression is allowed."
+        },
+        {
+          "type": "text",
+          "value": "One of the great hypnotists was giving a lecture on suggestion and autosuggestion. On the table he had a well-stoppered vial."
+        },
+        {
+          "type": "text",
+          "value": "— Gentlemen, he said, this vial contains the strongest, the most unbearable odour that human mind has ever discovered and human nose has ever smelled! Even closed, this liquid stinks horribly. When I open it, many of you will feel dizzy, others will be nauseous, many will vomit and perhaps some will faint… So great is the stench. And now, attention…"
+        },
+        {
+          "type": "text",
+          "value": "The speaker unstoppered the vial. Many of the audience began to protest at the unbearable odour. Others vomited, some fainted. Those sitting in the front rows held their noses and fled headlong…"
+        },
+        {
+          "type": "text",
+          "value": "— Gentlemen, shouted the speaker, I have fooled you. The vial contains pure water. You have been under suggestion…"
+        },
+        {
+          "type": "text",
+          "value": "Something similar must be happening with the German healer of the sanatorium, who can only be curing a certain category of illnesses, and specifically non-organic ailments."
+        },
+        {
+          "type": "text",
+          "value": "To conclude, let us mention another anecdote: some students, in disguise, seized a fellow student and abducted him to a dark basement. There, amid mysteries and various inexplicable formalities, they tried him as… a fierce enemy of gangsters and condemned him to death by hemlock."
+        },
+        {
+          "type": "text",
+          "value": "The costume of the pranksters, their tricks and the ritual, mysterious to the captive, had made a strong impression on him. The moment came for the condemned man to drink the hemlock. He drank it, not without hesitation, and collapsed dead on the floor…"
+        },
+        {
+          "type": "text",
+          "value": "And the hemlock? It was not real hemlock, but water with flour!"
+        },
+        {
+          "type": "text",
+          "value": "R."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Makedonia",
+          "title": "Makedonia newspaper",
+          "year": "1933",
+          "date": "25.02.1933",
+          "page": "p. 2",
+          "details": "With a photograph: “The doctor hypnotises his patients”"
+        }
+      ],
+      "tags": [
+        "hypnotism",
+        "suggestion",
+        "autosuggestion",
+        "Pissanos",
+        "medium",
+        "Angelos Tanagras",
+        "Tanagras theory",
+        "Athens",
+        "1933"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Hypnotism and the Pissanos scandal, Athens (1933) | haunted.gr",
+        "metaDescription": "Greece, 1933: can a hypnotised person be made to commit a crime? The Pissanos scandal, the “Tanagras theory” and two famous experiments in suggestion.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/arthra-dialexeis/ypnotismos-ypovoli-afthypovoli-paraxena-anekdota-pissanos-1933",
+        "keywords": [
+          "hypnotism Greece 1933",
+          "Tanagras theory",
+          "crime under hypnosis",
+          "power of suggestion",
+          "Pissanos hypnotist"
         ]
       }
     }

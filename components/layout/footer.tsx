@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/locale-link";
 
 import { translateCategoryLabel } from "@/lib/translations";
 import type { Locale } from "@/lib/locale";
@@ -31,6 +31,7 @@ export function Footer({ locale }: FooterProps) {
 
   const resources = [
     { href: "/aggelos-tanagras", label: locale === "en" ? "Angelos Tanagras" : "Άγγελος Τανάγρας" },
+    { href: "/chronologia", label: locale === "en" ? "Timelines" : "Χρονολόγια" },
     { href: "/chartis-laografia", label: copy.folkloreMap },
     { href: "/chartis-efimerides", label: copy.articlesMap },
     { href: "/terms", label: copy.terms },
@@ -62,14 +63,6 @@ export function Footer({ locale }: FooterProps) {
 
           <div className="sm:col-span-2 lg:col-span-1">
             <p className="mono foot__head">{copy.brandLabel}</p>
-            <Image
-              src="/haunted-logo-mark.webp"
-              alt="Haunted Greece"
-              width={290}
-              height={251}
-              sizes="145px"
-              className="mb-5 h-auto w-[145px]"
-            />
             <p className="text-[var(--t-small)] leading-6 text-[var(--ink-2)]">
               {copy.brandDescription}
             </p>
@@ -82,7 +75,15 @@ export function Footer({ locale }: FooterProps) {
         {/* The copyright used to be centred while every other thing in the
             footer was flush left. Now the base row is one aligned band. */}
         <div className="foot__base">
-          <span className="mono mono--micro">
+          <span className="mono mono--micro flex items-center gap-3">
+            <Image
+              src="/haunted-logo-mark.webp"
+              alt="Haunted Greece"
+              width={290}
+              height={251}
+              sizes="44px"
+              className="h-auto w-11 opacity-50"
+            />
             &copy; {year} haunted.gr {copy.allRights}
           </span>
           <span className="mono mono--micro foot__credit">designed by Trithemius 2026</span>

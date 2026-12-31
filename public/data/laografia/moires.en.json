@@ -8,13 +8,13 @@
       "id": "73",
       "title": "The Moirai at Velousia – Evia",
       "slug": "μοίρες-βελούσια-ευβοια",
-      "author": "Τίτος Γιοχαλάς",
+      "author": "Titos Giochalas",
       "date": "2002-01-01",
       "excerpt": "A story from Velousia in Evia about the Moirai and their power to determine the fate of people...",
       "locationTags": [
         "Velousia - Evia"
       ],
-      "mainArea": "Evia",
+      "mainArea": "Euboea",
       "subLocation": "Velousia",
       "lat": 38.3881,
       "lng": 24.0892,
@@ -39,15 +39,15 @@
       "sources": [
         {
           "type": "book",
-          "name": "Τίτος Γιοχαλάς",
-          "title": "Ευβοια Τα Αρβανιτικα, Εκδόσεις Πατάκη, ",
+          "name": "Titos Giochalas",
+          "title": "Evvoia: Ta Arvanitika [Euboea: The Arvanitika], Patakis Publishers",
           "year": "2002",
           "pages": "143"
         }
       ],
       "tags": [
         "Velousia - Evia",
-        "Evia",
+        "Euboea",
         "Velousia",
         "Moirai",
         "Folklore",
@@ -124,7 +124,7 @@
       "id": "239",
       "title": "The Moirai at Arachova",
       "slug": "moires-arachova",
-      "author": "Νικόλαος Γ. Πολίτης",
+      "author": "Nikolaos G. Politis",
       "date": "1904-01-01",
       "excerpt": "Folk description of the Moirai as three old women who visit houses with newborns",
       "locationTags": [
@@ -147,8 +147,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Νικόλαος Γ. Πολίτης",
-          "title": "Παραδόσεις (Μελέται περί του βίου και της γλώσσης του) - Τόμος Α",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
           "year": "1904",
           "pages": "413"
         }
@@ -228,7 +228,7 @@
       "id": "240",
       "title": "The Moirai at Aegina",
       "slug": "moires-aigina",
-      "author": "Νικόλαος Γ. Πολίτης",
+      "author": "Nikolaos G. Politis",
       "date": "1904-01-01",
       "excerpt": "Folk narrative about the Moirai and the ritual allotment of newborns' fate in Aegina",
       "locationTags": [
@@ -275,8 +275,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Νικόλαος Γ. Πολίτης",
-          "title": "Παραδόσεις (Μελέται περί του βίου και της γλώσσης του) - Τόμος Α",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
           "year": "1904",
           "pages": "414"
         }
@@ -356,7 +356,7 @@
       "id": "241",
       "title": "The Moirai at Amfissa",
       "slug": "moires-amfissa",
-      "author": "Νικόλαος Γ. Πολίτης",
+      "author": "Nikolaos G. Politis",
       "date": "1904-01-01",
       "excerpt": "Folk tradition about encountering the Moirai at the fountains of Amfissa on New Year's Eve",
       "locationTags": [
@@ -392,8 +392,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Νικόλαος Γ. Πολίτης",
-          "title": "Παραδόσεις (Μελέται περί του βίου και της γλώσσης του) - Τόμος Α",
+          "name": "Nikolaos G. Politis",
+          "title": "Paradoseis [Traditions] (Studies on the Life and Language of the Greek People), vol. A",
           "year": "1904",
           "pages": "414"
         }
@@ -475,7 +475,7 @@
       "id": "373",
       "title": "The Moirai at Sitaria of Evros",
       "slug": "oi-moires-sta-sitaria-evrou-sitaria",
-      "author": "Ανάργυρος Εσκιτζόγλου",
+      "author": "Anargyros Eskitzoglou",
       "date": "1968-01-01",
       "excerpt": "Description of beliefs about the Moirai (fate-giving deities) and rituals to appease them in Sitaria, Evros.",
       "locationTags": [
@@ -506,8 +506,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Ανάργυρος Εσκιτζόγλου",
-          "title": "Θρακικά τόμος 42 Λαογραφικά Πόλεων και Χωριών Διδυμοτείχου και Σουφλίου",
+          "name": "Anargyros Eskitzoglou",
+          "title": "Thrakika, vol. 42: Folklore of the Towns and Villages of Didymoteicho and Soufli",
           "year": "1968",
           "pages": "284"
         }

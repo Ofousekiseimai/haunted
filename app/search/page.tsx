@@ -4,9 +4,8 @@ import { CategoryArticleCard } from "@/components/category/article-card";
 import { Section } from "@/components/section";
 import { SectionHeader } from "@/components/section-header";
 import { searchArticles } from "@/lib/search";
+import { pageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/locale-server";
-
-const CANONICAL_URL = "https://haunted.gr/search";
 
 type PageProps = {
   searchParams: Promise<{
@@ -17,30 +16,21 @@ type PageProps = {
 export async function generateMetadata({ searchParams }: PageProps): Promise<Metadata> {
   const params = await searchParams;
   const query = params?.q?.trim();
+  const locale = await getRequestLocale();
 
-  const baseTitle = "Αναζήτηση";
-  const title = query ? `${baseTitle} για «${query}»` : baseTitle;
-  const description = query
-    ? `Αποτελέσματα αναζήτησης για «${query}» από το αρχείο του haunted.gr.`
-    : "Αναζήτηση σε όλα τα άρθρα, παραδόσεις και τεκμήρια του haunted.gr.";
+  const en = locale === "en";
+  const baseTitle = en ? "Search" : "Αναζήτηση";
 
   return {
-    title,
-    description,
-    alternates: {
-      canonical: CANONICAL_URL,
-    },
-    openGraph: {
-      type: "website",
-      title,
-      description,
-      url: CANONICAL_URL,
-    },
-    twitter: {
-      card: "summary",
-      title,
-      description,
-    },
+    ...pageMetadata({
+      path: "/search",
+      locale,
+      title: query ? `${baseTitle}: ${query}` : baseTitle,
+      description: en
+        ? "Search every article, legend and record on haunted.gr."
+        : "Αναζήτηση σε όλα τα άρθρα, παραδόσεις και τεκμήρια του haunted.gr.",
+    }),
+    robots: { index: false, follow: true },
   };
 }
 

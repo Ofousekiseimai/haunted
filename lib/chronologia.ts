@@ -66,9 +66,14 @@ async function buildEtaireiaChronologia(locale: Locale) {
 
   return {
     slug: "etaireia-psychikon-ereynon",
-    title: "Χρονολόγιο Εταιρίας Ψυχικών Ερευνών",
+    title:
+      locale === "en"
+        ? "Greek Society for Psychical Research"
+        : "Χρονολόγιο Εταιρίας Ψυχικών Ερευνών",
     description:
-      "Όλα τα άρθρα και οι δημοσιεύσεις της Εταιρίας Ψυχικών Ερευνών σε ένα ενιαίο χρονολόγιο",
+      locale === "en"
+        ? "Every article and publication of the Greek Society for Psychical Research on one timeline."
+        : "Όλα τα άρθρα και οι δημοσιεύσεις της Εταιρίας Ψυχικών Ερευνών σε ένα ενιαίο χρονολόγιο",
     timeline,
     articleCount: timeline.length,
   } as ChronologiaSubcategory;
@@ -84,9 +89,11 @@ async function buildParafysikoChronologia(locale: Locale) {
 
   return {
     slug: "parafysiko",
-    title: "Χρονολόγιο του Παραφυσικού",
+    title: locale === "en" ? "Paranormal Timeline" : "Χρονολόγιο του Παραφυσικού",
     description:
-      "Ενιαίο χρονολόγιο με όλες τις δημοσιεύσεις εφημερίδων και της Εταιρίας Ψυχικών Ερευνών για το παραφυσικό.",
+      locale === "en"
+        ? "One timeline of every newspaper report and Society publication on the paranormal in Greece."
+        : "Ενιαίο χρονολόγιο με όλες τις δημοσιεύσεις εφημερίδων και της Εταιρίας Ψυχικών Ερευνών για το παραφυσικό.",
     timeline: combined,
     articleCount: combined.length,
   } as ChronologiaSubcategory;

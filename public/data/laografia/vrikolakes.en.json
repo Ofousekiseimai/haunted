@@ -8,16 +8,16 @@
       "id": "690",
       "title": "The Vrykolakiasmenos Gero-Klousteres and the Priest",
       "slug": "vrykolakiasmenos-gero-klosteres-kai-papas",
-      "author": "Στυλιανός Βίος",
+      "author": "Stylianos Vios",
       "date": "1926-01-01",
       "excerpt": "Folk tradition from Lithi, Chios: Gero-Klousteres becomes a vrykolakiasmenos on the day he dies, blocking the priest on the road to Chora until he hurls him against the monastery limestone.",
-      "mainArea": "Χίος",
-      "subLocation": "Λιθί",
+      "mainArea": "Chios",
+      "subLocation": "Lithi",
       "lat": 38.3316,
       "lng": 25.9996,
       "image": {
         "src": "/images/laografia/vourvoulakoi-lithi-chiou.webp",
-        "alt": "Ο Βρυκολακιασμένος Γερο-Κλουστέρης και ο παπάς στο Λιθί Χίου"
+        "alt": "Old Klousteris turned vampire and the priest, at Lithi, Chios"
       },
       "content": [
         {
@@ -40,23 +40,23 @@
       "sources": [
         {
           "type": "book",
-          "name": "Στυλιανός Βίος",
-          "title": "Χιακαί Παραδόσεις - Λαογραφία, Δελτίον της Ελληνικής Λαογραφικής Εταιρίας, Τόμος Θ'",
+          "name": "Stylianos Vios",
+          "title": "Traditions of Chios – Laografia, Bulletin of the Hellenic Folklore Society, vol. 9",
           "year": "1926",
           "pages": "221"
         }
       ],
       "relatedArticles": [],
       "locationTags": [
-        "Λιθί - Χίος"
+        "Lithi - Chios"
       ],
       "tags": [
-        "Λιθί - Χίος",
-        "Χίος",
-        "Λιθί",
-        "Βρυκόλακες",
-        "Λαογραφία",
-        "Ελλάδα"
+        "Lithi - Chios",
+        "Chios",
+        "Lithi",
+        "Vampires",
+        "Folklore",
+        "Greece"
       ],
       "seo": {
         "metaTitle": "The Vrykolakiasmenos Gero-Klousteres and the Priest | Vrykolakes | haunted.gr",
@@ -131,16 +131,16 @@
       "id": "691",
       "title": "The Vourvoulakos Fotinos Tsapellas - Kardamyla, Chios",
       "slug": "vrykolakos-fotinos-tsapellas-kardamyla-chiou",
-      "author": "Στυλιανός Βίος",
+      "author": "Stylianos Vios",
       "date": "1926-01-01",
       "excerpt": "Account from Kardamyla, Chios: Fotinos Tsapellas, who killed Papa-Gynaikoto and old Paramasidis and was excommunicated, was found standing upright after death with completely black skin — and after being reburied, became a vourvoulakos.",
-      "mainArea": "Χίος",
-      "subLocation": "Καρδάμυλα",
+      "mainArea": "Chios",
+      "subLocation": "Kardamyla",
       "lat": 38.5027,
       "lng": 26.0809,
       "image": {
         "src": "/images/laografia/vourvoulakoi-lithi-chiou.webp",
-        "alt": "Ο Βουρβουλλάκος Φωτεινός Τσαπέλλας στα Καρδάμυλα Χίου"
+        "alt": "The vourvoullakos Foteinos Tsapellas at Kardamyla, Chios"
       },
       "content": [
         {
@@ -155,23 +155,23 @@
       "sources": [
         {
           "type": "book",
-          "name": "Στυλιανός Βίος",
-          "title": "Χιακαί Παραδόσεις - Λαογραφία, Δελτίον της Ελληνικής Λαογραφικής Εταιρίας, Τόμος Θ'",
+          "name": "Stylianos Vios",
+          "title": "Traditions of Chios – Laografia, Bulletin of the Hellenic Folklore Society, vol. 9",
           "year": "1926",
           "pages": "222"
         }
       ],
       "relatedArticles": [],
       "locationTags": [
-        "Καρδάμυλα - Χίος"
+        "Kardamyla - Chios"
       ],
       "tags": [
-        "Καρδάμυλα - Χίος",
-        "Χίος",
-        "Καρδάμυλα",
-        "Βρυκόλακες",
-        "Λαογραφία",
-        "Ελλάδα"
+        "Kardamyla - Chios",
+        "Chios",
+        "Kardamyla",
+        "Vampires",
+        "Folklore",
+        "Greece"
       ],
       "seo": {
         "metaTitle": "The Vourvoulakos Fotinos Tsapellas - Kardamyla, Chios | Vrykolakes | haunted.gr",
@@ -199,7 +199,7 @@
       "id": "692",
       "slug": "pentalfa-os-apotrepiko-vrykolakiasmatos",
       "title": "The Pentacle as a Protection Against Becoming a Vrykolakas",
-      "author": "Στυλιανός Βίος",
+      "author": "Stylianos Vios",
       "date": "1926",
       "excerpt": "A tradition from Kardamyla, Chios about the use of the pentalf placed in the mouth of the deceased as a protection against becoming a vrykolakas.",
       "mainArea": "Kardamyla, Chios",
@@ -221,10 +221,10 @@
         }
       ],
       "source": {
-        "title": "Χιακαί Παραδόσεις",
-        "subtitle": "Λαογραφία Δελτίον της Ελληνικής Λαογραφικής Εταιρίας",
-        "author": "Στυλιανός Βίος",
-        "volume": "Τόμος Θ'",
+        "title": "Traditions of Chios",
+        "subtitle": "Laografia, Bulletin of the Hellenic Folklore Society",
+        "author": "Stylianos Vios",
+        "volume": "Vol. 9",
         "year": "1926",
         "page": "223"
       },
@@ -304,7 +304,7 @@
       "id": "693",
       "slug": "oi-vrykolakes-savvatianoi-tis-chiou",
       "title": "The Saturday-Born Vrykolakes of Chios",
-      "author": "Στυλιανός Βίος",
+      "author": "Stylianos Vios",
       "date": "1926",
       "excerpt": "A tradition from Chios about those born on a Saturday who were fated to become vrykolakes, gathering at Gouni to dance.",
       "mainArea": "Gouni, Chios",
@@ -326,10 +326,10 @@
         }
       ],
       "source": {
-        "title": "Χιακαί Παραδόσεις",
-        "subtitle": "Λαογραφία Δελτίον της Ελληνικής Λαογραφικής Εταιρείας",
-        "author": "Στυλιανός Βίος",
-        "volume": "Τόμος Θ'",
+        "title": "Traditions of Chios",
+        "subtitle": "Laografia, Bulletin of the Hellenic Folklore Society",
+        "author": "Stylianos Vios",
+        "volume": "Vol. 9",
         "year": "1926",
         "page": "223"
       },
@@ -409,7 +409,7 @@
       "id": "694",
       "slug": "oi-vourvoulakoi-tou-venetikou-chiou",
       "title": "The Vourvoulakoi of Venetiko, Chios",
-      "author": "Στυλιανός Βίος",
+      "author": "Stylianos Vios",
       "date": "1926",
       "excerpt": "A tradition from Chios about village elders who committed injustices, became vourvoulakoi, and were taken to Venetiko, where passing boats would see them in great herds on the barren islet.",
       "mainArea": "Venetiko, Chios",
@@ -431,10 +431,10 @@
         }
       ],
       "source": {
-        "title": "Χιακαί Παραδόσεις",
-        "subtitle": "Λαογραφία Δελτίον της Ελληνικής Λαογραφικής Εταιρείας",
-        "author": "Στυλιανός Βίος",
-        "volume": "Τόμος Θ'",
+        "title": "Traditions of Chios",
+        "subtitle": "Laografia, Bulletin of the Hellenic Folklore Society",
+        "author": "Stylianos Vios",
+        "volume": "Vol. 9",
         "year": "1926",
         "page": "224"
       },
@@ -514,7 +514,7 @@
       "id": "695",
       "slug": "oi-vourvoulakoi-kai-oi-kleidarotryipes-chios",
       "title": "The Vourvoulakoi and the Keyholes - Chios",
-      "author": "Στυλιανός Βίος",
+      "author": "Stylianos Vios",
       "date": "1926",
       "excerpt": "A tradition from Chios about vourvoulakoi who enter houses through keyholes, and about an excommunicated man who was exhumed swollen, stood upright in church, and turned to ash the moment he was forgiven.",
       "mainArea": "Kalamoti, Chios",
@@ -540,10 +540,10 @@
         }
       ],
       "source": {
-        "title": "Χιακαί Παραδόσεις",
-        "subtitle": "Λαογραφία Δελτίον της Ελληνικής Λαογραφικής Εταιρίας",
-        "author": "Στυλιανός Βίος",
-        "volume": "Τόμος Θ'",
+        "title": "Traditions of Chios",
+        "subtitle": "Laografia, Bulletin of the Hellenic Folklore Society",
+        "author": "Stylianos Vios",
+        "volume": "Vol. 9",
         "year": "1926",
         "page": "224"
       },
@@ -624,7 +624,7 @@
       "id": "698",
       "slug": "oi-vroukolakes-sti-neapoli-kozanis",
       "title": "The Vroukolakes of Neapoli, Kozani",
-      "author": "Σπύρος Συγκολλίτου",
+      "author": "Spyros Sygkollitou",
       "date": "1937",
       "excerpt": "An extensive account from Anasilitsa (Neapoli, Kozani) about vroukolakes: causes, signs, purification rituals with boiling wine and needles, their dance at crossroads, and the burning ritual performed at the grave on three consecutive Saturdays.",
       "mainArea": "Neapoli, Kozani",
@@ -678,11 +678,11 @@
         }
       ],
       "source": {
-        "title": "Ο νεκρός εις την Ανασελίτσα",
-        "subtitle": "Λαογραφία Δελτίον της Ελληνικής Λαογραφικής Εταιρίας",
-        "author": "Σπύρος Συγκολλίτου",
-        "volume": "Τόμος ΙΑ",
-        "issue": "Τεύχη Γ' και Α'",
+        "title": "The Dead in Anaselitsa",
+        "subtitle": "Laografia, Bulletin of the Hellenic Folklore Society",
+        "author": "Spyros Sygkollitou",
+        "volume": "Vol. 11",
+        "issue": "Issues 3 and 1",
         "year": "1937",
         "page": "407"
       },
@@ -765,7 +765,7 @@
       "id": "702",
       "slug": "teleti-gia-apofygi-vrykolakiasmatos-drosopigi-artas",
       "title": "Ritual to Prevent Becoming a Vrykolakas - Drosopigi, Arta",
-      "author": "Ε. Στούμπας",
+      "author": "E. Stoumpas",
       "date": "1963-01-01",
       "excerpt": "A record from Drosopigi, Arta of the ritual in which the priest goes in silence to administer Holy Communion to the dying — because if the dying person does not receive Communion, it is believed they will become a vrykolakas.",
       "mainArea": "Drosopigi, Arta",
@@ -783,9 +783,9 @@
         }
       ],
       "source": {
-        "title": "Λαογραφία Δελτίον της Ελληνικής Λαογραφικής Εταιρίας",
-        "author": "Ε. Στούμπας",
-        "volume": "Τόμος ΚΑ",
+        "title": "Laografia, Bulletin of the Hellenic Folklore Society",
+        "author": "E. Stoumpas",
+        "volume": "Vol. 21",
         "year": "1963",
         "page": "531"
       },
@@ -864,7 +864,7 @@
       "id": "710",
       "slug": "prolipsi-vrykolakiasmatos-lechwonas-rodos",
       "title": "Precaution Against a New Mother Becoming a Vrykolakas - Rhodes",
-      "author": "Χριστόδουλος Παπαχριστοδούλου",
+      "author": "Christodoulos Papachristodoulou",
       "date": "1963-01-01",
       "excerpt": "A folklore record from Rhodes: if a new mother dies before her forty-day churching, a bramble branch is tied around her waist so she becomes entangled in the thorns and cannot trouble the living.",
       "mainArea": "Rhodes",
@@ -877,10 +877,10 @@
         }
       ],
       "source": {
-        "title": "Λαογραφικά Σύμμεικτα Ρόδου",
-        "author": "Χριστόδουλος Παπαχριστοδούλου",
-        "journal": "Λαογραφία Δελτίον της Ελληνικής Λαογραφικής Εταιρίας",
-        "volume": "Τόμος ΚΑ",
+        "title": "Folklore Miscellany of Rhodes",
+        "author": "Christodoulos Papachristodoulou",
+        "journal": "Laografia, Bulletin of the Hellenic Folklore Society",
+        "volume": "Vol. 21",
         "year": "1963",
         "page": "214"
       },
@@ -3935,9 +3935,9 @@
       "excerpt": "A folk account from Vourvoura, Arkadia: if an animal passes over a corpse when it is unguarded, the dead person becomes a vrykolakas. The body exits through a hole in the grave and wanders. As a precaution, cats are bagged and locked away until burial.",
       "locationTags": [
         "Vourvoura",
-        "Arkadia"
+        "Arcadia"
       ],
-      "mainArea": "Arkadia",
+      "mainArea": "Arcadia",
       "subLocation": "Vourvoura",
       "lat": 37.4067,
       "lng": 22.7,
@@ -3969,7 +3969,7 @@
       ],
       "tags": [
         "Vourvoura",
-        "Arkadia",
+        "Arcadia",
         "vrykolakes",
         "Folklore",
         "Greece"
@@ -4029,9 +4029,9 @@
       "excerpt": "A folk account from Vourvoura, Arkadia, c. 1800: Panogiannou, who died unjustly in a house fire, returns as a vrykolakas eating her son's flour at night. Her son eventually shoots her and she is never seen again.",
       "locationTags": [
         "Vourvoura",
-        "Arkadia"
+        "Arcadia"
       ],
-      "mainArea": "Arkadia",
+      "mainArea": "Arcadia",
       "subLocation": "Vourvoura",
       "lat": 37.4067,
       "lng": 22.7,
@@ -4075,7 +4075,7 @@
       ],
       "tags": [
         "Vourvoura",
-        "Arkadia",
+        "Arcadia",
         "vrykolakes",
         "Folklore",
         "Greece"
@@ -4136,9 +4136,9 @@
       "excerpt": "A folk account from Vourvoura, Arkadia: a man who cursed his severed finger causes a demon to enter it and create a vrykolakas. A brave villager joins the vrykolakes' naked dance at the church door, learns where the creature hides, and the village burns it with vinegar and oil.",
       "locationTags": [
         "Vourvoura",
-        "Arkadia"
+        "Arcadia"
       ],
-      "mainArea": "Arkadia",
+      "mainArea": "Arcadia",
       "subLocation": "Vourvoura",
       "lat": 37.4067,
       "lng": 22.7,
@@ -4190,7 +4190,7 @@
       ],
       "tags": [
         "Vourvoura",
-        "Arkadia",
+        "Arcadia",
         "vrykolakes",
         "Folklore",
         "Greece"

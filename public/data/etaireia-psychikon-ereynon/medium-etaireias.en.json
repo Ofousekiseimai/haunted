@@ -1,7 +1,7 @@
 {
   "category": "etaireia-psychikon-ereynon",
   "subcategorySlug": "medium-etaireias",
-  "subcategory": "Telekinetic Phenomena",
+  "subcategory": "Mediums of the Society",
   "slug": "etaireia-psychikon-ereynon/medium-etaireias",
   "articles": [
     {
@@ -67,7 +67,7 @@
           "value": "Part 1"
         }
       ],
-      "source": "Εφημερίδα Μακεδονία - 11 Φεβρουαρίου 1932 (σελ. 3)",
+      "source": "Makedonia - 11 February 1932 (p. 3)",
       "tags": [
         "Athens",
         "Telekinetic Phenomena",
@@ -180,7 +180,7 @@
           "value": "b.) Hypnosis and post-hypnotic suggestion"
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "c.) Telepathy"
         },
         {
@@ -192,7 +192,7 @@
           "value": "The President, A. Tanagras"
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "For Provincial Readers"
         },
         {
@@ -208,7 +208,7 @@
           "value": "The answer will be given in the relevant column of the newspaper."
         }
       ],
-      "source": "Εφημερίδα Μακεδονία 21-11-1932",
+      "source": "Makedonia 21-11-1932",
       "tags": [
         "Thessaloniki",
         "Telekinetic Phenomena",
@@ -299,7 +299,7 @@
           "value": "Performs all experiments that have a scientific basis. Receives visitors daily 9 a.m.–1 p.m. and 4–7 p.m. 6 Kritis Street, side street off Liosion, Plateia Vathis."
         }
       ],
-      "source": "Εφημερίδα Ελευθερία 22-02-1959",
+      "source": "Eleftheria 22-02-1959",
       "tags": [
         "Athens",
         "Plateia Vathis",
@@ -391,7 +391,7 @@
           "value": "Long-Distance Telepathy Prize from the Tanagras Society for Psychical Research. Receives visitors at 41 Kypseli Street, hours 9 a.m.–6:30 p.m., Athens."
         }
       ],
-      "source": "Εφημερίδα Ελευθερία 31-11-1962",
+      "source": "Eleftheria 31-11-1962",
       "tags": [
         "Athens",
         "Kypseli",
@@ -487,7 +487,7 @@
           "value": "Athens"
         }
       ],
-      "source": "Εφημερίδα Ελευθερία 3-1-1963",
+      "source": "Eleftheria 3-1-1963",
       "tags": [
         "Athens",
         "Patission",
@@ -592,7 +592,7 @@
           "value": "*Those residing in Macedonia may send their matter to us by letter and will receive a reply."
         }
       ],
-      "source": "Εφημερίδα Μακεδονία 7-4-1964",
+      "source": "Makedonia 7-4-1964",
       "tags": [
         "Athens",
         "Macedonia",
@@ -665,7 +665,7 @@
       "id": "432",
       "title": "A New Medium — Miss Daphne, 1940",
       "slug": "neo-medium-i-dis-dafni-1940",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1940-01-01",
       "excerpt": "The Society for Psychical Research presents the new medium Daphne.",
       "locationTags": [
@@ -711,8 +711,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1940",
           "pages": "2"
         }
@@ -803,7 +803,7 @@
       },
       "content": [
         {
-          "type": "text",
+          "type": "heading",
           "value": "A Trial with the Medium's Revelations as Its Subject"
         },
         {
@@ -826,8 +826,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1934",
           "pages": "3"
         }
@@ -898,7 +898,7 @@
       "id": "428",
       "title": "Discovery of a Theft by a Medium — Kymi, 1955",
       "slug": "anakalipsi-klopis-apo-mentioum-kymi-1955",
-      "author": "Άγγελος Τανάγρας",
+      "author": "Angelos Tanagras",
       "date": "1955-12-01",
       "excerpt": "An unprecedented case of theft discovery in Kymi, Euboea, through telepathically synchronised communication with the medium «SOFIA – KASSANDRA», who revealed the perpetrator, the location of the stolen goods, and his kinship with the victim.",
       "locationTags": [
@@ -961,7 +961,7 @@
           "value": "The astonishing success of the medium, the detailed description of the events of the committed theft in the manner of a re-enactment, and above all the positive naming of the perpetrator as «ANTONIOS», made a deep impression upon us. We hope that future cooperation between your Society and the security forces would yield invaluable results for society at large."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The Commander of the Post (T.S.) M. Grigorakos"
         },
         {
@@ -992,8 +992,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Αστυνομικά Χρονικά Τεύχος 61",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 61",
           "year": "1955",
           "pages": "2948"
         }
@@ -1064,7 +1064,7 @@
       "id": "441",
       "title": "Eleni Kikidou — A New Medium of the SPR, 1933",
       "slug": "eleni-kikidou-neo-medium-1933",
-      "author": "Νικ. Παπ",
+      "author": "Nik. Pap.",
       "date": "1933-08-19",
       "excerpt": "The Society for Psychical Research presents Miss Eleni Kikidou, a new medium who has achieved success in telepathy and clairvoyance experiments.",
       "locationTags": [
@@ -1143,8 +1143,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1933",
           "pages": "2"
         }
@@ -1282,8 +1282,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ημερήσιος Κήρυξ",
-          "title": "Εφημερίδα Ημερήσιος Κήρυξ",
+          "name": "Imerisios Kiryx",
+          "title": "Imerisios Kiryx newspaper",
           "year": "1934",
           "pages": ""
         }
@@ -1474,8 +1474,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Νεολόγος Πατρών",
-          "title": "Εφημερίδα Νεολόγος Πατρών",
+          "name": "Neologos (Patras)",
+          "title": "Neologos (Patras) newspaper",
           "year": "1933",
           "pages": "12.05.1933"
         }
@@ -1551,7 +1551,7 @@
       "title": "A Medium Had Foreseen the Deaths of the Greek Prime Ministers — 1936",
       "slug": "medium-proeipe-thanatous-prothypourgon-1936",
       "date": "1936-04-16",
-      "source": "Ταχυδρόμος",
+      "source": "Tachydromos",
       "excerpt": "The medium Eleftheria Skariotou had predicted, on New Year's Eve of 1936, the successive deaths of four Prime Ministers, as well as bloody incidents in Athens before the elections.",
       "image": {
         "src": "/images/efimerides/prothipourgoi-medium.webp",
@@ -1632,8 +1632,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ταχυδρόμος",
-          "title": "Εφημερίδα Ταχυδρόμος",
+          "name": "Tachydromos",
+          "title": "Tachydromos newspaper",
           "year": "1936",
           "pages": "16.04.1936"
         }
@@ -1671,7 +1671,7 @@
       "title": "Medium Karyati Senses Earthquakes — 1933",
       "slug": "medium-karyati-diaisthaneite-seismous-1933",
       "date": "1933-06-06",
-      "source": "Εθνικός Κήρυξ",
+      "source": "Ethnikos Kiryx",
       "excerpt": "Ioanna Karyati, a recognised medium of the Society for Psychical Research, had a premonition of the devastating earthquakes in Kos and Chalkidiki hours before they struck, and simultaneously located the death of an elderly man in Thessaloniki.",
       "image": {
         "src": "/images/efimerides/medium-karyati-diaisthaneite-seismous-1933.webp",
@@ -1756,8 +1756,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Εθνικός Κήρυξ",
-          "title": "Εφημερίδα Εθνικός Κήρυξ",
+          "name": "Ethnikos Kiryx",
+          "title": "Ethnikos Kiryx newspaper",
           "year": "1933",
           "pages": "06.06.1933"
         }
@@ -1788,14 +1788,2196 @@
           "earthquake Chalkidiki 1933 prediction"
         ]
       }
+    },
+    {
+      "id": 715,
+      "slug": "eleni-palada-neo-mentioum-psychometria-1933",
+      "title": "Eleni Palada: A new medium of the Greek Society for Psychical Research - 1933",
+      "author": "I Vradyni",
+      "date": "1933-05-02",
+      "excerpt": "Sixteen-year-old Eleni Palada from Petralona, a new medium of the Greek Society for Psychical Research, presents phenomena of psychometry: from a few hairs or an object she senses to whom they belong. The article explains the “epipsychidion” and Professor Fischer's experiments with crime weapons.",
+      "image": {
+        "src": "/images/efimerides/elena-palada-neo-mentioum-1933.webp",
+        "alt": "The article “A new medium of the Greek Society for Psychical Research” in I Vradyni, 2 May 1933"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "Unknown human properties"
+        },
+        {
+          "type": "text",
+          "value": "A NEW MEDIUM OF THE GREEK SOCIETY FOR PSYCHICAL RESEARCH"
+        },
+        {
+          "type": "text",
+          "value": "The astounding power of psychometry"
+        },
+        {
+          "type": "text",
+          "value": "For some time now the Greek Society for Psychical Research has counted among its mediums one with truly astounding properties, the sixteen-year-old Miss Eleni Palada. This new medium, after being put to the test with great patience for four whole months, was proved to present phenomena of psychometry. She is the first medium to have appeared in our country with such properties."
+        },
+        {
+          "type": "text",
+          "value": "The phenomenon of psychometry consists in this, that certain individuals — mediums, naturally — can, by taking in their hands a few hairs from a person's head, a piece of cloth from their clothes or various objects they use, divine to which person they belong. Miss Palada, for example, is given various envelopes containing a few hairs from the heads of various persons, and she senses to whom they belong."
+        },
+        {
+          "type": "text",
+          "value": "This astounding phenomenon is explained as follows: psychophysiology accepts that in moments of psychic excitement the individual impregnates the surroundings, and especially the objects of immediate use, with something that constitutes part of the psychic self and that has been named the “epipsychidion”. The objects we use thus remain impregnated with the epipsychidion, that is, with our psychic world, and this a medium is able to sense."
+        },
+        {
+          "type": "heading",
+          "value": "PHOTOGRAPHS OF LOVED ONES AT THE HOUR OF DEATH"
+        },
+        {
+          "type": "text",
+          "value": "It is curious that the people, who by their unerring intuition have divined so many scientific truths, also know of the existence of the epipsychidion, or at least act as if they knew of it. It often happens, at the hour of death, that the sick person struggles in the last agony for a long time. If some person dear to the dying happens to be far away, the family at once declare that he wants to see this person. Then they bring to the dying man the photograph of the absent one or, if there is none, some garment of theirs or another object of theirs, and strangely the sick man seems to grow calm at once, as if he felt the presence of the absent loved one in person."
+        },
+        {
+          "type": "text",
+          "value": "And this is indeed what happens. The dying man, who at the hour of death is in an altogether special psychic state, acquires properties similar to those of a medium and really feels the presence of the individual to whom the objects belong; that is, he can discern the epipsychidion with which they have been impregnated."
+        },
+        {
+          "type": "text",
+          "value": "But the same is done by the witches and magicians too, most of whom are individuals with the properties of a medium. To speak to you of a loved one who is far away, they ask you to give them something of theirs; thus, through an object that person used, they often manage to sense the presence of the very individual, whom they sometimes describe to you with astounding accuracy. In this they are helped by the epipsychidion with which your loved one has impregnated their objects."
+        },
+        {
+          "type": "heading",
+          "value": "PROFESSOR FISCHER'S EXPERIMENTS"
+        },
+        {
+          "type": "text",
+          "value": "The first to establish the existence of the epipsychidion, about 80 years ago, was the professor of the University of Prague Fischer. Fischer indeed carried out very curious experiments on the impregnation, with their psychic self, of the instruments with which criminals commit their crimes. Crimes, as is well known, almost always take place in moments of exceptional psychic excitement, and it is in such moments, as we said, that the impregnation of the objects we use with the epipsychidion usually takes place."
+        },
+        {
+          "type": "text",
+          "value": "From the police directorate Fischer received many weapons with which crimes had been committed; after being suitably marked with special signs, they were mixed with other, ordinary weapons. All the weapons were given to a medium with psychometric properties, such as the present medium of the Greek Society for Psychical Research. The medium, under hypnosis, took up the ordinary weapons quite indifferently, but showed exceptional agitation on touching one of the weapons that had been given by the police."
+        },
+        {
+          "type": "text",
+          "value": "Minutes were kept during the experiments, and it was proved that the medium's agitation was greater on coming into contact with the weapons with which the most tragic crimes had been committed, the scenes of which the medium was evidently re-enacting. This experiment proved triumphantly that within the lifeless objects there was something of the individual who had used them. It is also characteristic that the epipsychidion remains for quite some time, even after death, in the lifeless world that we have impregnated with our psychic self."
+        },
+        {
+          "type": "heading",
+          "value": "THE NEW MEDIUM"
+        },
+        {
+          "type": "text",
+          "value": "The new medium, as we mentioned, is called Eleni Palada, is 16 years old, healthy, and lives at 19 Dorikion Street, in Petralona. Her father is one of the well-known merchants of the Market. Apart from the properties of psychometry, which she presents when she is under hypnosis, she is at the same time also a telepathic medium, capable of receiving and following the thought of the individual experimenting with her. She also takes part with considerable success in the long-distance telepathy experiments, that is, in the experiments in the transmission of thought between Athens and Vienna."
+        },
+        {
+          "type": "text",
+          "value": "The president of the Greek Society for Psychical Research managed to pick out this medium among the many new mediums with whom the Society experiments daily. For it must be stressed that the Society's work in the thorough and scientific investigation of psychical phenomena — as all those phenomena have come to be called whose origin has not yet been sufficiently elucidated — continues in spite of obstacles of every kind. In the volumes of the Society's journal “Psychikai Ereynai”, published without interruption for a number of years under the editorship of Mr Tanagras, one finds studies, experiments, announcements of every kind and other interesting material, which truly shed light on a great many questions still unknown even to the majority of our scientific world, and dispel very many superstitions and errors."
+        },
+        {
+          "type": "text",
+          "value": "G. TZAM-S"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
+          "year": "1933",
+          "date": "02.05.1933",
+          "page": "p. 3"
+        }
+      ],
+      "tags": [
+        "Eleni Palada",
+        "medium",
+        "psychometry",
+        "epipsychidion",
+        "telepathy",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "Petralona",
+        "1933"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Petralona"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Petralona",
+      "lat": 37.9686,
+      "lng": 23.709,
+      "seo": {
+        "metaTitle": "Eleni Palada, a Greek psychometry medium (1933) | haunted.gr",
+        "metaDescription": "Athens, 1933: 16-year-old medium Eleni Palada senses the owner of an object by touch. How psychometry works, and Fischer's tests with murder weapons.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/eleni-palada-neo-mentioum-psychometria-1933",
+        "keywords": [
+          "psychometry",
+          "psychometry medium",
+          "Eleni Palada",
+          "Oskar Fischer Prague",
+          "murder weapons psychometry",
+          "Greek mediums"
+        ]
+      }
+    },
+    {
+      "id": 720,
+      "slug": "konstantia-nikolaidou-metavivasi-skepsis-1925",
+      "title": "The lady who reads our thoughts: thought-transference experiments with Konstantia Nikolaidou - 1925",
+      "author": "Ethniki Foni",
+      "date": "1925-05-03",
+      "excerpt": "Journalists and the professor of Psychology Voreas watch, at the home of Angelos Tanagras, the new medium of the Greek Society for Psychical Research, Konstantia Nikolaidou from Piraeus, recounting under hypnosis stories that those present had thought of in another room.",
+      "image": {
+        "src": "/images/efimerides/konstantia-nikolaidou-metavivasi-skepsis-1925.webp",
+        "alt": "The article “Curious experiments in the transmission of thought” in Ethniki Foni, 3 May 1925"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "“Psychical Research”"
+        },
+        {
+          "type": "text",
+          "value": "CURIOUS EXPERIMENTS IN THE TRANSMISSION OF THOUGHT"
+        },
+        {
+          "type": "text",
+          "value": "A lady who reads our thoughts. — She recounts what we are thinking or remembering. — Yesterday's experiments. — How she saw those present without shoes and wearing fezzes!"
+        },
+        {
+          "type": "text",
+          "value": "A rare medium has recently been discovered by the “Greek Society for Psychical Research”, thanks to the tireless activity of its president, Mr Angelos Tanagras. This medium presents very interesting experiments in the transmission of thought: that is, she clearly reads what the person near her is thinking and what they remember or try to recall. At the same time, however, she also presents other phenomena, which are probably related to telaesthesia. The “Society for Psychical Research” is still studying the phenomena this medium presents and classifying them."
+        },
+        {
+          "type": "text",
+          "value": "This medium is Mrs Konstantia Nikolaidou from Piraeus, who kindly offered to be hypnotised, so that scientific studies may be made of the phenomena she presents."
+        },
+        {
+          "type": "text",
+          "value": "Yesterday afternoon we had the good fortune to be present at such experiments, which took place with this medium at the home of Mr Tanagras."
+        },
+        {
+          "type": "text",
+          "value": "There were a few journalists there and the professor of Psychology at the University, Mr Voreas. In front of us Mr Tanagras hypnotised the medium, in the presence of her husband too, and proceeded to the experiments. Mrs Konstantia was hypnotised very quickly. Mr Tanagras looked at her fixedly in the eyes for a few minutes. Before long the pupils of her eyes rolled and then her eyelids closed. She was now hypnotised."
+        },
+        {
+          "type": "text",
+          "value": "The first experiment in the transmission of thought took place as follows: we all left the room, in which only the medium and Mr Tanagras remained. We withdrew to an antechamber, passing through two rooms in between, and there, by ourselves, we considered what to suggest to the medium. One of those present recounted a whole story of an attack against him and so on, which he said had happened to him years before. This was the story the medium was to repeat."
+        },
+        {
+          "type": "text",
+          "value": "Then we entered the room. Mr Tanagras sat near her, and all the others around. Everyone's thought was on the story we had agreed upon, but no one said anything about it."
+        },
+        {
+          "type": "text",
+          "value": "— Can you tell us what happened to one of the gentlemen who are here? asked Mr Tanagras."
+        },
+        {
+          "type": "text",
+          "value": "— Yes."
+        },
+        {
+          "type": "text",
+          "value": "— To which gentleman did it happen? Can you tell us?"
+        },
+        {
+          "type": "text",
+          "value": "The medium, with some difficulty, managed to find his name syllable by syllable. And then little by little, without any help, she recounted the whole story, just as its hero had told it to us in the antechamber. It was evidently a transmission of the thought of all of us to the medium."
+        },
+        {
+          "type": "text",
+          "value": "Then Mr Tanagras tried to learn through the medium who was gathered in a house on Adrianou Street. The medium answered, after detailed verification, that Professor Sotiriadis and others had been there, but had already left. It was ascertained that this was accurate."
+        },
+        {
+          "type": "text",
+          "value": "We went out of the room again, and quite privately another of those present recounted a suicide attempt with all its details. We then returned to the room, and the medium recounted it in full, down to the smallest detail."
+        },
+        {
+          "type": "text",
+          "value": "During this experiment the following was also observed: that the medium recounted better and more quickly when her hand was held by the person thinking of the story. This is “transmission of thought by contact”."
+        },
+        {
+          "type": "text",
+          "value": "The hypnotised lady repeated without error other thoughts of those present too. Then Mr Tanagras said to her:"
+        },
+        {
+          "type": "text",
+          "value": "— When you wake up, you will see all of us with fezzes on our heads and without shoes. And when I touch your nose, you will sneeze…"
+        },
+        {
+          "type": "text",
+          "value": "After this Mr Tanagras woke her. The medium rubbed her eyes, yawned, stretched her arms, rubbed her eyes again and began to come to. When she seemed awake, she showed surprise and then began to laugh."
+        },
+        {
+          "type": "text",
+          "value": "— A fine costume for a drawing room! she then said, laughing noisily."
+        },
+        {
+          "type": "text",
+          "value": "— Why?"
+        },
+        {
+          "type": "text",
+          "value": "— What came over you to put on fezzes, and to be barefoot too!"
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras then touched her nose, and she began to sneeze noisily, once, twice, three, five times. He raised her head, stopped her sneezing and touched her on the forehead. In this way she came completely back to her senses. She seemed tired, but remembered nothing of all the above."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras continues his experiments with this medium and records his observations, expecting many new phenomena from her."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Ethniki Foni",
+          "title": "Ethniki Foni newspaper",
+          "year": "1925",
+          "date": "03.05.1925",
+          "page": "p. 1"
+        }
+      ],
+      "tags": [
+        "Konstantia Nikolaidou",
+        "medium",
+        "thought transference",
+        "telepathy",
+        "hypnosis",
+        "post-hypnotic suggestion",
+        "Angelos Tanagras",
+        "Theofilos Voreas",
+        "Greek Society for Psychical Research",
+        "1925"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Konstantia Nikolaidou, mind reader of Athens (1925) | haunted.gr",
+        "metaDescription": "Athens, 1925: the medium Konstantia Nikolaidou reads the thoughts of journalists and a psychology professor under hypnosis, at the home of Tanagras.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/konstantia-nikolaidou-metavivasi-skepsis-1925",
+        "keywords": [
+          "Konstantia Nikolaidou",
+          "Greek medium 1925",
+          "mind reading experiment",
+          "thought transference",
+          "telepathy Greece"
+        ]
+      }
+    },
+    {
+      "id": 722,
+      "slug": "larisa-fakara-charitomeno-mentioum-1925",
+      "title": "Larisa Fakara: a charming medium and Tanagras's suggestion experiments - 1925",
+      "author": "Eleftheros Typos",
+      "date": "1925-12-23",
+      "excerpt": "The young Georgian from Tiflis Larisa Fakara, a new medium of the Greek Society for Psychical Research, guesses numbers and shapes under hypnosis and, by post-hypnotic suggestion from Angelos Tanagras, “kills” a journalist with a paper knife, embraces her dead mother and sees those present naked.",
+      "image": {
+        "src": "/images/efimerides/larisa-fakara-charitomeno-mentioum-1925.webp",
+        "alt": "The article “A charming medium” in Eleftheros Typos, 23 December 1925"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "A CHARMING MEDIUM"
+        },
+        {
+          "type": "text",
+          "value": "Yesterday's experiments of Mrs Larisa Fakara — Transmission of thoughts and suggestion"
+        },
+        {
+          "type": "text",
+          "value": "The Greek Society for Psychical Research continues its efforts with praiseworthy persistence. A kind invitation gathered a few colleagues yesterday afternoon at the home of Mr Tanagras."
+        },
+        {
+          "type": "text",
+          "value": "Experiments in thought transmission and post-hypnotic suggestion were to take place with Mrs Larisa Fakara, a young and very charming Georgian from Tiflis. Mrs Fakara proved indeed to be one of the rare mediums. She began first with the experiments in thought transmission. To almost all the questions put to her Mrs Fakara answered successfully."
+        },
+        {
+          "type": "text",
+          "value": "One of the experimenters, who was in an adjoining room, separated by a half-closed door from the room where the medium was, noted on a slip of paper the number 222."
+        },
+        {
+          "type": "text",
+          "value": "— What did the gentleman write? Mrs Fakara, who had already been hypnotised, was asked."
+        },
+        {
+          "type": "text",
+          "value": "— Many twos."
+        },
+        {
+          "type": "text",
+          "value": "— Specify how many."
+        },
+        {
+          "type": "text",
+          "value": "— Three twos."
+        },
+        {
+          "type": "text",
+          "value": "Another, a lady, drew a triangle. The medium had no difficulty in finding that it was a geometrical shape and in specifying which shape it was."
+        },
+        {
+          "type": "text",
+          "value": "A third experimenter wrote the medium's name wrongly: “Faraka”."
+        },
+        {
+          "type": "text",
+          "value": "— What did I write?"
+        },
+        {
+          "type": "text",
+          "value": "Mrs Fakara was a little slow to answer. Then, in a low voice, she said:"
+        },
+        {
+          "type": "text",
+          "value": "— You wrote a name, a curious name… But you wrote it wrong."
+        },
+        {
+          "type": "text",
+          "value": "And then came the turn of the experiments in post-hypnotic suggestion — less scientific perhaps, but far more interesting and spectacular… To Mrs Fakara, still hypnotised, Mr Tanagras suggested the idea of carrying out the following criminal plan: to murder Mr Sp. Melas, who was lying on the divan, to steal his wallet and, when arrested by the police, to denounce her husband as the murderer."
+        },
+        {
+          "type": "text",
+          "value": "The medium had some objections:"
+        },
+        {
+          "type": "text",
+          "value": "— Why should I kill? Why should I incriminate my husband? And what about prison?"
+        },
+        {
+          "type": "text",
+          "value": "— I command you! ordered Mr Tanagras."
+        },
+        {
+          "type": "text",
+          "value": "Mrs Fakara, under the power of the suggestion, rose. She approached Mr Tanagras, who was holding a piece of paper in the shape of a knife."
+        },
+        {
+          "type": "text",
+          "value": "— Don't touch the knife, madam; you will cut your little hands."
+        },
+        {
+          "type": "text",
+          "value": "— No, give it to me for a moment."
+        },
+        {
+          "type": "text",
+          "value": "— But what do you want it for?"
+        },
+        {
+          "type": "text",
+          "value": "— Nothing; just to play with."
+        },
+        {
+          "type": "text",
+          "value": "She snatched the knife, looked around her anxiously and threw herself resolutely upon Mr Melas. With what fury did she plunge the paper knife into his breast! After the crime she threw down the knife and looked at her hands with the anguish of a criminal who sees blood. But the plan had to be carried out to the end. She approached the victim again to take his wallet. And then she began to weep:"
+        },
+        {
+          "type": "text",
+          "value": "— I am innocent! It was not I who killed!"
+        },
+        {
+          "type": "text",
+          "value": "— But who then killed this unhappy man? asked one of those present, playing the gendarme."
+        },
+        {
+          "type": "text",
+          "value": "Mrs Fakara did not hesitate to denounce her husband."
+        },
+        {
+          "type": "text",
+          "value": "But the medium's trials were not over. A heart-rending scene was to be played out before us. To Mrs Fakara was suggested the idea that our colleague Mr Papalexandrou is her mother, who has died. And the scene of the embrace of daughter and mother was truly moving."
+        },
+        {
+          "type": "text",
+          "value": "— Mummy! cried the medium, why did you leave me for so long? — and she wound herself round the neck of our happy colleague, whom she covered with kisses and caresses."
+        },
+        {
+          "type": "text",
+          "value": "A little later, however, in the person who a moment before had been her mother, the medium recognised Charlot, and laughed artlessly, heartily, with childish joy."
+        },
+        {
+          "type": "text",
+          "value": "And the merry epilogue:"
+        },
+        {
+          "type": "text",
+          "value": "It was suggested to the charming medium that those of us present — all men — were naked, stark naked."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras stood in the middle of the room and, striking the pose of Hermes, asked most brazenly:"
+        },
+        {
+          "type": "text",
+          "value": "— Do I look well like this, madam?"
+        },
+        {
+          "type": "text",
+          "value": "Poor Mrs Fakara! How she pulled a face when she imagined that she had the host before her naked. She hid her little face in her hands, turned to the wall and protested most vigorously:"
+        },
+        {
+          "type": "text",
+          "value": "— It is a disgrace. This is no way to behave to a woman whom one invites to one's home. Leave me, I am married."
+        },
+        {
+          "type": "text",
+          "value": "At this point the experiments ended, with very satisfactory results; they will be repeated next Saturday afternoon, again in the hospitable home of Mr Tanagras."
+        },
+        {
+          "type": "text",
+          "value": "Pal…"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Eleftheros Typos",
+          "title": "Eleftheros Typos newspaper",
+          "year": "1925",
+          "date": "23.12.1925",
+          "page": "p. 2"
+        },
+        {
+          "type": "newspaper",
+          "name": "I Elliniki",
+          "title": "I Elliniki newspaper",
+          "year": "1925",
+          "date": "23.12.1925",
+          "page": "pp. 1, 2",
+          "details": "Another account of the same sitting, signed Th. Potamianos"
+        }
+      ],
+      "tags": [
+        "Larisa Fakara",
+        "medium",
+        "post-hypnotic suggestion",
+        "thought transference",
+        "hypnosis",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "Tiflis",
+        "1925"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Larisa Fakara, the medium from Tiflis (1925) | haunted.gr",
+        "metaDescription": "Athens, 1925: the Georgian medium Larisa Fakara reads numbers in thought and, by post-hypnotic suggestion, “murders” a journalist with a paper knife.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/larisa-fakara-charitomeno-mentioum-1925",
+        "keywords": [
+          "Larisa Fakara",
+          "post-hypnotic suggestion experiment",
+          "Georgian medium",
+          "hypnosis murder experiment",
+          "Angelos Tanagras"
+        ]
+      }
+    },
+    {
+      "id": 723,
+      "slug": "tria-mentioum-arapis-vroutos-nikolaidou-1926",
+      "title": "Three mediums: Arapis, Vroutos and Konstantia Nikolaidou at the Society's offices - 1926",
+      "author": "F. G. (I Proia)",
+      "date": "1926-01-10",
+      "excerpt": "Doctors, professors, journalists and writers watch, at the home of Tanagras, three mediums of “thought transference”: Arapis and Vroutos, who carry out mental commands, and Konstantia Nikolaidou, who under hypnosis describes the laboratory of the microbiologist Sotiriadis without ever having seen it.",
+      "image": {
+        "src": "/images/efimerides/tria-mentioum-arapis-vroutos-nikolaidou-1926.webp",
+        "alt": "The article “Psychical Research – Three mediums” in I Proia, 10 January 1926"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "Psychical Research"
+        },
+        {
+          "type": "text",
+          "value": "THREE MEDIUMS"
+        },
+        {
+          "type": "text",
+          "value": "The study of the curious psychical phenomena has lately been continuing in Athens with great interest. This attention and activity around psychical phenomena is due chiefly to the “Greek Society for Psychical Research”. It has made many unbelievers, mainly scientists and intellectuals, become convinced that the phenomena of hypnotic suggestion and catalepsy are real, free of all trickery, and worthy of great attention and study. Yesterday afternoon too quite a few “doubting Thomases” had gathered at the home of Mr Tanagras, where the offices of the “Society for Psychical Research” are. There were doctors, professors, journalists, writers and several ladies. All of them wanted “to put their finger into the print of the nails” and be convinced."
+        },
+        {
+          "type": "text",
+          "value": "Three mediums of “thought transference” were there yesterday: Mr Arapis, Mr Vroutos and Mrs Konstantia Nikolaidou."
+        },
+        {
+          "type": "text",
+          "value": "Mr Arapis manages to read our thoughts while awake (in the waking state)! The thing is truly astounding. But it is limited to one speciality only: Mr Arapis carries out whatever action you mentally order him to do. You think, that is, that Mr Arapis must go there and do this and that, and he carries it all out exactly! This transmission of thought takes place by simple contact of the hands."
+        },
+        {
+          "type": "text",
+          "value": "So that we might be the first to be convinced, we began the experimenting. One of Mr Arapis's fingers touched my hands; he went ahead and I followed. It suddenly occurred to me that Mr Arapis should take a certain picture from the wall, unhook it and place it on the head of Mr S. Melas, who was present. Mr Arapis, without my telling him anything and without anyone else of those present knowing anything, went forward and carried out what I had thought. This was repeated with others present too. Each in turn thought of something, and Mr Arapis carried it out. It was observed, however, that the thoughts of some of those present he carried out more quickly and easily, while with others he had difficulty."
+        },
+        {
+          "type": "text",
+          "value": "Mr Vroutos — the son of the sculptor Vroutos — a rather nervous young man, under the influence of a small dose of cocaine read and carried out our thoughts even more easily than Mr Arapis. Mr Vroutos was not hypnotised either; he simply sharpened his senses with a pinch of the poison. I brought my hand close to his hand and suggested to him to do the following: to unhook from the wall a certain mask, one of the two that hung there, to find Mr Tanagras, who was in another room, and to put it on him. All this I merely thought, without uttering a word. Mr Vroutos made many nervous movements and little by little, under the influence of a lively nervous agitation, carried out exactly all that I had thought!"
+        },
+        {
+          "type": "text",
+          "value": "Then I thought that he should find a book and open it at a certain page. He managed to find the book and leaf through it, but had great difficulty in finding the page. Mr Vroutos and Mr Arapis performed a multitude of other similar experiments, succeeding for the most part with great accuracy."
+        },
+        {
+          "type": "text",
+          "value": "But the most astounding phenomena of thought transference took place yesterday with Mrs Konstantia Nikolaidou. This medium, when hypnotised, reads most clearly the thoughts of the person before her. Whole stories, journeys, narratives, images she can recall without your saying a word to her, or with simple questions."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras hypnotised her and, before the experiments in thought transference began, presented the strange phenomena of “post-hypnotic suggestion”. When he had hypnotised her, he suggested to her that a golden butterfly would fly into the room, that they would chase it together and catch it and that she would offer it to a lady, and that as soon as the lady took it, the butterfly would turn into a mouse. Then he woke her. Mrs Konstantia rose and, astonished, plainly showed that she was seeing a golden butterfly. Then she began to chase it. At last she caught it — that is, she caught a handkerchief. She described it with enthusiasm and then offered it to a lady. Then suddenly the expression of her face changed, as if she felt disgust and terror. “A mouse!” she said. She was upset and made to leave. But Mr Tanagras hypnotised her again."
+        },
+        {
+          "type": "text",
+          "value": "Then he suggested to her that it is raining hard and that they are going to swim to save themselves. And as soon as he woke her, she began to shout that we shall drown and to try to save herself by swimming."
+        },
+        {
+          "type": "text",
+          "value": "When he had put her to sleep again, Mr Tanagras suggested to her something even more terrible: that two zeibeks with their yataghans want to slaughter her little child! Mrs Nikolaidou's terror when she woke was truly horrible! She fell on her knees before the imaginary zeibeks and pleaded with them… Then she began to weep, and in the end, now beside herself with terror, she rushed and snatched from their hands her imaginary child, which was quite simply a cushion…"
+        },
+        {
+          "type": "text",
+          "value": "Truly, this scene was terribly moving… And a lady was heard to say:"
+        },
+        {
+          "type": "text",
+          "value": "— How cruel Mr Tanagras is!"
+        },
+        {
+          "type": "text",
+          "value": "The most important of the experiments in thought transference with Mrs Konstantia was carried out by the microbiologist Mr Sotiriadis, a complete unbeliever until yesterday… Mrs Konstantia, hypnotised, managed to repeat what he was thinking and to read to him the contents of a French letter. This was done by reading Mr Sotiriadis's thoughts, because Mrs Konstantia neither saw the letter nor knows French. Then, at Mr Sotiriadis's invitation, Mrs Konstantia described to him in detail the interior of his laboratory and his assistants, one of whom was even wearing a white cap… She described to him the arrangement of the test tubes, the boxes and the apparatus, everything, everything… These things she had never seen nor known, because naturally she has no knowledge of the science of Pasteur. In the end Mrs Konstantia even read the sign of Mr Sotiriadis's laboratory, which she had never seen, nor even knows of its existence."
+        },
+        {
+          "type": "text",
+          "value": "After the end of the experiments Mr Tanagras ordered her to be rested and cheerful! And indeed, after so many emotions that she had undergone while hypnotised, she woke up calm, rested, cheerful…"
+        },
+        {
+          "type": "text",
+          "value": "F. G."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Proia",
+          "title": "I Proia newspaper",
+          "year": "1926",
+          "date": "10.01.1926",
+          "page": "p. 3"
+        }
+      ],
+      "tags": [
+        "medium",
+        "thought transference",
+        "post-hypnotic suggestion",
+        "Konstantia Nikolaidou",
+        "Arapis",
+        "Vroutos",
+        "Angelos Tanagras",
+        "Sotiriadis",
+        "Greek Society for Psychical Research",
+        "1926"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Three Greek telepathy mediums tested (1926) | haunted.gr",
+        "metaDescription": "Athens, 1926: three mediums read minds before doctors and writers. Konstantia Nikolaidou describes a laboratory she has never seen, under hypnosis.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/tria-mentioum-arapis-vroutos-nikolaidou-1926",
+        "keywords": [
+          "Greek mediums",
+          "thought transference experiments",
+          "mind reading Athens 1926",
+          "Konstantia Nikolaidou",
+          "post-hypnotic suggestion"
+        ]
+      }
+    },
+    {
+      "id": 724,
+      "slug": "konstantina-to-ischyrotero-mentioum-irakleio-1928",
+      "title": "The most powerful medium in Greece: Konstantina and the phenomena of Heraklion - 1928",
+      "author": "D. S. D. (Theatis)",
+      "date": "1928-05-05",
+      "excerpt": "The magazine Theatis meets in Athens Konstantina K., the maid who in Heraklion, in the house of the chemist Eleftherios Platon, brought about levitating tables, a piano that played by itself and automatic writing, phenomena investigated by Angelos Tanagras and certified in a protocol by officials of Heraklion.",
+      "image": {
+        "src": "/images/efimerides/konstantina-to-ischyrotero-mentioum-irakleio-1928.webp",
+        "alt": "The page “Spiritualism in Greece” of the magazine Theatis, 5 May 1928"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "SPIRITUALISM IN GREECE — PART TWO"
+        },
+        {
+          "type": "text",
+          "value": "The most powerful medium in Greece. — A conversation with Konstantina. — In which the table rises into the air and turns somersaults. — A dance of furniture and objects. — The little table rises, goes out into the corridor and returns by itself to its place. — The invisible hands that feel and strike the experimenters. — The piano plays by itself. — Charikleia of Pyrgos. — The two best-known spiritualist centres in Athens."
+        },
+        {
+          "type": "text",
+          "value": "In this issue of Theatis I shall speak to you about the most powerful “medium” that has ever appeared in Greece, Miss Konstantina K. If the phenomena produced by Konstantina are real — and we must accept that they are, since they are certified by reliable witnesses and, as we shall see below, a protocol was even drawn up with their signatures, in which these phenomena are confirmed, with every fraud or illusion excluded — then we must accept that this “medium” manages to combine rare mediumistic properties, and is one of the few that exist today in the whole world."
+        },
+        {
+          "type": "text",
+          "value": "Konstantina has been in Athens for ten months. She is in service at the house of Mrs Fragkaki, on Mavromichali Street. The people who gave me the information assured me that not only is an experiment with Konstantina out of the question, but that she will not even agree to speak about these phenomena. Many times they proposed to use her as a medium for experiments in psychical research; ladies interceded to persuade her, they offered her a generous fee, but Konstantina rejected the proposals, preferring to live quietly, in obscurity, earning very little."
+        },
+        {
+          "type": "text",
+          "value": "Nevertheless I went to the house on Mavromichali Street and spoke with Mrs Fragkaki, who told me: “If Konstantina wants to do an experiment, she is free to”. At that very moment a girl of about twenty enters the room, of medium height, in black clothes, a brunette with a very pleasant face and very expressive eyes; she greeted me boldly and told me: “I am Konstantina. I no longer do experiments. What was done in Heraklion, Crete, is enough. Do you think these things happen easily and at the first try? Sometimes you may hold ten or even twenty sittings without anything happening”."
+        },
+        {
+          "type": "text",
+          "value": "However much I insisted, Konstantina proved unyielding. She is unselfish and money makes no impression on her, although she is poor. She stays at Mrs Fragkaki's because this is a serious house and they treat her with true affection. She is contented, safe, quiet. She wants nothing more. When she saw my interest in spiritualist phenomena, she herself recounted their story to me."
+        },
+        {
+          "type": "heading",
+          "value": "THE FIRST EXPERIMENTS"
+        },
+        {
+          "type": "text",
+          "value": "According to the accounts of Konstantina, of her brother, whom I met in Piraeus where he works, the lecture given by Mr Platon in Heraklion and other testimonies, these phenomena were produced as follows:"
+        },
+        {
+          "type": "text",
+          "value": "Mr Eleftherios Platon, a chemist of the Ministry of Finance, posted to Heraklion, Crete, occupied himself with spiritualism, but theoretically; he was content to follow its progress in the various parts of the world and to study the relevant writings. One day, three years ago, he decided to experiment himself in his house, using the very well-known little table. He obtained some movements, to which he paid no attention — in any case he did not accept that the movements were due to the intervention of a spirit. He attributed them to an unconscious movement of the fingers of those sitting round the table. The little table, however, advised him typtologically (that is, by raps) to use as a medium a certain girl who was in service in his house. The indication was not heeded, but it was made repeatedly and with such insistence that Mr Platon decided to comply. He called the girl, and from then on the experiments took place with her. And then astounding phenomena appeared, which persuaded various scientists, among them Mr Angelos Tanagras, to go to Heraklion to watch them. That girl was Konstantina K."
+        },
+        {
+          "type": "text",
+          "value": "Here are some of the phenomena produced through the mediation of this “medium”."
+        },
+        {
+          "type": "text",
+          "value": "One evening, while the circle of experimenters was sitting in the dark, one of Mr Platon's sons cried out that a hand had touched him on the forehead. A few moments later the other son felt similar touches on his leg. At the next sitting Mr Platon himself felt a hand run along the whole shin of his left leg up to the knee, which it squeezed lightly with its fingers. These touches continued at the following sittings too, until one night the mysterious hands began to play the piano! Mr Platon lit a match and, after making sure that there was no one at the piano and taking hold of the medium's hands, asked for the experiment to be repeated. Again the piano began to play by itself."
+        },
+        {
+          "type": "text",
+          "value": "At the sittings that followed, the phenomena were produced with ever-increasing intensity."
+        },
+        {
+          "type": "heading",
+          "value": "ASTOUNDING PHENOMENA"
+        },
+        {
+          "type": "text",
+          "value": "One night the little table rose above those seated and advanced through the air; everyone got up and watched it move towards the door of the room, which opened abruptly by itself, go out of the room and then return by itself! It was in its place, while all the experimenters were still in the corridor. They went and sat down in their places. No one laid hands on the little table, which rises into the air, right up beneath the ceiling, tilts to one side and the other, makes very rapid turns, goes up and down and finally returns exactly to its place. At the same time a book of musical pieces lands on the little table. Mr Platon challenges the spirit to bring him an ashtray for his cigarette. Before he finishes his request, the ashtray is on the table! Other objects are hurled about the room; those present feel invisible hands caressing them and giving them light little slaps."
+        },
+        {
+          "type": "text",
+          "value": "The next day the phenomena are repeated even more intensely. The little table makes the same movements, music books are hurled from one end of the room to the other, objects such as vases, ornaments, ashtrays and so on travel through the air and go from one table to another, and finally the piano begins to play by itself pieces by great composers, unknown to all those present. Besides the other phenomena, completely automatic writing is also achieved. Mr Platon placed a sheet of paper on the piano and a pencil on top of it. The pencil rose by itself and began to write. Whole pages were written in this way with astounding speed!"
+        },
+        {
+          "type": "text",
+          "value": "These sittings were directed by a certain spirit, which gave typtologically both the opening and the close."
+        },
+        {
+          "type": "text",
+          "value": "Besides the written communications, automatic drawing took place too. Konstantina showed me a photograph of various drawings which, as she told me, were made in crayon by a spirit within a very few minutes. The originals of the pictures are in Mr Platon's possession in Heraklion."
+        },
+        {
+          "type": "heading",
+          "value": "CONFIRMATION"
+        },
+        {
+          "type": "text",
+          "value": "The president of the Greek Society for Psychical Research, Mr Angelos Tanagras, went to Heraklion expressly to observe the phenomena and, as he himself assured me, carried out an experiment under the strictest control. After he had sent everyone out of the room, there remained only himself, the medium and one other gentleman. Both held the hands of the medium, who was kneeling in a corner of the room. In the middle was the little table, which after a few moments rose into the air and remained raised for half a minute. At the moment of the levitation Mr Tanagras used a powerful electric torch, whose light he cast on the table."
+        },
+        {
+          "type": "text",
+          "value": "To confirm the phenomena protocols were also drawn up, which bear the signatures: Andreas Vourdoumpakis, headmaster; Spyridon Farantatos, headmaster; Georgios Pervolarakis, teacher; Nikolaos Metaxas, director of the Heraklion Chamber of Commerce; Georgios Kontonikolakos, director of the Commercial School of Heraklion; Ioannis Kallipolitis, accountant; Nikolaos Sotiriou, chemist. The above, after certifying all the phenomena I have mentioned, add:"
+        },
+        {
+          "type": "text",
+          "value": "“All these phenomena took place in absolute darkness and under full control, and we unanimously affirm that any fraud was impossible”."
+        },
+        {
+          "type": "text",
+          "value": "It should be noted that the phenomena were interrupted on 18 January 1926 “for a higher reason or by a higher will”, as was announced, and perhaps for this reason Konstantina hesitates to attempt such experiments, although not all the phenomena stopped; that is, the phenomena of telekinesis and others continued to be produced."
+        },
+        {
+          "type": "text",
+          "value": "I told you in the previous issue that spiritualist phenomena are produced through the hypnosis of the medium and her connection with a spirit. And I added that not all those who are hypnotised are mediums, as many wrongly believe. Konstantina produces these phenomena without another person hypnotising her. She sits before the little table or anywhere else, and after a few moments the phenomena begin to appear. Konstantina herself told me that at the moment the phenomena are produced she is in a normal state, as always. And yet she is in a light hypnosis, so light that she does not feel it herself. The spiritualists accept that it is the spirit that hypnotises her, while those who do not accept communication with spirits and their intervention believe that she hypnotises herself."
+        },
+        {
+          "type": "text",
+          "value": "I also mentioned another medium — Charikleia Vlachou from the village of Granitseika near Pyrgos, who is said to produce a multitude of phenomena. These, however, have not been verified. Levitation, which was performed by the famous medium, the Englishman Home, has not been confirmed in Charikleia, nor has “dematerialisation”, that is, her transfer from one place to another through any obstacle: walls, closed doors and so on. Charikleia's properties seem, so far, limited. It is certain that she has clairvoyance and foresight; she has foretold various events in detail. The verification of the facts is, moreover, made difficult by the stubbornness of her relatives, who insist that it is a matter of living criminals who are harassing her, and do not allow anyone to communicate with the girl; this prevents the investigation and the verification of possibly greater properties."
+        },
+        {
+          "type": "text",
+          "value": "And now we come to the two largest and best-known spiritualist centres in Greece: that of Mr L. Apostolidis, at 44 Amalias Avenue, and that of Mr Chr. Dimaratos, at 38 Marathonos Street. Both have been operating in Athens for some time. We shall speak of their work and of the results they have achieved in the next issue."
+        },
+        {
+          "type": "text",
+          "value": "D. S. D."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Theatis",
+          "title": "Theatis newspaper",
+          "year": "1928",
+          "date": "05.05.1928",
+          "page": "p. 5",
+          "details": "Series “Spiritualism in Greece”, part 2"
+        }
+      ],
+      "tags": [
+        "Konstantina",
+        "medium",
+        "Heraklion",
+        "Eleftherios Platon",
+        "telekinesis",
+        "levitation",
+        "automatic writing",
+        "Charikleia Vlachou",
+        "Angelos Tanagras",
+        "spiritualism",
+        "1928"
+      ],
+      "locationTags": [
+        "Greece",
+        "Crete",
+        "Heraklion"
+      ],
+      "mainArea": "Crete",
+      "subLocation": "Heraklion",
+      "lat": 35.3387,
+      "lng": 25.1442,
+      "seo": {
+        "metaTitle": "Konstantina, Greece’s most powerful medium (1928) | haunted.gr",
+        "metaDescription": "Crete, 1920s: tables levitate, a piano plays by itself and a pencil writes alone near the maid Konstantina, investigated by Tanagras in Heraklion.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/konstantina-to-ischyrotero-mentioum-irakleio-1928",
+        "keywords": [
+          "most powerful Greek medium",
+          "levitation Crete",
+          "automatic writing",
+          "table levitation Heraklion",
+          "spiritualism Greece",
+          "physical medium"
+        ]
+      }
+    },
+    {
+      "id": 725,
+      "slug": "elpiniki-athanasopoulou-14chrono-mentioum-diorasi-1928",
+      "title": "Elpiniki Athanasopoulou: the astonishing phenomena of a fourteen-year-old medium - 1928",
+      "author": "Psychistis (I Elliniki)",
+      "date": "1928-06-03",
+      "excerpt": "Fourteen-year-old Elpiniki Athanasopoulou, trained by the Greek Society for Psychical Research, finds under hypnosis the word inside sealed envelopes and shows clairvoyance and psychometry, while by post-hypnotic suggestion she sees huge noses and ladies smoking long pipes.",
+      "image": {
+        "src": "/images/efimerides/elpiniki-athanasopoulou-14chrono-mentioum-diorasi-1928.webp",
+        "alt": "The article “The astonishing phenomena presented by a young medium” in I Elliniki, 3 June 1928"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "The psychophysical sciences"
+        },
+        {
+          "type": "text",
+          "value": "THE ASTONISHING PHENOMENA PRESENTED BY A YOUNG MEDIUM"
+        },
+        {
+          "type": "text",
+          "value": "Some curious and very interesting experiments"
+        },
+        {
+          "type": "text",
+          "value": "A girl of 14. — Phenomena of clairvoyance. — Telepathy and thought transference. — The experiments of the sealed envelope. — And a little psychometry. — What Mr Tanagras says. — Post-hypnotic suggestion. — The scientific observations."
+        },
+        {
+          "type": "heading",
+          "value": "AT THE SOCIETY FOR PSYCHICAL RESEARCH"
+        },
+        {
+          "type": "text",
+          "value": "A new medium has appeared in recent days, who presents astonishing phenomena of clairvoyance. This medium, barely fourteen years old, had been in training with the Society for Psychical Research for about five months. At first she had presented phenomena of telepathy. University professors and other scientists and psychiatrists passed before the young Miss Elpiniki Athanasopoulou and watched in amazement the phenomena she presented with such ease. Lately, however, Elpiniki began to present phenomena of clairvoyance, a rare thing for Greece, and even for the other countries where metapsychical institutes operate."
+        },
+        {
+          "type": "text",
+          "value": "Telepathy, of course, has come to be almost — at least for psychical research — a common phenomenon. Very many mediums present telepathic phenomena — it is from there that everything begins —, with the sole difference that the general public takes them for supernatural things, whereas it is merely a matter of simple thought transference."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras foresees a very great future for this medium and believes that the specialist scientists of the European states will greatly envy Greece its good fortune in having such a medium; Greece, which, however, does not have scientists and a public interested in these phenomena, while it shows so much interest in the coffee cup and the card-readers."
+        },
+        {
+          "type": "heading",
+          "value": "SOME EXPERIMENTS"
+        },
+        {
+          "type": "text",
+          "value": "Because of her young age, and because she is still at the beginning, the Society for Psychical Research avoids tiring the medium, and the experiments take place in a narrow scientific circle. The evening before last we had the honour of attending the few experiments."
+        },
+        {
+          "type": "text",
+          "value": "While the medium is in a hypnotic state — she keeps her senses intact, however —, she is given a sealed envelope, inside which there is a piece of paper with one word."
+        },
+        {
+          "type": "text",
+          "value": "The person who gives her the envelope does not know the word, and this is the difference between telepathy and clairvoyance. For in the first case the medium reads the word with the eyes, taking it from the other's thought, while in clairvoyance the word is imprinted within the brain, and then the medium hears this word being pronounced, as if someone else had whispered it in her ears."
+        },
+        {
+          "type": "text",
+          "value": "Let us return to the envelope. The medium takes it, feels it, places it on her forehead — her eyes are closed — and finds the word, which she then says. The person who gives the envelope may, so that all doubt is excluded, be anyone at all, even the one most ignorant of psychical phenomena; he himself then opens the envelope and checks the accuracy of the experiment. Professor Livieratos repeated the experiment twenty times and was left speechless."
+        },
+        {
+          "type": "text",
+          "value": "He gives an envelope."
+        },
+        {
+          "type": "text",
+          "value": "— Syros, cries the medium."
+        },
+        {
+          "type": "text",
+          "value": "In another there is a card, the six of hearts; in another the word “Russia”. With the same ease she finds all the words and whatever is depicted on the playing card."
+        },
+        {
+          "type": "heading",
+          "value": "AND PSYCHOMETRY"
+        },
+        {
+          "type": "text",
+          "value": "But while the clairvoyance experiments are continuing, the members of the Society at one point start up and Mr Tanagras exclaims: “Psychometry!”"
+        },
+        {
+          "type": "text",
+          "value": "The medium presents a new phenomenon, psychometry. As soon as she is given an envelope, she lets it go with disdain:"
+        },
+        {
+          "type": "text",
+          "value": "— Oof! This is my name; you've given it to me so many times."
+        },
+        {
+          "type": "text",
+          "value": "How is the finding of the word explained before the medium brings the envelope into contact with her forehead? Mr Tanagras initiates us into the mysteries: “It is a matter”, he tells us, “of psychometry. In the objects we touch there remains something of our existence, and in this way many phenomena are explained, the explanation of which it was formerly impossible for science to give. For example, the vampires that appear in certain places are, according to psychometry, nothing but remnants of the existence of a dead person, which are like Roentgen rays. That is why the tradition has persisted of scalding the place where the vampire appears. Naturally, when those particles are destroyed, the phenomena cease”."
+        },
+        {
+          "type": "heading",
+          "value": "POST-HYPNOTIC SUGGESTION"
+        },
+        {
+          "type": "text",
+          "value": "But in so-called post-hypnotic suggestion too Elpiniki does not lag behind. While she is under hypnosis, she is given the command that, when she wakes, she is to see certain objects or persons altered."
+        },
+        {
+          "type": "text",
+          "value": "— When you wake up, you will have a big nose, says Mr Tanagras."
+        },
+        {
+          "type": "text",
+          "value": "Elpiniki wakes and almost immediately begins to wonder: “Holy Virgin! What a nose this is…” and she feels her nose in terror."
+        },
+        {
+          "type": "text",
+          "value": "— You are wearing neither stockings nor shoes… Shame…"
+        },
+        {
+          "type": "text",
+          "value": "— Ah! You are not at all polite here. You have taken my shoes…"
+        },
+        {
+          "type": "text",
+          "value": "— Look what long nails Mrs D. has, see Mrs M. smoking a long pipe."
+        },
+        {
+          "type": "text",
+          "value": "The medium stresses that she sees all this and a host of other things that are suggested to her, and expresses her surprise."
+        },
+        {
+          "type": "text",
+          "value": "— How cold it is. Are you cold, Elpiniki?"
+        },
+        {
+          "type": "text",
+          "value": "And Elpiniki's teeth chatter continually from the shivering, while those present, along with their laughter, also show their wonder…"
+        },
+        {
+          "type": "text",
+          "value": "One could write whole columns with the phenomena of the new medium. But we shall follow her in her development, and we believe that in the very near future we shall record new phenomena."
+        },
+        {
+          "type": "text",
+          "value": "PSYCHISTIS"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Elliniki",
+          "title": "I Elliniki newspaper",
+          "year": "1928",
+          "date": "03.06.1928",
+          "page": "p. 4"
+        }
+      ],
+      "tags": [
+        "Elpiniki Athanasopoulou",
+        "medium",
+        "clairvoyance",
+        "telepathy",
+        "psychometry",
+        "post-hypnotic suggestion",
+        "Angelos Tanagras",
+        "Livieratos",
+        "Greek Society for Psychical Research",
+        "1928"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Elpiniki, the 14-year-old clairvoyant medium (1928) | haunted.gr",
+        "metaDescription": "Athens, 1928: 14-year-old Elpiniki Athanasopoulou reads words in sealed envelopes. Tanagras explains psychometry and why vampires are scalded.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/elpiniki-athanasopoulou-14chrono-mentioum-diorasi-1928",
+        "keywords": [
+          "Elpiniki Athanasopoulou",
+          "child medium Greece",
+          "clairvoyance sealed envelope",
+          "psychometry",
+          "Greek vampires explanation",
+          "Angelos Tanagras"
+        ]
+      }
+    },
+    {
+      "id": 728,
+      "slug": "kleio-georgiou-magnitiki-velona-athanasiadis-1932",
+      "title": "Kleio Georgiou: the medium who influences the magnetic needle - 1932",
+      "author": "I Vradyni",
+      "date": "1932-06-02",
+      "excerpt": "The Greek Society for Psychical Research presents Miss Kleio Georgiou, a medium who, in the University's Physics laboratory, deflects the magnetic needle with her hands. The professor of Physics Athanasiadis confirms the phenomenon and calls for scientific research.",
+      "image": {
+        "src": "/images/efimerides/kleio-georgiou-magnitiki-velona-athanasiadis-1932.webp",
+        "alt": "The article “An astounding medium – She influences the magnetic needle” in I Vradyni, 2 June 1932"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "Discovered"
+        },
+        {
+          "type": "text",
+          "value": "AN ASTOUNDING MEDIUM"
+        },
+        {
+          "type": "text",
+          "value": "She influences the magnetic needle and moves objects from a distance"
+        },
+        {
+          "type": "heading",
+          "value": "Tomorrow's experiments before University professors"
+        },
+        {
+          "type": "text",
+          "value": "A very rare telekinetic medium, with magnetic properties besides, has been revealed by the Society of Psychophysiology (Psychical Research). This medium is Miss Kleio Georgiou, who presented herself to the Society for Psychical Research about three months ago and made known her exceptional properties. The president of the Society for Psychical Research, Mr A. Tanagras, subjected Miss Georgiou to long experimentation, in order to be convinced of her worth as a medium, before proceeding to any announcement to the press."
+        },
+        {
+          "type": "text",
+          "value": "From the experiments he carried out, Mr Tanagras was convinced that Miss Kleio Georgiou was indeed one of the most important mediums, with unprecedented telekinetic properties. Mr Tanagras, however, did not wish to confine the examination of the medium to the Society's laboratories alone, but presented Miss Georgiou to University professors, before whom the relevant experiments were repeated. Thus, now in the Physics laboratories of the University and in the presence of the professors Mr Athanasiadis and Mr Chondros, experiments took place with truly astounding results, as those present themselves affirm."
+        },
+        {
+          "type": "heading",
+          "value": "WHAT MR ATHANASIADIS SAYS"
+        },
+        {
+          "type": "text",
+          "value": "This morning we met the professor of Physics Mr Athanasiadis at the Chemistry building and asked him for information about the astounding properties of the medium Miss Georgiou. The professor did not hesitate to assure us that this is indeed an astounding and unprecedented phenomenon, the explanation of which, at first sight, is quite difficult."
+        },
+        {
+          "type": "text",
+          "value": "— The president of the Society for Psychical Research, Mr Athanasiadis tells us, asked for experiments to be made in our presence, so that the medium's properties might be ascertained from a purely scientific point of view; if ascertained, these could provide serious data for scientific research. The experiments were indeed carried out, and during them quite exceptional phenomena were ascertained."
+        },
+        {
+          "type": "text",
+          "value": "“The medium, who, when hypnotised, falls into a state of hyperexcitation, was called upon to move her hands about above a magnetic needle. With surprise all of us present saw the magnetic needle being influenced by the proximity of the medium's hands and taking other directions, finding its natural direction again as soon as the medium moved away. In other words, the presence of the medium acted upon the magnetic needle exactly like a common magnet."
+        },
+        {
+          "type": "heading",
+          "value": "THE INTERPRETATION IS DIFFICULT"
+        },
+        {
+          "type": "text",
+          "value": "We then asked Mr Athanasiadis, as absolutely competent in the matter, what explanation he gives of the phenomenon. Mr Athanasiadis answered us as follows: “The scientific explanation of this phenomenon is of course imperative, since the phenomenon, as I stressed to you above, has been ascertained by repeated experiments. But the explanation, on the basis of the scientific data, is neither ready to hand nor easy. The phenomenon needs special scientific observation and research, so that a responsible and scientific explanation may be given of it."
+        },
+        {
+          "type": "text",
+          "value": "I personally, continued Mr Athanasiadis, think that scientific research must turn to the examination of the physiological condition of the medium, that is, of the organic alterations that act upon external objects and specifically upon the magnetic needle. For, as I told you, at the time of the experiments the medium is in a quite exceptional physiological condition. Scientific research in this direction of course requires a long time and deep observation, but I think that it will give us the thread to the solution of the question."
+        },
+        {
+          "type": "heading",
+          "value": "THE OBJECTS DANCE"
+        },
+        {
+          "type": "text",
+          "value": "As for the movements of objects you ask me about, continues Mr Athanasiadis, I cannot give you a definite answer, because I was not present at the relevant experiments, which took place at the offices of the Society of Psychophysiology. As Mr Tanagras assured me, however, the medium had complete success in such experiments too and managed to move a great many objects inside the room”."
+        },
+        {
+          "type": "text",
+          "value": "Indeed, the telekinetic experiments that took place at the Society's offices were crowned with complete success. Many objects, under the medium's influence, began to move or, better, began literally to dance in the hall. It is of course true that on other occasions too, both in the capital and in the provinces, phenomena of telekinesis (the moving of objects) have been noted. But these phenomena were ascertained not during the performance of experiments, but only by the household of the persons who provoked them. Now, for the first time, the phenomena of telekinesis are repeated in experiments. To this day these phenomena are attributed to the psychodynamism of the persons who provoke them, or rather to the radioactivity emitted from their bodies."
+        },
+        {
+          "type": "text",
+          "value": "Tomorrow at the Society's offices there will also be an official demonstration of the medium Miss Georgiou, before representatives of the press and scientists. During the demonstration experiments will be performed in moving the magnetic needle, and objects in general, from a distance. Relevant scientific studies of the medium's astounding properties have already been published in German and English periodicals."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
+          "year": "1932",
+          "date": "02.06.1932",
+          "page": "p. 3"
+        }
+      ],
+      "tags": [
+        "Kleio Georgiou",
+        "medium",
+        "telekinesis",
+        "magnetic needle",
+        "Athanasiadis",
+        "University of Athens",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "1932"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Kleio Georgiou, telekinesis and the compass (1932) | haunted.gr",
+        "metaDescription": "Athens University, 1932: the medium Kleio Georgiou deflects a magnetic needle with her hands. Physics professor Athanasiadis confirms the phenomenon.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/kleio-georgiou-magnitiki-velona-athanasiadis-1932",
+        "keywords": [
+          "Kleio Georgiou",
+          "Cleio medium",
+          "telekinesis compass needle",
+          "Greek telekinesis",
+          "psychokinesis Athens 1932",
+          "Angelos Tanagras"
+        ]
+      }
+    },
+    {
+      "id": 731,
+      "slug": "ioanna-karyati-thessaloniki-tilepathitiko-mentioum-1933",
+      "title": "A well-known lady of Thessaloniki becomes a famous medium in Athens - 1933",
+      "author": "Makedonia",
+      "date": "1933-04-12",
+      "excerpt": "The wife of a Thessaloniki industrialist, under the pseudonym Ioanna Karyati, hears a mysterious voice telling her news of her parents in Athens, which proves true. Angelos Tanagras diagnoses her as a telepathic medium and brings her to the Greek Society for Psychical Research.",
+      "image": {
+        "src": "/images/efimerides/ioanna-karyati-thessaloniki-tilepathitiko-mentioum-1933.webp",
+        "alt": "The article “A well-known lady of Thessaloniki becomes a famous medium in Athens” in Makedonia, 12 April 1933"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "Spiritualist phenomena"
+        },
+        {
+          "type": "text",
+          "value": "A well-known lady of Thessaloniki becomes a famous medium in Athens"
+        },
+        {
+          "type": "text",
+          "value": "Psychical research is gaining more ground in Greece day by day. Communication by telepathy between Athens and other European cities, as the Society for Psychical Research at least promises us, will, it seems, be very interesting and will hold surprises for us."
+        },
+        {
+          "type": "text",
+          "value": "This is attested by a very curious event that happened recently to a very well-known lady of Thessaloniki, whose parents have been living in Athens since the Asia Minor Catastrophe. Although she had not been in touch with her parents for quite some time, she received news of them in an entirely mysterious way, which by chance revealed that this lady was a telepathic medium of the first order."
+        },
+        {
+          "type": "text",
+          "value": "She is the wife of an industrialist settled in Thessaloniki, Mrs Ioanna Karyati — this at least is the pseudonym under which she wished to hide her real name in the official announcements of the Society for Psychical Research —, a lady of exceptionally delicate psychic disposition and temperament, who, coming originally from Smyrna, settled with her industrialist husband in Thessaloniki and has lived here ever since, confining herself to communicating by correspondence with her parents, who are in Athens."
+        },
+        {
+          "type": "text",
+          "value": "One day, however, when it had been a long time since she had received a letter from her parents, and while she was fully awake, she suddenly heard a mysterious voice inside her house, without anyone being near her. Mrs Karyati listened in amazement to this mysterious voice. It was entirely unknown to her, and as for its tone, it was as if a person were close to her and speaking in her ear. The words were pronounced very clearly, formed phrases and reported to her various incidents in the life of her parents, who were in Athens."
+        },
+        {
+          "type": "text",
+          "value": "Astounded at what had happened to her, and quite uneasy and agitated, the lady hastened to tell her husband of the incident. He urged her to write at once to her parents in Athens what she had learned about them from the mysterious voice of unknown origin, so that it might be ascertained whether what she had heard was real. And so it was done. Mrs Karyati wrote at once to her parents, and they, expressing their surprise, answered her that everything she had learned from that mysterious voice was absolutely true and most accurate."
+        },
+        {
+          "type": "text",
+          "value": "The phenomenon was indeed one of the most curious, because it was a matter neither of a dream, nor of unreliable persons, nor even of a joke. Mrs Karyati's father, without losing time, visited the Society for Psychical Research, set out with every accuracy what had happened to its president, Mr Angelos Tanagras, and asked for his advice."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras then diagnosed that this lady was a telepathic medium and that the mysterious voice she had heard in Thessaloniki came from a latent telepathic communication that existed between her and one of her relatives in Athens, with her as the receiver. In this way there had been transmitted to Thessaloniki the voice that gave, in this astonishing and at the same time mysterious manner, information about the life of her relatives here."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras, because of the exceptional importance this phenomenon had for telepathic research, asked to examine Mrs Karyati thoroughly."
+        },
+        {
+          "type": "text",
+          "value": "And indeed, accompanied by her husband, she came to Athens and began her apprenticeship in the special section of the Society for Psychical Research. In the end this lady proved to have exceptional telepathic properties, of the kind very rarely met with even in excellent mediums."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Makedonia",
+          "title": "Makedonia newspaper",
+          "year": "1933",
+          "date": "12.04.1933",
+          "page": "p. 2"
+        }
+      ],
+      "tags": [
+        "Ioanna Karyati",
+        "medium",
+        "telepathy",
+        "Thessaloniki",
+        "Smyrna",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "1933"
+      ],
+      "locationTags": [
+        "Greece",
+        "Macedonia",
+        "Thessaloniki"
+      ],
+      "mainArea": "Macedonia",
+      "subLocation": "Thessaloniki",
+      "lat": 40.6401,
+      "lng": 22.9444,
+      "seo": {
+        "metaTitle": "Ioanna Karyati, telepathic medium (1933) | haunted.gr",
+        "metaDescription": "Thessaloniki, 1933: a lady hears a voice giving her true news of her parents in Athens. Tanagras finds in her a rare gift for telepathy.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/ioanna-karyati-thessaloniki-tilepathitiko-mentioum-1933",
+        "keywords": [
+          "Ioanna Karyati",
+          "telepathy Thessaloniki",
+          "mysterious voice",
+          "Greek telepathic medium",
+          "Society for Psychical Research Greece"
+        ]
+      }
+    },
+    {
+      "id": 732,
+      "slug": "syllogos-ton-mentioum-syndesmos-epistimonikon-diaisthitikon-1933",
+      "title": "An association of mediums: the League of Scientific Intuitives - 1933",
+      "author": "I Elliniki",
+      "date": "1933-08-07",
+      "excerpt": "Elections in the League of Scientific Intuitives, the association of mediums under the protection of the Greek Society for Psychical Research: Nikolaidou, Karyati, Zakynthinou, Kassandra and Pavlatou on the board, a ban on advertising photographs and the good wishes of Tanagras.",
+      "image": {
+        "src": "/images/efimerides/syllogos-ton-mentioum-syndesmos-epistimonikon-diaisthitikon-1933.webp",
+        "alt": "The news item “An association of mediums” in I Elliniki, 7 August 1933"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "An association of mediums"
+        },
+        {
+          "type": "text",
+          "value": "The elections have been held of the League of Scientific Intuitives (mediums), which was founded under the protection of the “Society for Psychical Research”, and the following were elected members of its Board: 1) Konstantia Nikolaidou, 2) Ioanna Karyati, treasurer, 3) Eleni Zakynthinou, 4) Sofia Kassandra, 5) Elpida Pavlatou, general secretary. Then Mrs Alexandra Choremi-Benaki was elected unanimously, honoris causa, honorary president and Mrs Aristea Lydi honorary vice-president, for their services to scientific psychical research in Greece."
+        },
+        {
+          "type": "text",
+          "value": "The first act of the Board was to forbid the members of the League to publish their photographs as advertising along with their notices. And the notices themselves were ordered to be simple, a few lines long and strictly confined within scientific bounds."
+        },
+        {
+          "type": "text",
+          "value": "At the end the president of the Society for Psychical Research, Mr Tanagras, wished the new association happy activity within scientific bounds and congratulated the members of the League because, by their talent and their zeal, especially in the experiments in long-distance telepathy, they have contributed until now to the name of Greece being heard with praise abroad and to the Greek Society, the only one of its kind in the Balkans, constituting a true national scientific asset."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Elliniki",
+          "title": "I Elliniki newspaper",
+          "year": "1933",
+          "date": "07.08.1933",
+          "page": "p. 2"
+        }
+      ],
+      "tags": [
+        "medium",
+        "League of Scientific Intuitives",
+        "Konstantia Nikolaidou",
+        "Ioanna Karyati",
+        "Eleni Zakynthinou",
+        "Sofia Kassandra",
+        "Elpida Pavlatou",
+        "Alexandra Choremi-Benaki",
+        "Aristea Lydi",
+        "Angelos Tanagras",
+        "1933"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "The association of Greek mediums (1933) | haunted.gr",
+        "metaDescription": "Athens, 1933: the mediums of the Greek Society for Psychical Research found their own association, elect a board and ban photographs in advertisements.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/syllogos-ton-mentioum-syndesmos-epistimonikon-diaisthitikon-1933",
+        "keywords": [
+          "Greek mediums",
+          "association of mediums",
+          "League of Scientific Intuitives",
+          "Greek Society for Psychical Research",
+          "psychics Athens 1933"
+        ]
+      }
+    },
+    {
+      "id": 733,
+      "slug": "gynaikeia-astynomia-mentioum-kassandra-pavlatou-zakynthinou-1934",
+      "title": "The women's police that discovers crimes: three successes of mediums - 1934",
+      "author": "I Vradyni",
+      "date": "1934-11-10",
+      "excerpt": "Three mediums of the Greek Society for Psychical Research, Kassandra, Elpida Pavlatou and Eleni Zakynthinou, find a stolen gold watch in the drawer of a coffee house, seven thousand drachmas belonging to the director of “Akropolis” and a lost fountain pen under a carpet.",
+      "image": {
+        "src": "/images/efimerides/gynaikeia-astynomia-mentioum-kassandra-pavlatou-zakynthinou-1934.webp",
+        "alt": "The article “The women's police that discovers crimes!” in I Vradyni, 10 November 1934"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "From the world of mystery"
+        },
+        {
+          "type": "text",
+          "value": "THE WOMEN'S POLICE THAT DISCOVERS CRIMES!"
+        },
+        {
+          "type": "text",
+          "value": "Three successes of mediums"
+        },
+        {
+          "type": "text",
+          "value": "We are in an age when everything is being overturned. Once we used to say of the police, when they did not manage to discover the perpetrators of a crime, that they were asleep, that they were not vigilant. Today a girl can discover whatever it is impossible or very difficult for the police to clear up — provided she goes to sleep! Unfortunately these girls, whose sleep is more open-eyed than the sleepless activity of the policemen, are numbered. Few. Only a handful of mediums."
+        },
+        {
+          "type": "text",
+          "value": "These mediums, who all belong to the “Society for Psychical Research” of Mr Tanagras, have already scored important successes, ascertaining things before which even the greatest successes of the detectives grow pale. For the secret policeman needs some thread in order to enter the labyrinth of a mysterious crime, even if it is something trifling, a piece of cloth, sometimes a strand of thread. The medium needs nothing. She walks straight towards the perpetrator — with her eyes closed at that —, sees him, describes him and hands him over to you!"
+        },
+        {
+          "type": "text",
+          "value": "Successes of this kind can be shown today by three mediums, again of the “Society for Psychical Research”: Kassandra, Elpida Pavlatou and Eleni Zakynthinou."
+        },
+        {
+          "type": "text",
+          "value": "Here is the first case: a landowner, an acquaintance of Mr Tanagras, Mr G. Oikonomou, lost his gold watch. He suspected his nephew as the culprit. He resorted to the medium Kassandra. Here one would expect that the medium, performing only thought-reading, as some wrongly believe, would “fish” out of Mr Oikonomou's mind the name or the image of the nephew and would present it. But here lies the mystery. Kassandra said to her questioner:"
+        },
+        {
+          "type": "text",
+          "value": "— You suspect your nephew. But he is not the culprit."
+        },
+        {
+          "type": "text",
+          "value": "— Who is it, then? stammered Mr Oikonomou, the hair standing up on his head."
+        },
+        {
+          "type": "text",
+          "value": "— It is a workman in a work smock, and he is holding some wires in his hands."
+        },
+        {
+          "type": "text",
+          "value": "Mr Oikonomou remembered that he had engaged an electrician to repair the bells of his house. He got up to go and find the workman. Kassandra held him back:"
+        },
+        {
+          "type": "text",
+          "value": "— Wait, she tells him. The young man does not have the watch. He gave it to a coffee-house keeper he knows, to sell it. That man wrapped it in papers and put it in his drawer."
+        },
+        {
+          "type": "text",
+          "value": "Kassandra also described the place where the coffee house was. Mr Oikonomou then went at once to the coffee house and, addressing the keeper with assurance, told him that he had his watch in the drawer; and opening the drawer himself, he did indeed find it among the papers."
+        },
+        {
+          "type": "text",
+          "value": "The second success was achieved with the medium Eleni Zakynthinou, to whom the director of “Akropolis”, Mr Georgios Voutsinas, resorted, having lost seven thousand drachmas from his office. The medium described exactly the person who had taken them, as well as the place where that person had put them. And indeed Mr Voutsinas, going to the spot, found the seven thousand drachmas in the place that had been indicated to him. After this Mr Voutsinas went with his wife to the Society for Psychical Research, recounted the event to Mr Tanagras and donated to the Society scientific instruments worth one thousand five hundred drachmas."
+        },
+        {
+          "type": "text",
+          "value": "The third success concerns the architect Mr R. Michailidis, who was present last Thursday at the Society's experiments and was telling Mr Tanagras that he had lost his fountain pen, being certain, 99 per cent, that he had given it at midday to a friend of his, with whom he was eating at “Averof's”, and that the friend had put it in his pocket by mistake. So Mr Michailidis resorted to the medium Elpida Pavlatou, who entirely ruled out this possibility, affirming that she saw the fountain pen in his house (which she had never seen), under the carpet, at the corner of the piano. Mr Michailidis was accompanied at the experiment by his relative, the physician Mr Anast. Dimitriadis; out of curiosity they went at once to the house to search. When they arrived there (4 Charilaou Trikoupi Street), the doctor himself lifted the carpet and did indeed find the fountain pen exactly at the corner of the piano."
+        },
+        {
+          "type": "text",
+          "value": "What is one to say about these things? Perhaps a day will come when the police will also have a department of mediums; or rather, later on, when these mysterious properties have been cultivated, will the work of discovering crimes be entrusted to sleeping girls?"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
+          "year": "1934",
+          "date": "10.11.1934",
+          "page": "p. 3"
+        }
+      ],
+      "tags": [
+        "medium",
+        "Kassandra",
+        "Elpida Pavlatou",
+        "Eleni Zakynthinou",
+        "clairvoyance",
+        "theft",
+        "Georgios Voutsinas",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "1934"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Psychic detectives of Athens: three cases (1934) | haunted.gr",
+        "metaDescription": "Athens, 1934: three mediums of the Society for Psychical Research trace a stolen gold watch, seven thousand drachmas and a lost fountain pen.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/gynaikeia-astynomia-mentioum-kassandra-pavlatou-zakynthinou-1934",
+        "keywords": [
+          "psychic detectives Greece",
+          "clairvoyance crime solving",
+          "Eleni Zakynthinou",
+          "Greek mediums 1934",
+          "lost objects clairvoyant"
+        ]
+      }
+    },
+    {
+      "id": 734,
+      "slug": "ti-mas-proleigei-gia-to-1937-eleni-zakynthinou-1937",
+      "title": "What one of the mediums foretells for the new year: Eleni Zakynthinou on 1937 - 1937",
+      "author": "E. Paspaliaris (Ellinikon Mellon)",
+      "date": "1937-01-01",
+      "excerpt": "On New Year's Day 1937 a journalist climbs to the offices of the Greek Society for Psychical Research, at 67 Aristotelous Street. Tanagras reassures him, but the medium Eleni Zakynthinou, under hypnosis, sees darkness, blood, funerals of generals and “a dreadful war” in a great country beyond the sea.",
+      "image": {
+        "src": "/images/efimerides/ti-mas-proleigei-gia-to-1937-eleni-zakynthinou-1937.webp",
+        "alt": "The article “What one of the mediums foretells for the new year” in Ellinikon Mellon, 1 January 1937"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "Home-grown prophecies"
+        },
+        {
+          "type": "text",
+          "value": "WHAT ONE OF THE MEDIUMS FORETELLS FOR THE NEW YEAR"
+        },
+        {
+          "type": "text",
+          "value": "A sitting at the “Society for Psychical Research”. — Predictions for 1937. — A terrible slaughter is foreseen. — War and death. — Blood will flow like a river."
+        },
+        {
+          "type": "text",
+          "value": "— Blood, blood, Iago."
+        },
+        {
+          "type": "text",
+          "value": "This wild, this grim, this furious cry of Othello seemed to ring in my ears as I climbed the great staircase of the building of the Society for Psychical Research, at 67 Aristotelous Street."
+        },
+        {
+          "type": "text",
+          "value": "Killings, rivers of blood, wars, fratricides, deaths, atrocious crimes, abominable events and a host of such grim happenings I was imagining would take place within the new year that begins today. The year of our salvation 1937. Humanity does not know what to expect. That is why each one sketches it according to his imagination."
+        },
+        {
+          "type": "text",
+          "value": "How is one to imagine it, and how is one to expect it? Peaceful or warlike? That is the dilemma."
+        },
+        {
+          "type": "text",
+          "value": "Will there be such a thing? For the explanation we turned to the president of the Society for Psychical Research, Mr Angelos Tanagras. With the supernatural properties that the Society's mediums have, they could resolve for us the Hamlet-like question."
+        },
+        {
+          "type": "text",
+          "value": "With these gloomy and disquieting thoughts, which torment every man's head, I hurriedly climbed the staircase of the Society for Psychical Research. Before Mr Tanagras. At last the moment of judgement, of the end of the world, had come."
+        },
+        {
+          "type": "text",
+          "value": "— Will the world be destroyed? I ask, out of breath."
+        },
+        {
+          "type": "text",
+          "value": "— The world of your imagination, perhaps, Mr Tanagras answers me with his kindly smile."
+        },
+        {
+          "type": "text",
+          "value": "Everything that is being said and written these days about the catastrophe, people suck on like a sweet. And yet the man from whom I was expecting confirmation of all this, who was even to give it the seal of scientific analysis, remained before me impassive, calm, with his eternal, his unalterable smile. Seeing me so dumbfounded, bewildered, unable to believe in his explanation, he repeated to me two or perhaps three times in a calm tone of voice:"
+        },
+        {
+          "type": "text",
+          "value": "— The world of your imagination will be destroyed, my dear friend."
+        },
+        {
+          "type": "text",
+          "value": "I sank limply into a chair, while I felt cold sweat pour over me. Nothing. From the very place where I expected everything. Neither blood, nor pestilence, nor war, nor, nor, nothing."
+        },
+        {
+          "type": "text",
+          "value": "— But it isn't possible!"
+        },
+        {
+          "type": "text",
+          "value": "— As surely as you see me and I see you."
+        },
+        {
+          "type": "text",
+          "value": "— What do the mediums prophesy? About the imminent world war, about the earthquake, about the famine that is to decimate humanity?"
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras, accustomed to squalls of this kind, explains the psychical phenomena in a manner that truly astounds me, and tries to prove to me that they have no connection with what is going to happen. He gladly places at our disposal the Society's medium, Mrs Zakynthinou, for experimentation."
+        },
+        {
+          "type": "text",
+          "value": "The experiment begins. Mrs Zakynthinou, hypnotised, fallen into a deep lethargy, waits to hear our question."
+        },
+        {
+          "type": "text",
+          "value": "— What do you foresee happening in 1937?"
+        },
+        {
+          "type": "text",
+          "value": "The medium convulses, jerks her arms, shrinks into herself, stretches out, makes a thousand grimaces and in the end gives a small inarticulate cry:"
+        },
+        {
+          "type": "text",
+          "value": "— Darkness."
+        },
+        {
+          "type": "text",
+          "value": "— What did you say? Darkness?"
+        },
+        {
+          "type": "text",
+          "value": "— Darkness, thick, deep…, chaos… Blood, my God!"
+        },
+        {
+          "type": "text",
+          "value": "— Speak on. Do you perhaps see a massacre?"
+        },
+        {
+          "type": "text",
+          "value": "— Ah! Leave me. It is terrifying, what I see."
+        },
+        {
+          "type": "text",
+          "value": "We let a few minutes go by. A deathly silence. Terrible anguish. Our breath fails us. Mrs Zakynthinou moves nervously. She is suffering, she is agitated. One would think she was about to foam at the mouth."
+        },
+        {
+          "type": "text",
+          "value": "— Do you see anything else?"
+        },
+        {
+          "type": "text",
+          "value": "For a moment she comes to herself. Something like a smile blossoms on her lips. Her face takes on a serene expression. She whispers some unintelligible phrases and then speaks joyfully of parades, of ceremonies, of celebrations. Suddenly her joyful face darkens. It grows wild. She moves convulsively."
+        },
+        {
+          "type": "text",
+          "value": "— War, a dreadful war."
+        },
+        {
+          "type": "text",
+          "value": "Her voice has a harsh expression, unusual in a woman. Mrs Zakynthinou is no longer a delicate lady; she has become a veritable maenad."
+        },
+        {
+          "type": "text",
+          "value": "— Calamity… Great calamity… Many deaths. I see funerals followed by great crowds. Generals with gold braid. Everyone is weeping. It is, it seems, unexpected, this death."
+        },
+        {
+          "type": "text",
+          "value": "— Where is it happening? Here in Greece?"
+        },
+        {
+          "type": "text",
+          "value": "The medium makes a desperate effort to concentrate. She bites her lips. She strains. She gasps. Her lips move nervously."
+        },
+        {
+          "type": "text",
+          "value": "— No… not in our homeland. Far away, beyond, across a great sea… In a great country."
+        },
+        {
+          "type": "text",
+          "value": "After a silence of about a minute, Mrs Zakynthinou resumed her calm manner and began to say some unintelligible words. Her breathing became heavier. It breaks off; she raises herself, stretches out her arms and cries with all the strength of her lungs:"
+        },
+        {
+          "type": "text",
+          "value": "— War! War!…"
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras intervenes and restores her to her normal state. Several minutes passed before Mrs Zakynthinou came to herself. On her features there was still painted the terrible anguish she had gone through because of the terrifying things she saw during her hypnosis."
+        },
+        {
+          "type": "text",
+          "value": "— What did I say? she asks timidly."
+        },
+        {
+          "type": "text",
+          "value": "— War, and a dreadful one at that."
+        },
+        {
+          "type": "text",
+          "value": "— War? My God! she cried, and hid her face in her hands."
+        },
+        {
+          "type": "text",
+          "value": "It is finished. The prophecy for 1937 has been given. We are to live through the atrocities of the world war once again… We shall see."
+        },
+        {
+          "type": "text",
+          "value": "E. PASPALIARIS"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Ellinikon Mellon",
+          "title": "Ellinikon Mellon newspaper",
+          "year": "1937",
+          "date": "01.01.1937",
+          "page": "p. 7"
+        }
+      ],
+      "tags": [
+        "Eleni Zakynthinou",
+        "medium",
+        "prediction",
+        "1937",
+        "war",
+        "hypnosis",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9925,
+      "lng": 23.7265,
+      "seo": {
+        "metaTitle": "A Greek medium’s war prophecy for 1937 | haunted.gr",
+        "metaDescription": "Athens, New Year 1937: under hypnosis the medium Eleni Zakynthinou foresees darkness, blood and a dreadful war in a great country beyond the sea.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/ti-mas-proleigei-gia-to-1937-eleni-zakynthinou-1937",
+        "keywords": [
+          "Eleni Zakynthinou",
+          "medium prophecy",
+          "war prediction 1937",
+          "Greek prophecy",
+          "hypnosis",
+          "Greek Society for Psychical Research"
+        ]
+      }
+    },
+    {
+      "id": 736,
+      "slug": "to-egklima-tis-kallitheas-kai-to-mentioum-eleni-zakynthinou-1937",
+      "title": "The Kallithea murder and the success of a medium: Eleni Zakynthinou - 1937",
+      "author": "Alexandra Lalaouni (Tachydromos – Omonoia)",
+      "date": "1937-03-03",
+      "excerpt": "February 1937: the double murder of the grocer Stavrianos and his wife in Kallithea remains unsolved. A young crime reporter goes to Eleni Zakynthinou, medium of the Greek Society for Psychical Research, who describes the culprit: “they caught him, he got away; they caught him again and he got away again”. The fourth arrest brings the confession.",
+      "image": {
+        "src": "/images/efimerides/to-egklima-tis-kallitheas-kai-to-mentioum-eleni-zakynthinou-1937.webp",
+        "alt": "The column “Athenian Days” by Alexandra Lalaouni in Tachydromos – Omonoia, 3 March 1937"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "ATHENIAN DAYS"
+        },
+        {
+          "type": "text",
+          "value": "The heinous crime of Kallithea cleared up and the murderer arrested. — The success of a medium."
+        },
+        {
+          "type": "heading",
+          "value": "BY OUR CONTRIBUTOR Mrs ALEX. LALAOUNI"
+        },
+        {
+          "type": "text",
+          "value": "ATHENS, 23 February. I wrote recently in “Tachydromos” about that heinous crime of Kallithea, which, after ten days of vain efforts by the police, we had by now begun to regard as an unsolved mystery. Indeed, we had stopped hoping that it would ever be possible for it to be cleared up and for the culprit or culprits to be arrested. Yet it was truly terrible to think that two people had been butchered in the most horrible way — two people whose only real fault, however little honest their life may have been, was that they had some savings, which awakened the criminal instincts of a human monster — and that this would remain unpunished!"
+        },
+        {
+          "type": "text",
+          "value": "And so it was with true relief that the whole of society heard that the police had at last discovered and arrested the perpetrator and forced him to make a full confession. He is a vagrant, one Ilias Moschoidopoulos, a refugee from Asia Minor, a type of ruffian and idler, a real “good-for-nothing”, one of the dregs of society. He committed the crime in order to rob the grocer Stavrianos, thinking that in his house he would find a tidy hoard. He found nothing. The double murder of Stavrianos and his wife was committed merely for ten packets of cigarettes! That was all the murderer found in the house. One thousand two hundred drachmas, which Stavrianos's wife had hidden under her pillow, he did not find."
+        },
+        {
+          "type": "text",
+          "value": "The curious thing is that the police, searching energetically to find the murderer, arrested Moschoidopoulos at once, from the very first day. Knowing the grocer's shady dealings, it was natural for them to search in the circle of his friends and acquaintances; and it was known that Stavrianos had transactions with many suspicious persons, bought stolen goods, hid women of ill repute, and had, besides, once been imprisoned for similar affairs. Among the first whom the police arrested was Moschoidopoulos. But they let him go at once, because the “fellow” proved his alibi with every accuracy. They arrested him a second time and a third — all the indications pointed there — but let him go again, because he managed to prove his innocence."
+        },
+        {
+          "type": "text",
+          "value": "But how were the police finally convinced that he is the culprit? Here another story begins, which the police of course neither wish nor deign to tell us, but which is absolutely true, as I have been able to ascertain with certainty. The triumph belongs to spiritualism. An important medium, Eleni Zakynthinou of the Society of Psychical Sciences, is above all the one who revealed the mystery and guided the police. The thing happened as follows:"
+        },
+        {
+          "type": "text",
+          "value": "The Stavrianos affair had moved and upset everyone, and especially, of course, the crime reporters of the newspapers, who, in parallel with the actions of the police, were taking their own, in the hope that perhaps they would have better success. One of the youngest of our crime reporters — who begged me not to make his name known — was not greatly impressed by the usual methods of the amateur Sherlock Holmeses and, being besides a man of our age, thought of turning to a medium. So without more ado he makes for Zakynthinou. What is certain is that I saw him talking in a low voice for hours with Mr Tanagras, who perhaps happened to come to the office, and I even wondered what our young police reporter could want with the psychical sciences; but I did not dare to ask him. So he goes to Zakynthinou, who everyone says is a famous medium. And the medium tells him this:"
+        },
+        {
+          "type": "text",
+          "value": "“The Stavrianos couple were killed by a man of such and such a kind. They caught him, but he got away from them. They caught him again, and he got away from them again. Run, tell them that he is the one.”"
+        },
+        {
+          "type": "text",
+          "value": "And she gives — as this reporter recounted to me — the whole description of the murderer's appearance, the whole story of his life. The reporter runs to the police, gives all the information he had, but naturally no one listens to him; everyone laughs, especially after the recent fraud of Gargaretta; no one believes in spiritualism and mediums. Our reporter, however, believes and insists. And in the end he persuades the senior officers to order for the fourth time the arrest of Moschoidopoulos, whose features as well as all the details of his life coincide with the description given by the medium. And Moschoidopoulos is arrested again and subjected to an “exhaustive” interrogation — one can well imagine how “exhaustive” it must have been, after the “exhaustion” of the patience and nerves of the police. And in the end he confesses. Yes, it was he. He did such and such — that is, he describes his horrible deed just as the medium had described it."
+        },
+        {
+          "type": "text",
+          "value": "He went and killed Stavrianos to take his hoard. He often, he says, sold him stolen goods; so that night, when he went to his victim's house and told him that he again had something to sell him, Stavrianos opened to him unsuspectingly, and the villain struck him with a knife he had stolen from some butcher. Then he killed the wife too, so that she should not give him away."
+        },
+        {
+          "type": "text",
+          "value": "Now the murderer is playing the madman; he claims that his sufferings in Asia Minor and then the adventures and privations in Macedonia and here have disturbed his mind. At the same time, however, he denounces as his moral accomplices a certain Zervas and a certain Belos: they, he says, pushed him to the murder, in order to take a share of the money or out of revenge. The truth is that here he muddles things, because the police did not manage to find the slightest incriminating evidence against these two men. Belos in fact is a very rich landowner, who once had Moschoidopoulos as a servant and dismissed him because he stole a hen from him, which he then sold to the late Stavrianos. Now, how a rich landowner could get a vagrant, a former servant of his, to kill a man in order to take a share of the stolen goods, that is a matter for the police, who naturally are holding both these men in custody — unjustly, in the view of many. What is certain is that the “medium”, when asked again, insists that the only culprit is Moschoidopoulos and that the others are entirely innocent."
+        },
+        {
+          "type": "text",
+          "value": "Moschoidopoulos pretends to be unbalanced: he laughs, he sings, he awaits unfeelingly the decision on the fate that awaits him. To the questions of the policemen and the journalists he answers almost with pride, with cynicism: “Yes, I killed him.” — “And the wife?” — “I killed the wife too.” — “And why?” — “To take their money. I'm mad, I'm not right in the head.” And he insists on his madness, while the way in which he committed the crime and slipped three times out of the clutches of the police convinces one that he is very rational."
+        },
+        {
+          "type": "text",
+          "value": "But now what are we to say about the medium? The other day we were laughing at the story of Gargaretta and saying that we would never again believe in such “miracles”. But now what is one to say?"
+        },
+        {
+          "type": "text",
+          "value": "ALEXANDRA LALAOUNI"
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Tachydromos – Omonoia",
+          "title": "Tachydromos – Omonoia newspaper",
+          "year": "1937",
+          "date": "03.03.1937",
+          "page": "p. 2",
+          "details": "Column “Athenian Days”, correspondence from Athens dated 23 February"
+        }
+      ],
+      "tags": [
+        "Eleni Zakynthinou",
+        "medium",
+        "murder",
+        "Kallithea",
+        "police",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "Gargaretta"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Kallithea"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Kallithea",
+      "lat": 37.9555,
+      "lng": 23.7028,
+      "seo": {
+        "metaTitle": "Psychic solves the Kallithea double murder (1937) | haunted.gr",
+        "metaDescription": "Athens, 1937: the medium Eleni Zakynthinou describes the killer of the Kallithea grocer. His fourth arrest brings a full confession.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/to-egklima-tis-kallitheas-kai-to-mentioum-eleni-zakynthinou-1937",
+        "keywords": [
+          "psychic solves murder",
+          "Kallithea murder 1937",
+          "Eleni Zakynthinou",
+          "Greek medium",
+          "psychic detective Greece"
+        ]
+      }
+    },
+    {
+      "id": 737,
+      "slug": "to-mentioum-pou-kinei-tin-magnitiki-velona-vraveio-tilekinisias-kleio-georgiou-1937",
+      "title": "The medium who moves the magnetic needle: a telekinesis prize for Kleio Georgiou - 1937",
+      "author": "G. Tzamouzakis (I Vradyni)",
+      "date": "1937-04-10",
+      "excerpt": "The Greek Society for Psychical Research awards Kleio Georgiou its telekinesis prize, an archaic inscribed lekythos. I Vradyni recalls how the phenomena began in her family home, the magnetic needle experiments in the University's Physics laboratory and the film shown at the Oslo congress, and explains what all this means for “haunted” houses.",
+      "image": {
+        "src": "/images/efimerides/to-mentioum-pou-kinei-tin-magnitiki-velona-vraveio-tilekinisias-kleio-georgiou-1937.webp",
+        "alt": "The article “The medium who moves the magnetic needle”, with photographs of the experiment, in I Vradyni, 10 April 1937"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "PSYCHOPHYSIOLOGICAL RESEARCH"
+        },
+        {
+          "type": "text",
+          "value": "THE MEDIUM WHO MOVES THE MAGNETIC NEEDLE"
+        },
+        {
+          "type": "text",
+          "value": "THE EXPLANATION OF TELEKINETIC PHENOMENA"
+        },
+        {
+          "type": "text",
+          "value": "The Society for Psychical Research has in recent days awarded its telekinesis prize, an archaic inscribed lekythos, to its telekinetic medium, Miss Kleio Georgiou, rewarding her for her selfless services to the Society. Miss Kleio Georgiou is today the only medium in the world who can produce telekinetic phenomena at will, under any control and at any moment. This astounding property of the medium now bluntly puts on the table the enormous problem of the emission of energy from the human body, which can act outside it, and many times even consciously."
+        },
+        {
+          "type": "text",
+          "value": "Miss Georgiou is a graduate of secondary school and has a brother who is a science teacher. She first displayed the properties of a medium six years ago, when within one week she had lost her father and her brother. The great shock to her psyche from the deaths, instead of breaking out in neurasthenia, as usually happens in similar circumstances, made her the cause of telekinetic phenomena, which appeared a few days later in her family home. Objects moved in a mysterious way, closed cupboards opened, and other such things. What was exceptional about the phenomena was that they concealed something conscious: if a glass vase was moved, it did not fall to the floor and break, but was carried from one table to another, as if some invisible hand were carrying it."
+        },
+        {
+          "type": "text",
+          "value": "The President of the Society for Psychical Research, Mr Tanagras, who was then called to Kleio's house, ascertained that these were telekinetic phenomena, of which she herself was the cause. These phenomena, as is well known, are attributed by the people to vampires, whereas in reality they are provoked quite unconsciously by one person, as is proved by the fact that they stop at once as soon as the person provoking them is removed. From the human body, that is, under certain indeterminate conditions, a force is emitted which our senses do not perceive, and which acts outside the body in a manner that is often rational. These phenomena have their origin in the subconscious and not in the voluntary nervous system."
+        },
+        {
+          "type": "text",
+          "value": "In the case of the phenomena of the Georgiou house, Mr Tanagras advised Kleio to try to produce a voluntary telekinetic phenomenon. “The movement”, Mr Tanagras told the medium, “of a pin, for example, of a magnetic needle or of any other object, even a microscopic one, whenever you wish it, will have enormous importance for science.” Not eight days had passed when Miss Georgiou visited Mr Tanagras at the Society's offices and reported to him joyfully that she could move the magnetic needle from a distance, simply by bringing near it her hands or even her head."
+        },
+        {
+          "type": "text",
+          "value": "The experiments that took place at the Society proved this claim of Miss Georgiou's to be true and were crowned with complete success. Miss Georgiou, in a hypnotic state, after an agonising effort, during which she went through quite a powerful nervous shock, managed to move the magnetic needle and even to make it revolve, simply by bringing near it her hands, entirely bare, or even her head, and to stop it abruptly at will. The entirely curious thing is that during the experiment the medium's hands successively acquired and lost, according to her wish, the ability to provoke the deflection of the needle."
+        },
+        {
+          "type": "text",
+          "value": "The experiments were transferred from the offices of the Society for Psychical Research to the Physics laboratories of the University and were repeated; they were fully verified before the University professors Mr Athanasiadis, Mr Chondros and Mr Aiginitis, without its becoming possible to interpret them fully, at least on the basis of the data of Physics up to now. The President of the Greek Society for Psychical Research, Mr Tanagras, then also published on the subject in the German psychological review, and his publications aroused the interest of psychophysiologists all over the world, since for the first time a medium was being presented with such telekinetic properties at will."
+        },
+        {
+          "type": "text",
+          "value": "It was not possible to send Kleio to the psychophysiological congress held in Oslo, Norway, last year, because the Greek Society for Psychical Research did not have the necessary financial means. Instead of this the experiments were filmed and were shown during the proceedings of the congress, arousing exceptional interest among the delegates. The film of the experiments was also shown in Copenhagen, Vienna, Budapest and Brussels, where Mr Tanagras was invited and gave lectures on the subject."
+        },
+        {
+          "type": "text",
+          "value": "Since 1932 Kleio has placed herself at the Society's disposal and continues to offer it her services entirely selflessly. Rightly, then, she was honoured today with the award of the honorary prize. Although the telekinetic phenomena of mediums pass quickly, Miss Georgiou has managed to preserve her telekinetic properties to this day, evidently because of frequent practice, and can even today provoke, at any moment, the deflection of the magnetic needle."
+        },
+        {
+          "type": "text",
+          "value": "The case of Miss Georgiou offers the scientific finding that energy, unexplored as of this moment, is emitted from the human body and can act outside it. This fact can serve for the testing, now on positive foundations, of the various theories about the soul as well. Much more than that, research into these phenomena can rid the people of superstitions about evil spirits and vampires. The haunted houses, which their occupants have many times abandoned at great material loss, the dead man turned vampire who, in spite of the trisagia and the holy-water blessings, continues to trouble the living, will now belong to the past. When mysterious knocks are heard, when glasses break, when chairs and tables move inside the house, then, once the possibility of fraud has of course first been checked, the cause of the phenomena will henceforth be sought in one of the occupants of the house. Most often it will be the little maidservant or the daughter of the family, who are at the age of puberty, or even some other of the occupants. If this person is removed, the telekinetic phenomena will stop at once, and this will be the best proof of their origin."
+        },
+        {
+          "type": "text",
+          "value": "G. TZAMOUZAKIS"
+        },
+        {
+          "type": "text",
+          "value": "Photograph captions: Left: For about five minutes from the start of the experiment, the magnetic needle, in spite of the medium's agonising efforts, shows no deflection. Right: The first deflection of the needle. Below: The telekinetic medium Kleio Georgiou during the performance of the experiment, in a post-hypnotic state."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
+          "year": "1937",
+          "date": "10.04.1937",
+          "page": "p. 3",
+          "details": "With three photographs of the magnetic needle experiment"
+        }
+      ],
+      "tags": [
+        "Kleio Georgiou",
+        "medium",
+        "telekinesis",
+        "magnetic needle",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research",
+        "University of Athens",
+        "haunted houses"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Kleio Georgiou wins a telekinesis prize (1937) | haunted.gr",
+        "metaDescription": "Athens, 1937: Kleio Georgiou, who moves a magnetic needle at will, wins a telekinesis prize. What her case means for haunted houses and vampires.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/to-mentioum-pou-kinei-tin-magnitiki-velona-vraveio-tilekinisias-kleio-georgiou-1937",
+        "keywords": [
+          "Kleio Georgiou",
+          "Cleio Georgiou",
+          "telekinesis",
+          "Oslo congress",
+          "haunted houses Greece",
+          "poltergeist explanation",
+          "Angelos Tanagras"
+        ]
+      }
+    },
+    {
+      "id": 739,
+      "slug": "ta-mentioum-pou-piasoun-ton-klefti-zakynthinou-pavlatou-1939",
+      "title": "The mediums who catch the thief: Eleni Zakynthinou and Elpida Pavlatou - 1939",
+      "author": "Correspondence from Athens (Makedonia)",
+      "date": "1939-01-29",
+      "excerpt": "Two thefts are solved with the help of mediums of the Greek Society for Psychical Research: Eleni Zakynthinou finds who stole Mrs Logothetopoulou's necklace from the Aretaieio and where it was hidden, and Elpida Pavlatou points to the gold watch inside an old pair of brown trousers, in a grocer's shop in Piraeus.",
+      "image": {
+        "src": "/images/efimerides/ta-mentioum-pou-piasoun-ton-klefti-zakynthinou-pavlatou-1939.webp",
+        "alt": "The article “The mediums who catch the thief!” on the front page of Makedonia, 29 January 1939, with drawings from Athens–London telepathy experiments"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "The world of the beyond"
+        },
+        {
+          "type": "text",
+          "value": "THE MEDIUMS WHO CATCH THE THIEF!"
+        },
+        {
+          "type": "text",
+          "value": "Astounding successes of the Society for Psychical Research"
+        },
+        {
+          "type": "text",
+          "value": "The wife of the University professor Mr Logothetopoulos finds her necklace again! How the thief was discovered. — The gold watch. — The medium's incredible accuracy."
+        },
+        {
+          "type": "text",
+          "value": "ATHENS, January (special correspondence). — These days have seen two of the finest and most characteristic successes of the intuitive “Pythias” whom the Greek Society for Psychical Research uses in its experiments, achieved by two of the best among them: Mrs Eleni Zakynthinou and Miss Elpida Pavlatou."
+        },
+        {
+          "type": "text",
+          "value": "See how the affair stands in all its details. On 10 December Mrs E. Logothetopoulou, wife of the well-known University professor, went to the intuitive Mrs Eleni Zakynthinou to ask her about her necklace and ring, which had been stolen and were worth over 100,000 drachmas."
+        },
+        {
+          "type": "heading",
+          "value": "The thief was arrested"
+        },
+        {
+          "type": "text",
+          "value": "These jewels Mrs Logothetopoulou had collected in the morning at the Aretaieio hospital, which her husband directs, in order to wear them at a reception in the afternoon, and she had put them away together with her handbag in the wardrobe of Mr Logothetopoulos's private room. All suspicion turned at once against the maid Sotiria, whose fingerprints, moreover, were found inside the handbag. She, however, although she admitted that she had opened the handbag to see the jewels, persistently denied that she had stolen them."
+        },
+        {
+          "type": "text",
+          "value": "Then Mrs Logothetopoulou turned to the medium, who at once ruled out any suspicion of the maid's guilt and described as the culprit the masseur Papadopoulos, who practised his profession in the clinic and also used to enter the professor's room. Mrs Zakynthinou described the theft in detail and added that the masseur had handed the jewels to his wife, who had hidden them in her chest of drawers."
+        },
+        {
+          "type": "text",
+          "value": "And indeed, when the man indicated was arrested, his wife confessed and handed over the jewels, which she had, as the medium said, in her chest of drawers; it was then ascertained that Papadopoulos had committed the theft wearing gloves, so as not to leave fingerprints. Mrs Logothetopoulou hastened to congratulate Mrs Zakynthinou by letter and at the same time made her a gift of one thousand drachmas."
+        },
+        {
+          "type": "heading",
+          "value": "Astounding"
+        },
+        {
+          "type": "text",
+          "value": "The second astounding case, which, like the first, is dealt with at length by Mr Tanagras's “Psychikai Ereynai”, is the following:"
+        },
+        {
+          "type": "text",
+          "value": "Around the end of October Maria Lemonia, who lives in Piraeus, on Theatrou Street, lost a gold man's watch. All suspicion was turned against a certain fellow lodger; but, having no positive proof, she decided to turn to the renowned medium Miss Pavlatou, who, after falling into self-hypnosis, answered with astounding certainty that the thief of the watch was not the suspected fellow lodger but a young employee of the neighbouring grocer."
+        },
+        {
+          "type": "text",
+          "value": "“To this answer we observed”, writes Mrs Lemonia to Mr Tanagras, “that this is not possible, because that grocer's boy, on the day the theft took place, had not entered our house at all. But the medium repeated what she had said with even greater insistence and added the following, word for word:"
+        },
+        {
+          "type": "text",
+          "value": "“‘This grocer's boy came at a moment when your mother was on the roof terrace, went into the house and saw the watch on the washstand; he snatched it at once and hid it in his pocket, and immediately disappeared without anyone seeing him. At this moment he has the watch inside an old pair of brown trousers, which he has hung in the private room of the grocer's shop; there beside it I also see a smock hanging.’"
+        },
+        {
+          "type": "text",
+          "value": "“After such categorical assurances”, continues Mrs Lemonia, “we hastened to go to our neighbourhood grocer's shop, that of Evangelos Bournozos, at the corner of Theatrou and Navarchou Beatty (Piraeus), where together with the grocer we searched the private room indicated by the medium and found, to our great surprise, the old brown trousers beside a hanging smock, and inside the trousers the gold watch…”"
+        },
+        {
+          "type": "text",
+          "value": "How are they explained?"
+        },
+        {
+          "type": "text",
+          "value": "According to Mr Tanagras, the explanation of the two phenomena we have described goes back to telepathy with the thief, with whom Miss Pavlatou found herself “attuned”. When there is such attunement, the success of mediums in tracing untraceable crimes is assured. When, however, there is none, it is natural for the medium not to be in a position to help the work of the inquiry. But the social importance of these successes of psychophysiology for criminology is supreme and incalculable."
+        },
+        {
+          "type": "text",
+          "value": "“For”, says Mr Tanagras, “when the wrongdoer, or the man who is tried by the temptation to do wrong, knows and has been convinced by such examples that, apart from the regular inquiry, there are other means too, even surer ones, for his deed to be discovered, very few — except those corrupt by nature — will risk such ventures. Society will immediately feel their beneficial influence, and the evolution of humanity towards the better will advance at an unimaginably faster pace.”"
+        },
+        {
+          "type": "text",
+          "value": "Picture caption: Telepathic experiments Athens–London with the group of the Society for Psychical Research. The figure sent from Athens (transmitter Athens, receiver London) was received satisfactorily by Miss Johnson. The elephant sent from London was received most successfully by the Greek group."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Makedonia",
+          "title": "Makedonia newspaper",
+          "year": "1939",
+          "date": "29.01.1939",
+          "page": "p. 1",
+          "details": "Continued on page 7"
+        }
+      ],
+      "tags": [
+        "Eleni Zakynthinou",
+        "Elpida Pavlatou",
+        "medium",
+        "theft",
+        "Aretaieio",
+        "Piraeus",
+        "telepathy",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens",
+      "lat": 37.9772,
+      "lng": 23.7489,
+      "seo": {
+        "metaTitle": "The mediums who catch the thief, Athens (1939) | haunted.gr",
+        "metaDescription": "Athens, 1939: two mediums solve jewel and watch thefts for the Greek Society for Psychical Research, with Athens–London telepathy drawings.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/ta-mentioum-pou-piasoun-ton-klefti-zakynthinou-pavlatou-1939",
+        "keywords": [
+          "psychic finds stolen jewels",
+          "Eleni Zakynthinou",
+          "Athens London telepathy experiment",
+          "Greek psychics",
+          "Society for Psychical Research"
+        ]
+      }
+    },
+    {
+      "id": 761,
+      "slug": "ta-fainomena-tilepatheias-i-melioska-stin-athina-1926",
+      "title": "The phenomena of telepathy: Melioska in Athens - 1926",
+      "author": "Psychistis, I Elliniki",
+      "date": "1926-11-21",
+      "excerpt": "The “thought-reader” Mrs Melioska gives experiments at the “Mondial” and receives visitors in her apartment at the “Tourist” hotel, where the Athenians wait hours for their turn. The writer, who has also seen the scientific experiments of Tanagras, records the “telegraphic” speed with which she catches thoughts: she goes down stairs with her eyes closed and finds the numbers of banknotes.",
+      "image": {
+        "src": "/images/efimerides/ta-fainomena-tilepatheias-i-melioska-stin-athina-1926.webp",
+        "alt": "Photograph of the medium Melioska in a white fur, under the title “The phenomena of telepathy”, I Elliniki, 21 November 1926"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "THE PHENOMENA OF TELEPATHY"
+        },
+        {
+          "type": "text",
+          "value": "That the Greek, from antiquity onwards, and especially the modern one, takes pleasure in “supernatural phenomena” — as he likes to call them — is something no argument has been able to dispute. On the contrary, the Greek himself comes to confirm this dogma every time, on the occasion of the various mediums, the “thought-readers” and the fakirs who pass through here. And what is more, he persists in his error, because he likes it, while science, which has made such progress in psychical research, tries to educate him and to teach him that these phenomena are explained scientifically."
+        },
+        {
+          "type": "text",
+          "value": "An unerring witness is the crowding of people to the “thought-reader” Mrs Melioska, who gave a series of experiments at the “Mondial” and now receives privately, in her apartment in the “Tourist” hotel, all those, women and men, who wish to learn their fortune. All day long there flock there ladies and young ladies of the upper and middle society of the capital, and serious and dignified gentlemen. So great is the crowd that one is obliged to wait even a whole hour to get a turn…"
+        },
+        {
+          "type": "text",
+          "value": "But what is Mrs Melioska's power? I, the undersigned, had the good fortune to watch entirely scientific experiments too, which were carried out privately by Mr Tanagras, director of the Society for Psychical Research, so as to form an opinion of my own."
+        },
+        {
+          "type": "text",
+          "value": "Mrs Melioska presents from a scientific point of view only one single thing: the reception of thought with truly telegraphic speed. This is quite a serious thing, because other mediums too, who had trained for a very long time with series of thought-reading experiments, did not succeed in presenting this astounding speed. As soon as a person thinks of something, and even before he has completed his reasoning, Mrs Melioska tells his thought in detail, without stopping at all, as if she had conceived it herself."
+        },
+        {
+          "type": "text",
+          "value": "Her husband, Mr San Selis, also has exceptional speed in the transmission of thought and exceptional ascendancy over the medium. So vivid is the idea he transmits to Mrs Melioska that she feels — as she herself told us — the whole scene that he has in his mind like a cinema film unwinding rapidly."
+        },
+        {
+          "type": "text",
+          "value": "The experiments that Mrs Melioska was kind enough to perform in order to convince us of her exceptional property are many. The most important, because it is also very dangerous, is going down a staircase without anyone leading her by the hand, by thought alone, and with her eyes completely closed."
+        },
+        {
+          "type": "text",
+          "value": "The execution of a command by a medium with such accuracy is truly astounding."
+        },
+        {
+          "type": "text",
+          "value": "Mr San Selis gives the command by thought and without even speaking, and Mrs Melioska goes round the hall, goes out into the corridor and descends the staircase. The command is executed absolutely and without any hesitation on her part."
+        },
+        {
+          "type": "text",
+          "value": "Then he gives her the command to say what we have in our pockets — which she also carries out with accuracy. The astounding thing is that she manages to find even names or numbers that are noted on a slip of paper and are barely discernible from wear."
+        },
+        {
+          "type": "text",
+          "value": "Mrs Melioska, as she herself at least says — and we believe her —, also presents phenomena of telepathy and has besides the power of autosuggestion, which she transmits to others too."
+        },
+        {
+          "type": "text",
+          "value": "She mentions to us a phenomenon of telepathy in Dijon, France, where she revealed that a lady's mother was stealing money, and a phenomenon in Bordeaux, where in this way a gentleman was cured who had been suffering — or thought he had been suffering — for five years."
+        },
+        {
+          "type": "text",
+          "value": "In general, Mrs Melioska is an exceptional medium, who has rendered many services to the French Society for Psychical Research."
+        },
+        {
+          "type": "text",
+          "value": "PSYCHISTIS"
+        },
+        {
+          "type": "text",
+          "value": "[Photograph caption:] Melioska."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Elliniki",
+          "title": "I Elliniki newspaper",
+          "year": "1926",
+          "date": "21.11.1926",
+          "page": "p. 3",
+          "details": "Signed “Psychistis”"
+        }
+      ],
+      "tags": [
+        "medium",
+        "telepathy",
+        "thought transference",
+        "Melioska",
+        "Tanagras",
+        "Greek Society for Psychical Research",
+        "Athens"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "“Tourist” hotel, Athens"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "“Tourist” hotel, Athens",
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "seo": {
+        "metaTitle": "Melioska, the telepath who amazed Athens (1926) | haunted.gr",
+        "metaDescription": "Athens, 1926: the mind reader Melioska descends stairs with closed eyes by mental command alone and reads numbers in strangers’ pockets.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/ta-fainomena-tilepatheias-i-melioska-stin-athina-1926",
+        "keywords": [
+          "Melioska medium",
+          "telepathy Athens",
+          "mind reader 1926",
+          "thought transference",
+          "French psychical research",
+          "Angelos Tanagras"
+        ]
+      }
+    },
+    {
+      "id": 766,
+      "slug": "i-mentioum-eleni-kikidou-dechetai-sti-metsovou-1950",
+      "title": "The medium Eleni Kikidou of the S.P.R. receives clients at 19 Metsovou Street - 1950",
+      "author": "Advertisement (Akropolis)",
+      "date": "1950-11-09",
+      "excerpt": "In November 1950 Akropolis repeatedly publishes the advertisement of the medium Eleni Kikidou of the Greek Society for Psychical Research, who receives clients for phenomena of clairvoyance at 19 Metsovou Street, at the Museum stop.",
+      "image": {
+        "src": "/images/efimerides/i-mentioum-eleni-kikidou-dechetai-sti-metsovou-1950.webp",
+        "alt": "The advertisement “Medium Eleni Kikidou” in the newspaper Akropolis, 9 November 1950"
+      },
+      "content": [
+        {
+          "type": "heading",
+          "value": "MEDIUM ELENI KIKIDOU"
+        },
+        {
+          "type": "text",
+          "value": "of the Society for Psychical Research (phenomena of clairvoyance). 9 a.m. – 5 p.m. 19 Metsovou Street (Museum stop). Tel. 63-673."
+        },
+        {
+          "type": "text",
+          "value": "The advertisement was published in Akropolis on 9 and again on 14 November 1950, with the same text."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
+          "year": "1950",
+          "date": "09.11.1950",
+          "page": "p. 4"
+        },
+        {
+          "type": "newspaper",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
+          "year": "1950",
+          "date": "14.11.1950",
+          "page": "p. 4",
+          "details": "The same advertisement again"
+        }
+      ],
+      "tags": [
+        "Eleni Kikidou",
+        "medium",
+        "clairvoyance",
+        "Greek Society for Psychical Research",
+        "advertisement",
+        "1950"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens (19 Metsovou Street)"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens (19 Metsovou Street)",
+      "lat": 37.9905,
+      "lng": 23.73,
+      "seo": {
+        "metaTitle": "Eleni Kikidou: a medium’s advertisement (1950) | haunted.gr",
+        "metaDescription": "Athens, November 1950: the medium Eleni Kikidou of the Greek Society for Psychical Research advertises clairvoyance in the newspaper Akropolis.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/medium-etaireias/i-mentioum-eleni-kikidou-dechetai-sti-metsovou-1950",
+        "keywords": [
+          "Eleni Kikidou",
+          "Greek medium",
+          "clairvoyance Athens",
+          "Greek Society for Psychical Research",
+          "psychic advertisement 1950"
+        ]
+      }
     }
   ],
   "seo": {
-    "metaTitle": "Telekinetic Phenomena | Society for Psychical Research | haunted.gr",
-    "metaDescription": "A collection of 14 archival documents on Telekinetic Phenomena from the Society for Psychical Research.",
+    "metaTitle": "Mediums of the Society | Society for Psychical Research | haunted.gr",
+    "metaDescription": "Newspaper reports on the mediums of the Greek Society for Psychical Research.",
     "canonical": "https://haunted.gr/etaireia-psychikon-ereynon/medium-etaireias",
     "keywords": [
-      "Telekinetic Phenomena",
+      "Mediums of the Society",
       "Society for Psychical Research",
       "Psychic Phenomena",
       "Greece",
@@ -1813,8 +3995,8 @@
     "structuredData": {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      "name": "Telekinetic Phenomena | Society for Psychical Research",
-      "description": "Archival material and studies on Telekinetic Phenomena from the Society for Psychical Research.",
+      "name": "Mediums of the Society | Society for Psychical Research",
+      "description": "Archival material and studies on Mediums of the Society from the Society for Psychical Research.",
       "inLanguage": "en",
       "url": "https://haunted.gr/etaireia-psychikon-ereynon/medium-etaireias",
       "isPartOf": {
@@ -1823,7 +4005,7 @@
         "url": "https://haunted.gr"
       },
       "about": [
-        "Telekinetic Phenomena",
+        "Mediums of the Society",
         "Society for Psychical Research",
         "Psychic Phenomena",
         "Greece",

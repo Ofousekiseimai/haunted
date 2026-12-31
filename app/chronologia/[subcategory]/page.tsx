@@ -6,6 +6,7 @@ import { Section } from "@/components/section";
 import { SectionHeader } from "@/components/section-header";
 import { getChronologiaSubcategory } from "@/lib/chronologia";
 import { getRequestLocale } from "@/lib/locale-server";
+import { pageMetadata } from "@/lib/seo";
 import { translateCategoryLabel } from "@/lib/translations";
 
 type PageProps = {
@@ -23,15 +24,19 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {};
   }
 
-  return {
-    title: `Χρονολόγιο | ${data.title}`,
+  const label = translateCategoryLabel(data.slug, data.title, locale);
+  return pageMetadata({
+    path: `/chronologia/${data.slug}`,
+    locale,
+    title:
+      locale === "en"
+        ? /timeline/i.test(label) ? `${label}: Greece` : `Timeline: ${label} in Greece`
+        : /^Χρονολόγιο/.test(label) ? label : `Χρονολόγιο: ${label}`,
     description:
-      data.description ??
-      `Χρονολογική προβολή ${data.articleCount} τεκμηρίων για ${data.title} από τον ελληνικό Τύπο.`,
-    alternates: {
-      canonical: `https://haunted.gr/chronologia/${subcategory}`,
-    },
-  };
+      locale === "en"
+        ? `${data.articleCount} dated reports in chronological order: ${label}, from the Greek press.`
+        : `${data.articleCount} τεκμήρια από τον ελληνικό Τύπο σε χρονολογική σειρά: ${label}.`,
+  });
 }
 
 export default async function ChronologiaSubcategoryPage({ params }: PageProps) {

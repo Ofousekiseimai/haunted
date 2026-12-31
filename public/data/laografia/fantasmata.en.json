@@ -6,9 +6,9 @@
   "articles": [
     {
       "id": "292",
-      "title": "Description of Ghosts and Stone-Throwers in Vourvoura by K. I. Mantzouranіs",
+      "title": "Ghosts and Stone-Throwing in Vourvoura, Arcadia",
       "slug": "perigrafi-fantasmata-lithovrochon-sta-vourvoura",
-      "author": "K. I. Mantzouranіs",
+      "author": "K. I. Mantzouranis",
       "date": "1910",
       "excerpt": "Folkloric study on ghosts in Greek Folklore and Traditions. They appear as humans, animals or rocks; some are heard only. They are souls of the dead — Christians in human form, Turks as dogs. They appear near desolate churches and hollow trees after midnight. Where a man was slain a Chamodraki appears.",
       "mainArea": "Arcadia",
@@ -56,8 +56,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Κ. Ι. Μαντζουράνης",
-          "title": "Κυνουριακαί Παραδόσεις (εκ Βουρβούρων) - Λαογραφία περιοδικό δελτίον της Ελληνικής Λαογραφικής Εταιρείας κατά τριμηνίαν εκδιδόμενον τόμος 2",
+          "name": "K. I. Mantzouranis",
+          "title": "Traditions of Kynouria (from Vourvoura) – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
           "pages": "470"
         }
       ],
@@ -69,7 +69,7 @@
         "Greece"
       ],
       "seo": {
-        "metaTitle": "Description of Ghosts and Stone-Throwers in Vourvoura by K. I. Mantzouranіs | Ghosts | haunted.gr",
+        "metaTitle": "Ghosts and Stone-Throwing in Vourvoura, Arcadia | haunted.gr",
         "metaDescription": "Folklore of Vourvoura, Arcadia: ghosts as humans, animals or rocks, souls of the dead, Chamodraki. They appear after midnight near desolate churches.",
         "canonical": "https://haunted.gr/laografia/fantasmata/perigrafi-fantasmata-lithovrochon-sta-vourvoura",
         "keywords": [
@@ -91,13 +91,13 @@
         "structuredData": {
           "@context": "https://schema.org",
           "@type": "Article",
-          "headline": "Description of Ghosts and Stone-Throwers in Vourvoura by K. I. Mantzouranіs",
+          "headline": "Description of Ghosts and Stone-Throwers in Vourvoura by K. I. Mantzouranis",
           "description": "Folkloric study on ghosts in Greek Folklore and Traditions. They appear as humans, animals or rocks; some are heard only. They are souls of the dead — Christians in human form, Turks as dogs. They appear near desolate churches and hollow trees after midnight. Where a man was slain a Chamodraki appears.",
           "inLanguage": "en",
           "datePublished": "1910",
           "author": {
             "@type": "Person",
-            "name": "K. I. Mantzouranіs"
+            "name": "K. I. Mantzouranis"
           },
           "image": "https://haunted.gr/images/laografia/lithovrochon-sta-vourvoura.webp",
           "articleSection": "Ghosts",
@@ -140,7 +140,7 @@
       "id": "293",
       "title": "Papazuras and the Invisible Net – Kastri",
       "slug": "o-papazouras-kai-to-aorato-dichti-kastri",
-      "author": "K. I. Mantzouranіs",
+      "author": "K. I. Mantzouranis",
       "date": "1910",
       "excerpt": "Folkloric account of Papazuras's experience at the Ladiko near Vourvoura. He encountered an invisible net blocking his way and heard chanting and voices. With exorcisms he dispelled the phenomenon, but at the chapel of Agia Paraskevi he heard wooden pitcher lids without seeing anyone.",
       "mainArea": "Arcadia",
@@ -171,8 +171,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Κ. Ι. Μαντζουράνης",
-          "title": "Κυνουριακαί Παραδόσεις (εκ Βουρβούρων) - Λαογραφία περιοδικό δελτίον της Ελληνικής Λαογραφικής Εταιρείας κατά τριμηνίαν εκδιδόμενον τόμος 2",
+          "name": "K. I. Mantzouranis",
+          "title": "Traditions of Kynouria (from Vourvoura) – Laografia, Bulletin of the Hellenic Folklore Society, vol. 2",
           "pages": "471"
         }
       ],
@@ -215,7 +215,7 @@
           "datePublished": "1910",
           "author": {
             "@type": "Person",
-            "name": "K. I. Mantzouranіs"
+            "name": "K. I. Mantzouranis"
           },
           "image": "https://haunted.gr/images/laografia/o-papazouras-kai-to-aorato-dichti-kastri.webp",
           "articleSection": "Ghosts",
@@ -264,11 +264,11 @@
       "author": "Chr. V. Fragkoulis",
       "date": "1938",
       "excerpt": "Folkloric tale from Megali Mantineia: the Pariorites (supernatural beings) punish a bride and mother-in-law who were quarrelling at night. The experience made them never quarrel again, giving rise to the proverb «the young woman is beaten with a reed, the old woman with a cudgel».",
-      "mainArea": "Messinia",
+      "mainArea": "Messenia",
       "subLocation": "Megali Mantineia",
       "locationTags": [
         "Megali Mantineia",
-        "Messinia",
+        "Messenia",
         "Peloponnese",
         "Pariorites",
         "bride",
@@ -309,15 +309,15 @@
       "sources": [
         {
           "type": "book",
-          "name": "ΧΡ. Β. Φραγκούλης",
-          "title": "Λαογραφία περιοδικό δελτίον της Ελληνικής Λαογραφικής Εταιρείας κατά τριμηνίαν εκδιδόμενον τόμος 6",
+          "name": "Chr. V. Fragkoulis",
+          "title": "Laografia, Bulletin of the Hellenic Folklore Society, vol. 6",
           "year": "1938",
           "pages": "250"
         }
       ],
       "tags": [
         "Megali Mantineia",
-        "Messinia",
+        "Messenia",
         "Peloponnese",
         "Pariorites",
         "Bride",
@@ -413,9 +413,9 @@
       "date": "1958",
       "excerpt": "Tradition about koudounotrypes in the mountains of Ioannina: funnel-shaped holes from which the voices of the Sarakatsanaioi are heard. A warning to avoid any contact with them.",
       "mainArea": "Ioannina",
-      "subLocation": "Tsepelovο",
+      "subLocation": "Tsepelovo",
       "locationTags": [
-        "Tsepelovο",
+        "Tsepelovo",
         "Ioannina",
         "Epirus",
         "koudounotrypes",
@@ -443,14 +443,14 @@
       "sources": [
         {
           "type": "book",
-          "name": "Γ. Κ. Καββαδία",
-          "title": "Μεταφυσικές Δοξασίες των Σαρακατσαναίων - Ηπειρωτική Εστία τεύχος 69",
+          "name": "G. K. Kavvadias",
+          "title": "Metaphysical Beliefs of the Sarakatsani – Ipeirotiki Estia, issue 69",
           "year": "1958",
           "pages": "35"
         }
       ],
       "tags": [
-        "Tsepelovο",
+        "Tsepelovo",
         "Ioannina",
         "Epirus",
         "Koudounotrypes",
@@ -463,12 +463,12 @@
       ],
       "seo": {
         "metaTitle": "The Voices in the Koudounotrypes – Ioannina | Ghosts | haunted.gr",
-        "metaDescription": "Folklore of Tsepelovο, Ioannina: funnel-shaped koudounotrypes from which voices of the Sarakatsanaioi are heard. Mountains of Epirus — Greek tradition.",
+        "metaDescription": "Folklore of Tsepelovo, Ioannina: funnel-shaped koudounotrypes from which voices of the Sarakatsanaioi are heard. Mountains of Epirus — Greek tradition.",
         "canonical": "https://haunted.gr/laografia/fantasmata/oi-fones-stis-koudounotrypes-ioannina",
         "keywords": [
           "ghost Ioannina",
           "Ioannina ghost",
-          "ghost Tsepelovο",
+          "ghost Tsepelovo",
           "ghosts Greece",
           "Greek folklore ghosts",
           "ghost",
@@ -479,7 +479,7 @@
           "Sarakatsanaioi voices mountains",
           "supernatural voices Epirus",
           "Sarakatsanaioi demonic",
-          "Tsepelovο Ioannina"
+          "Tsepelovo Ioannina"
         ],
         "structuredData": {
           "@context": "https://schema.org",
@@ -571,8 +571,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Χρήστος Γιανναπούλος",
-          "title": "Λαογραφικά Πραγγίου Έβρου - Αρχείο Θρακικού Λαογραφικού Γλωσσικού Θησαυρού τόμος 30",
+          "name": "Christos Giannapoulos",
+          "title": "Folklore of Praggi, Evros – Archive of the Thracian Folklore and Language Treasury, vol. 30",
           "year": "1964",
           "pages": "383"
         }
@@ -658,7 +658,7 @@
     },
     {
       "id": "358",
-      "title": "The Ghosts of Prangio",
+      "title": "The Ghost at the Well of Prangi, Evros",
       "slug": "ta-fantasmata-tou-praggiou-didymoteicho-prangio",
       "author": "P. Doulos",
       "date": "",
@@ -666,7 +666,7 @@
       "locationTags": [
         "Prangio – Didymoticho"
       ],
-      "mainArea": "Didymoticho",
+      "mainArea": "Didymoteicho",
       "subLocation": "Prangio",
       "lat": 41.346471,
       "lng": 26.574326,
@@ -699,22 +699,22 @@
       "sources": [
         {
           "type": "book",
-          "name": "Π. Δούλος",
-          "title": "Θρακικά τόμος 41",
+          "name": "P. Doulos",
+          "title": "Thrakika, vol. 41",
           "year": "1967",
           "pages": "118"
         }
       ],
       "tags": [
         "Prangio – Didymoticho",
-        "Didymoticho",
+        "Didymoteicho",
         "Prangio",
         "Ghosts",
         "Folklore",
         "Greece"
       ],
       "seo": {
-        "metaTitle": "The Ghosts of Prangio | Ghosts | haunted.gr",
+        "metaTitle": "The Ghost at the Well of Prangi, Evros | haunted.gr",
         "metaDescription": "Account of a nocturnal encounter with a ghost in Prangio, Didymoticho. A spirit transforms into a cow and a bear — Greek folklore of Thrace.",
         "canonical": "https://haunted.gr/laografia/fantasmata/ta-fantasmata-tou-praggiou-didymoteicho-prangio",
         "keywords": [
@@ -815,8 +815,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Νικόλαος Καρελλας",
-          "title": "Θρακικά τόμος 41",
+          "name": "Nikolaos Karellas",
+          "title": "Thrakika, vol. 41",
           "year": "1967",
           "pages": "221"
         }
@@ -928,8 +928,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Νικόλαος Καρελλας",
-          "title": "Θρακικά τόμος 41",
+          "name": "Nikolaos Karellas",
+          "title": "Thrakika, vol. 41",
           "year": "1967",
           "pages": "224"
         }
@@ -1021,7 +1021,7 @@
       "locationTags": [
         "Didymoticho – Evros"
       ],
-      "mainArea": "Didymoticho",
+      "mainArea": "Didymoteicho",
       "subLocation": "",
       "lat": 41.3496,
       "lng": 26.4953,
@@ -1062,15 +1062,15 @@
       "sources": [
         {
           "type": "book",
-          "name": "Α. Τσακίρη",
-          "title": "Θρακικά τόμος 43 Λαογραφικά Διδυμότειχου",
+          "name": "A. Tsakiri",
+          "title": "Thrakika, vol. 43: Folklore of Didymoteicho",
           "year": "1969",
           "pages": "154-155"
         }
       ],
       "tags": [
         "Didymoticho – Evros",
-        "Didymoticho",
+        "Didymoteicho",
         "Ghosts",
         "Folklore",
         "Greece"
@@ -1147,7 +1147,7 @@
       "locationTags": [
         "Didymoticho – Evros"
       ],
-      "mainArea": "Didymoticho",
+      "mainArea": "Didymoteicho",
       "subLocation": "",
       "lat": 41.3553,
       "lng": 26.4973,
@@ -1180,15 +1180,15 @@
       "sources": [
         {
           "type": "book",
-          "name": "Α. Τσακίρη",
-          "title": "Θρακικά τόμος 43 Λαογραφικά Διδυμότειχου",
+          "name": "A. Tsakiri",
+          "title": "Thrakika, vol. 43: Folklore of Didymoteicho",
           "year": "1969",
           "pages": "155"
         }
       ],
       "tags": [
         "Didymoticho – Evros",
-        "Didymoticho",
+        "Didymoteicho",
         "Ghosts",
         "Folklore",
         "Greece"
@@ -1299,7 +1299,7 @@
         {
           "type": "book",
           "name": "",
-          "title": "Θρακικά τόμος 45 Λαογραφικά Ισαακιου Διδυμότειχου",
+          "title": "Thrakika, vol. 45: Folklore of Isaakio, Didymoteicho",
           "year": "1971",
           "pages": "211-212"
         }
@@ -1399,7 +1399,7 @@
       "Quarrel",
       "Punishment",
       "Proverb",
-      "Tsepelovο",
+      "Tsepelovo",
       "Ioannina",
       "Epirus",
       "Koudounotrypes",

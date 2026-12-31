@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/locale-link";
 import type { ReactNode } from "react";
 
 import { PlateImage } from "@/components/ui/plate-image";
@@ -156,7 +156,8 @@ export function ArticleView({
                 width={1600}
                 height={variant === "plates" ? 1200 : 900}
                 sizes="(min-width: 64rem) 900px, 100vw"
-                priority
+                preload
+                fetchPriority="high"
               />
             </div>
           </div>

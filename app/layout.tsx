@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { EB_Garamond, JetBrains_Mono, Manrope, Source_Code_Pro } from "next/font/google";
+import { EB_Garamond, JetBrains_Mono, Manrope } from "next/font/google";
 import "./globals.css";
 
 import { Suspense } from "react";
@@ -10,12 +10,16 @@ import { GoogleAnalyticsTracker } from "@/components/analytics/google-analytics"
 import { ClientGuards } from "@/components/layout/client-guards";
 import { SmoothScroll } from "@/components/ui/smooth-scroll";
 import { getRequestLocale } from "@/lib/locale-server";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo";
+import { LocaleProvider } from "@/components/ui/locale-link";
 
 // Greek is the primary language of this site, so every face here must ship a
 // Greek subset. Sora and Cormorant Garamond do not have one at all — they were
 // silently falling back to the OS sans for every Greek glyph on the site.
-// greek-ext carries the polytonic marks the pre-1982 newspaper transcriptions need.
+//
+// `subsets` only chooses what is PRELOADED. The other ranges (greek-ext, with the
+// polytonic marks of the old newspaper transcriptions) are still in the CSS and
+// load when a page uses them.
 const manrope = Manrope({
   subsets: ["latin", "greek"],
   variable: "--font-manrope",
@@ -25,7 +29,7 @@ const manrope = Manrope({
 const garamond = EB_Garamond({
   weight: ["400", "500"],
   style: ["normal", "italic"],
-  subsets: ["latin", "greek", "greek-ext"],
+  subsets: ["latin", "greek"],
   variable: "--font-garamond",
   display: "swap",
 });
@@ -35,50 +39,43 @@ const jetbrains = JetBrains_Mono({
   subsets: ["latin", "greek"],
   variable: "--font-jetbrains",
   display: "swap",
+  // Small labels only: not worth competing with the text faces for bandwidth.
+  preload: false,
 });
 
-const sourceCode = Source_Code_Pro({
-  subsets: ["latin", "greek"],
-  variable: "--font-source-code",
-  display: "swap",
-});
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getRequestLocale();
+  const description =
+    locale === "en"
+      ? "Folklore, myths and haunted stories from every corner of Greece."
+      : "Λαογραφία, μύθοι και στοιχειωμένες ιστορίες από κάθε γωνιά της Ελλάδας.";
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://haunted.gr"),
-  title: {
-    default: "haunted.gr",
-    template: "%s | haunted.gr",
-  },
-  description: "Λαογραφία, μύθοι και στοιχειωμένες ιστορίες από κάθε γωνιά της Ελλάδας.",
-  // Large image previews in Search, Discover and Images; full snippets.
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: { default: "haunted.gr", template: "%s | haunted.gr" },
+    description,
+    // Large image previews in Search, Discover and Images; full snippets.
+    robots: {
       index: true,
       follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
     },
-  },
-  openGraph: {
-    type: "website",
-    siteName: "haunted.gr",
-    title: "haunted.gr",
-    description: "Λαογραφία, μύθοι και στοιχειωμένες ιστορίες από κάθε γωνιά της Ελλάδας.",
-    locale: "el_GR",
-    url: "https://haunted.gr",
-    images: [DEFAULT_OG_IMAGE],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "haunted.gr",
-    description:
-      "Λαογραφία, μύθοι και στοιχειωμένες ιστορίες από κάθε γωνιά της Ελλάδας.",
-    images: [DEFAULT_OG_IMAGE],
-  },
-};
+    // Only for pages without their own; those use pageMetadata() (lib/seo.ts).
+    openGraph: {
+      type: "website",
+      siteName: "haunted.gr",
+      title: "haunted.gr",
+      description,
+      images: [DEFAULT_OG_IMAGE],
+    },
+  };
+}
 
 export default async function RootLayout({
   children,
@@ -89,7 +86,7 @@ export default async function RootLayout({
 
   return (
     <html lang={locale} data-scroll-behavior="smooth">
-      <body className={`${manrope.variable} ${garamond.variable} ${jetbrains.variable} ${sourceCode.variable} antialiased`}>
+      <body className={`${manrope.variable} ${garamond.variable} ${jetbrains.variable} antialiased`}>
 
           <Script
             src="https://www.googletagmanager.com/gtag/js?id=G-FXJ30XVLMD"
@@ -115,6 +112,7 @@ gtag('config', 'G-FXJ30XVLMD', {
           <div className="plate-grid" aria-hidden="true" />
           <div className="plate-horizon" aria-hidden="true" />
 
+          <LocaleProvider locale={locale}>
           <SmoothScroll>
             <div className="relative z-[1] flex min-h-screen flex-col">
               <Header initialLocale={locale} />
@@ -122,6 +120,7 @@ gtag('config', 'G-FXJ30XVLMD', {
               <Footer locale={locale} />
             </div>
           </SmoothScroll>
+          </LocaleProvider>
       </body>
     </html>
   );

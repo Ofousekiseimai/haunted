@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/locale-link";
 
 import { GuideLead, GuideSections } from "@/components/category/collection-guide";
 import { Section } from "@/components/section";
@@ -7,37 +7,38 @@ import { SectionHeader } from "@/components/section-header";
 import { JsonLd, profileJsonLd } from "@/components/seo/json-ld";
 import { getAllSubcategories, type Article } from "@/lib/content";
 import { getRequestLocale } from "@/lib/locale-server";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 import { translateSubcategoryLabel } from "@/lib/translations";
 
 const PATH = "/aggelos-tanagras";
-const TITLE = "Άγγελος Τανάγρας: έργο, άρθρα και διαλέξεις";
-const DESCRIPTION =
-  "Ο Άγγελος Τανάγρας, γενικός αρχίατρος του ναυτικού και πρόεδρος της Εταιρείας Ψυχικών Ερευνών: συνεντεύξεις, άρθρα και πειράματα από τον Τύπο, 1924–1959.";
-
-export const metadata: Metadata = {
-  title: TITLE,
-  description: DESCRIPTION,
-  alternates: { canonical: `https://haunted.gr${PATH}` },
-  openGraph: {
-    type: "website",
-    title: TITLE,
-    description: DESCRIPTION,
-    url: `https://haunted.gr${PATH}`,
-    images: [DEFAULT_OG_IMAGE],
+const META = {
+  el: {
+    title: "Άγγελος Τανάγρας: έργο, άρθρα και διαλέξεις",
+    description:
+      "Ο Άγγελος Τανάγρας, γενικός αρχίατρος του ναυτικού και πρόεδρος της Εταιρείας Ψυχικών Ερευνών: συνεντεύξεις, άρθρα και πειράματα από τον Τύπο, 1924–1959.",
   },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
+  en: {
+    title: "Angelos Tanagras: Greek psychical researcher",
+    description:
+      "Angelos Tanagras, surgeon general of the Greek navy and president of the Greek Society for Psychical Research: interviews, articles and experiments, 1924–1959.",
+  },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getRequestLocale();
+  return pageMetadata({ path: PATH, locale, ...META[locale] });
+}
 
 const EPE = "/etaireia-psychikon-ereynon";
 
 // Every statement comes from the record it links to.
 const LEAD = {
   el: `Ο Άγγελος Τανάγρας (Ευαγγελίδης) ήταν γενικός αρχίατρος του ναυτικού, πρόεδρος και διευθυντής των πειραμάτων της [Εταιρείας Ψυχικών Ερευνών](${EPE}) στην Αθήνα. Μελέτησε την τηλεπάθεια, τη διόραση και την τηλεκίνηση, και μίλησε γι' αυτές σε διαλέξεις, άρθρα και συνεντεύξεις επί δεκαετίες.`,
-  en: `Angelos Tanagras (Evangelidis) was a former surgeon general of the Greek navy and the president of the [Greek Society for Psychical Research](${EPE}) in Athens. The records below, transcribed from the press of his time, cover his experiments, lectures and interviews.`,
+  en: `Angelos Tanagras (Evangelidis) was surgeon general of the Greek navy and president and director of experiments of the [Greek Society for Psychical Research](${EPE}) in Athens. He studied telepathy, clairvoyance and telekinesis, and spoke about them in lectures, articles and interviews for decades.`,
 };
 
-const SECTIONS = [
+const SECTIONS = {
+  el: [
   {
     heading: "Η ίδρυση της Εταιρείας Ψυχικών Ερευνών",
     body: [
@@ -58,7 +59,30 @@ const SECTIONS = [
       `Το 1945 έδωσε στον «Παρνασσό» τη διάλεξη για τον [Χίτλερ ως μέντιουμ](${EPE}/arthra-dialexeis/o-fyrer-itan-mentioum-diaflexi-tanagra-parnassos-1945) και το 1948 δίδαξε για τα ψυχικά φαινόμενα στη [Σχολή Υπαστυνόμων](${EPE}/peiramata/ta-anatrichiastika-peiramata-methypnotikis-ypovolis-scholi-ypastynomon-1948).`,
     ],
   },
-];
+  ],
+  en: [
+  {
+    heading: "The founding of the Greek Society for Psychical Research",
+    body: [
+      `In a [1928 interview](${EPE}/peiramata/ta-pente-chronia-tis-etaireias-psychikon-ereynon-synenteuxi-tanagra-1928) he recounts how the Society began five years earlier: after three lectures at the Lyceum of Greek Women, he published an appeal to Greek intellectuals together with Pavlos Nirvanas and Kallirroi Parren. From 1925 the Society issued its own journal, and in 1927 Tanagras chaired one of the seven days of the 3rd international congress at the Sorbonne.`,
+    ],
+  },
+  {
+    heading: "What he believed about spiritualism and mediums",
+    body: [
+      `Tanagras was not a spiritualist. In a [letter of 1959](${EPE}/arthra-dialexeis/epistoli-tanagra-1959-psychophysiologia-pnevmatismos) he wrote that spiritualism is “a mere unproven hypothesis” and attributed the phenomena to latent properties of living organisms. He explains the same disagreement in the [1935 interview](/efimerides/pnevmatismos/epikoinonia-me-nekrous-pnevmatismos-psychofysiologia-synentefxi-tanagra-1935) on communication with the dead.`,
+      `He warned the public about the [charlatans of spiritualism](${EPE}/arthra-dialexeis/prosexete-tous-agyrtes-tou-pnevmatismou-tanagras-1933), and in 1933 he [called for the police to intervene](${EPE}/arthra-dialexeis/tanagras-zita-epemvasi-astynomias-1933) against fake magicians and unworthy mediums.`,
+    ],
+  },
+  {
+    heading: "Experiments, investigations and lectures",
+    body: [
+      `In 1925 the Society travelled to [Heraklion](${EPE}/erevnes-fainomena/ta-katapliktika-psychika-fainomena-tou-irakleiou-ekstrateia-epe-1925) to examine the phenomena of a house, and Tanagras presented them in a [lecture at the Academy](${EPE}/arthra-dialexeis/to-ektoplasma-tou-irakleiou-dialexi-tanagra-1925). In 1933 he explained the [evil eye](${EPE}/arthra-dialexeis/to-mystirio-tis-vaskanias-ta-mentioum-zontana-radia-tanagras-1933) as psychic energy, and in 1937 he spoke about [psychobolia](${EPE}/arthra-dialexeis/yparchei-psychiki-therapeftiki-energeia-psychovolia-tanagras-1937).`,
+      `In 1945 he gave the lecture on [Hitler as a medium](${EPE}/arthra-dialexeis/o-fyrer-itan-mentioum-diaflexi-tanagra-parnassos-1945) at the Parnassos society, and in 1948 he taught about psychical phenomena at the [police academy](${EPE}/peiramata/ta-anatrichiastika-peiramata-methypnotikis-ypovolis-scholi-ypastynomon-1948).`,
+    ],
+  },
+  ],
+};
 
 /** Records by him, or that name him in their title or summary. */
 function isAbout(article: Article) {
@@ -106,17 +130,24 @@ export default async function TanagrasPage() {
       <JsonLd
         data={profileJsonLd({
           path: PATH,
-          title: TITLE,
-          description: DESCRIPTION,
-          person: {
-            name: "Άγγελος Τανάγρας",
-            alternateName: ["Άγγελος Ευαγγελίδης", "Angelos Tanagras"],
-            jobTitle: "Πρόεδρος της Εταιρείας Ψυχικών Ερευνών",
-          },
+          locale,
+          ...META[locale],
+          person:
+            locale === "en"
+              ? {
+                  name: "Angelos Tanagras",
+                  alternateName: ["Angelos Evangelidis", "Άγγελος Τανάγρας"],
+                  jobTitle: "President of the Greek Society for Psychical Research",
+                }
+              : {
+                  name: "Άγγελος Τανάγρας",
+                  alternateName: ["Άγγελος Ευαγγελίδης", "Angelos Tanagras"],
+                  jobTitle: "Πρόεδρος της Εταιρείας Ψυχικών Ερευνών",
+                },
         })}
       />
       <SectionHeader
-        eyebrow={locale === "en" ? "Society for Psychical Research" : "Εταιρεία Ψυχικών Ερευνών"}
+        eyebrow={locale === "en" ? "Greek Society for Psychical Research" : "Εταιρεία Ψυχικών Ερευνών"}
         title={locale === "en" ? "Angelos Tanagras" : "Άγγελος Τανάγρας"}
         description={
           locale === "en"
@@ -126,7 +157,7 @@ export default async function TanagrasPage() {
       />
 
       <GuideLead text={LEAD[locale]} />
-      {locale === "el" && <GuideSections sections={SECTIONS} />}
+      <GuideSections sections={SECTIONS[locale]} />
 
       <div className="guide">
         {groups.map((group) => (

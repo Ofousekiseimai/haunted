@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
 import { GuideLead } from "@/components/category/collection-guide";
@@ -8,30 +8,31 @@ import { getAllEfimeridesSubcategories } from "@/lib/efimerides";
 import { getRequestLocale } from "@/lib/locale-server";
 import { translateSubcategoryLabel } from "@/lib/translations";
 
-export const metadata: Metadata = {
-  title: "Παράξενα φαινόμενα και μαγεία σε παλιές εφημερίδες",
-  description:
-    "Αρχείο δημοσιευμάτων του ελληνικού Τύπου για στοιχειωμένα σπίτια, φαντάσματα, μάγισσες, πνευματισμό και εγκλήματα, με την εφημερίδα και την ημερομηνία τους.",
-  alternates: {
-    canonical: "https://haunted.gr/efimerides",
-  },
-  openGraph: {
-    images: [DEFAULT_OG_IMAGE],
-    title: "Αρχείο Εφημερίδων",
+const META = {
+  el: {
+    title: "Παράξενα φαινόμενα και μαγεία σε παλιές εφημερίδες",
     description:
-      "Αρχειακά δημοσιεύματα με παράξενα φαινόμενα, εγκλήματα και τελετές από όλη την Ελλάδα.",
-    url: "https://haunted.gr/efimerides",
+      "Αρχείο δημοσιευμάτων του ελληνικού Τύπου για στοιχειωμένα σπίτια, φαντάσματα, μάγισσες, πνευματισμό και εγκλήματα, με την εφημερίδα και την ημερομηνία τους.",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Αρχείο Εφημερίδων",
+  en: {
+    title: "Paranormal phenomena in Greece: old newspaper reports",
     description:
-      "Αρχειακά δημοσιεύματα με παράξενα φαινόμενα, εγκλήματα και τελετές από όλη την Ελλάδα.",
+      "Paranormal phenomena in Greece as the press reported them: haunted houses, ghosts, witches, spiritualism and crimes, each with its newspaper and date.",
   },
 };
 
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getRequestLocale();
+  return pageMetadata({ path: "/efimerides", locale, ...META[locale] });
+}
+
 /** How many records each collection shows before the button through. */
 const PREVIEW = 3;
+
+const INTRO = {
+  el: "Μεταγραφές δημοσιευμάτων από τον ελληνικό Τύπο: [παράξενα φαινόμενα](/efimerides/fainomena) και στοιχειωμένα σπίτια, [μάγισσες και μαγεία](/efimerides/mageia), [πνευματισμός](/efimerides/pnevmatismos) και [εγκληματικές υποθέσεις](/efimerides/egklimata). Κάθε κείμενο έχει την εφημερίδα και την ημερομηνία του, και υπάρχει και στον [χάρτη των εφημερίδων](/chartis-efimerides).",
+  en: "Reports from the Greek press, transcribed and translated: [strange phenomena](/efimerides/fainomena) and haunted houses, [witches and magic](/efimerides/mageia), [spiritualism](/efimerides/pnevmatismos) and [criminal cases](/efimerides/egklimata). Each text names its newspaper and date, and can also be found on the [newspaper map](/chartis-efimerides).",
+};
 
 export default async function EfimeridesIndexPage() {
   const locale = await getRequestLocale();
@@ -46,9 +47,10 @@ export default async function EfimeridesIndexPage() {
       <JsonLd
         data={collectionJsonLd({
           path: "/efimerides",
-          name: "Αρχείο Εφημερίδων",
-          description: "Μεταγραφές δημοσιευμάτων από ελληνικές εφημερίδες για παράξενα φαινόμενα, μαγεία, πνευματισμό και εγκλήματα.",
-          crumbs: [{ name: "Εφημερίδες", path: "/efimerides" }],
+          locale,
+          name: META[locale].title,
+          description: META[locale].description,
+          crumbs: [{ name: locale === "en" ? "Newspapers" : "Εφημερίδες", path: "/efimerides" }],
           items: subcategories.map((entry) => ({
             name: entry.subcategory,
             path: `/efimerides/${entry.subcategorySlug ?? entry.slug}`,
@@ -63,7 +65,7 @@ export default async function EfimeridesIndexPage() {
               <span className="mono">{locale === "en" ? "The press" : "Εφημερίδες"}</span>
             </div>
             <h1 className="shead__title">
-              {locale === "en" ? "Newspaper Archive" : "Αρχείο Εφημερίδων"}
+              {locale === "en" ? "Paranormal phenomena in the Greek press" : "Αρχείο Εφημερίδων"}
             </h1>
           </div>
           <p className="shead__desc">
@@ -74,11 +76,9 @@ export default async function EfimeridesIndexPage() {
         </div>
       </div>
 
-      {locale === "el" && (
-        <div className="frame">
-          <GuideLead text="Μεταγραφές δημοσιευμάτων από τον ελληνικό Τύπο: [παράξενα φαινόμενα](/efimerides/fainomena) και στοιχειωμένα σπίτια, [μάγισσες και μαγεία](/efimerides/mageia), [πνευματισμός](/efimerides/pnevmatismos) και [εγκληματικές υποθέσεις](/efimerides/egklimata). Κάθε κείμενο έχει την εφημερίδα και την ημερομηνία του, και υπάρχει και στον [χάρτη των εφημερίδων](/chartis-efimerides)." />
-        </div>
-      )}
+      <div className="frame">
+          <GuideLead text={INTRO[locale]} />
+      </div>
 
       <div className="frame">
         {subcategories.map((subcategory) => {

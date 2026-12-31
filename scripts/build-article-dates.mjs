@@ -16,7 +16,8 @@ import { writeFileSync } from "node:fs";
 const git = (...args) =>
   execFileSync("git", args, { encoding: "utf8", maxBuffer: 1 << 28 });
 
-const PATTERN = /(?:^|\/)data\/([a-z-]+)\/([a-z-]+)\.json$/;
+const PATTERN = /(?:^|\/)data\/([a-z-]+)\/([a-z-]+)(\.en)?\.json$/;
+const keyOf = (match, id) => `${match[3] ? "en/" : ""}${match[1]}/${match[2]}/${id}`;
 const commits = git("log", "--reverse", "--format=%H %cs").trim().split("\n");
 const state = new Map();
 const blobs = new Map();
@@ -42,7 +43,7 @@ for (const line of commits) {
       continue;
     }
     for (const article of Array.isArray(data?.articles) ? data.articles : []) {
-      const key = `${match[1]}/${match[2]}/${article.id}`;
+      const key = keyOf(match, article.id);
       const hash = createHash("sha1")
         .update(JSON.stringify([article.title, article.content]))
         .digest("hex");
@@ -69,11 +70,11 @@ const live = new Set();
 for (const row of git("ls-tree", "-r", "HEAD").trim().split("\n")) {
   const [meta, file] = row.split("\t");
   const blob = meta.split(" ")[2];
-  const match = file.match(/^public\/data\/([a-z-]+)\/([a-z-]+)\.json$/);
+  const match = file.match(/^public\/data\/([a-z-]+)\/([a-z-]+)(\.en)?\.json$/);
   if (!match) continue;
   const data = JSON.parse(git("cat-file", "blob", blob));
   for (const article of Array.isArray(data?.articles) ? data.articles : []) {
-    live.add(`${match[1]}/${match[2]}/${article.id}`);
+    live.add(keyOf(match, article.id));
   }
 }
 

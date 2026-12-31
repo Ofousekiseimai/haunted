@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/locale-link";
 
 import type { Locale } from "@/lib/locale";
 import { getArticleCopy } from "@/lib/i18n/ui";
@@ -283,10 +283,19 @@ function StandardSource({
   );
 }
 
-function StringSource({ value }: { value: string }) {
+/** A source written as plain text; web addresses in it become links. */
+function StringSource({ value, locale }: { value: string; locale: Locale }) {
+  const text = locale === "el" ? value.replace(/^Adapted from:/, "Διασκευή από:") : value;
   return (
     <li className="panel panel--tight">
-      {value}
+      {text.split(/(https?:\/\/[^\s]+)/).map((part, index) => {
+        if (index % 2 === 0) return part;
+        return (
+          <a key={index} href={part} target="_blank" rel="noreferrer" className="tlink [overflow-wrap:anywhere]">
+            {part.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
+          </a>
+        );
+      })}
     </li>
   );
 }
@@ -343,7 +352,7 @@ export function ArticleSources({
       <ul className="sources__list">
         {normalizedSources.map((entry, index) => {
           if (typeof entry === "string") {
-            return <StringSource key={`string-${index}`} value={entry} />;
+            return <StringSource key={`string-${index}`} value={entry} locale={locale} />;
           }
 
           return (

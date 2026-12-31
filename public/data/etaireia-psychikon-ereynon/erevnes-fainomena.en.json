@@ -19,7 +19,7 @@
       "lat": 38.9,
       "lng": 22.4333,
       "image": {
-        "src": "/images/efimerides/telekinitika-fainomena-lamias-1929.webp",
+        "src": "/images/efimerides/lamia-telekinesi-1929.webp",
         "alt": "Telekinetic phenomena in Lamia (1929)"
       },
       "content": [
@@ -208,7 +208,7 @@
       ],
       "seo": {
         "metaTitle": "The Telekinetic Phenomena of Lamia 1929 | Phenomena & Investigations | Greek Society for Psychical Research | haunted.gr",
-        "metaDescription": "Telekinetic stone-throwing and moving objects in Lamia-Angelοs Tanagras explains the case and its meaning for psychic research.",
+        "metaDescription": "Telekinetic stone-throwing and moving objects in Lamia-Angelos Tanagras explains the case and its meaning for psychic research.",
         "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/erevnes-fainomena/telekinitika-fainomena-lamias-1929",
         "keywords": [
           "Lamia",
@@ -432,8 +432,8 @@
       "sources": [
         {
           "type": "book",
-          "name": "Άγγελος Τανάγρας",
-          "title": "Εφημερίδα Μακεδονία",
+          "name": "Angelos Tanagras",
+          "title": "Makedonia newspaper",
           "year": "1929",
           "pages": "3"
         }
@@ -588,7 +588,7 @@
     },
     {
       "id": "257",
-      "title": "'Haunted Houses' - GSPR Investigations of Their Phenomena",
+      "title": "Haunted Houses in Greece: Psychical Research Cases, 1924",
       "slug": "stoicheiomena-spitia-erevnes-gspr",
       "author": "",
       "date": "1929-05-20",
@@ -624,7 +624,7 @@
           "value": "Mr Tanagras began by recounting how he had travelled to Mavrovo and to Kozani in order to study the phenomena of the haunted houses that had been written about. The mission was a delicate and difficult one, and it appeared besides that what was involved was telekinesis. For this reason, he said, he had been sceptical about the incidents, and had in mind similar examples reported by Lombroso, Flammarion and others."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The history of haunted houses"
         },
         {
@@ -660,12 +660,12 @@
           "value": "The Mavromatis household consisted of the husband, the wife, the children and a young servant girl. That the stone-throwing was aimed at the family is out of the question, because the damage was extensive and fell upon household objects and utensils. Nothing was left in its place. Nor could the surrounding inhabitants have caused it. The house stood in an isolated position and one could see all around it from outside. The imitation of such events is likewise ruled out. Moreover an eyewitness, Papanikolas of the village, while reading a blessing in the house, saw a warm stone fall in the corridor, when it was impossible for it to have landed there had anyone thrown it from any direction whatever. The stone was warm because it had been under the influence of the sun; and the stones fell from eight in the evening until sunset, and all of them were warm."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The first phenomena"
         },
         {
           "type": "text",
-          "value": "When Mr Tanagras heard all this, he recalled similar descriptions by Lombroso, Flammarion and others, who characterise these phenomena by knocks small or large upon glass, by knocks on wood and iron, movements of furniture, the opening of doors (as happened also at the house of Professor Mr Gkizis), the stripping of beds, the extinguishing of candles, the falling of pictures, the illusion of fire, the levitation of chairs, the movement of clocks that had stood stopped for years, and so on."
+          "value": "When Mr Tanagras heard all this, he recalled similar descriptions by Lombroso, Flammarion and others, who characterise these phenomena by knocks small or large upon glass, by knocks on wood and iron, movements of furniture, the opening of doors (as happened also at the house of Professor Mr Gkyzis), the stripping of beds, the extinguishing of candles, the falling of pictures, the illusion of fire, the levitation of chairs, the movement of clocks that had stood stopped for years, and so on."
         },
         {
           "type": "text",
@@ -688,7 +688,7 @@
           "value": "Everything was breaking — window panes, glassware; everything was being torn — the clothes, the ties, the raincoats, the mattresses, the caps, all in the same manner and by preference the new ones. They began with a triangular tear and then were torn right through. Of all the glassware, the only thing that survived was a single tumbler."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Everything… flies and is overturned"
         },
         {
@@ -712,7 +712,7 @@
           "value": "On another occasion a large table came down from the upper floor to the lower. Another time, the owner saw a stone break the window pane, a stone which it was impossible should have been thrown from outside. Another time, a large round table rolled about on the floor together with frying pans and the like. The tables and the chairs danced."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "What is the explanation"
         },
         {
@@ -724,7 +724,7 @@
           "value": "What comes first is always the phenomenon of the dynamism our body possesses. It is possible for this force to act contrary to the known rules of mechanics. The chief cause of these phenomena is always a person living in the “haunted houses”, and is termed the “dynamogenic” or “dynamolytic” cause — always involuntary and unconscious, as radium draws upon atomic dynamism."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "What the medium is like"
         },
         {
@@ -768,7 +768,7 @@
           "value": "Mr Tanagras hypnotised her and persuaded her to come here to Athens. The local people undertook to maintain her two children, and she was admitted to the hospital at Kozani in order to reproduce the phenomena under scientific conditions with the doctors there."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The conclusion"
         },
         {
@@ -783,7 +783,7 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Εφημερίδες",
+          "name": "Newspapers",
           "date": "1929-01-01"
         }
       ],
@@ -799,7 +799,7 @@
         "Greek Society for Psychical Research"
       ],
       "seo": {
-        "metaTitle": "'Haunted Houses' - GSPR Investigations of Their Phenomena | Phenomena & Investigations | Greek Society for Psychical Research | haunted.gr",
+        "metaTitle": "Haunted Houses in Greece: Psychical Research Cases, 1924 | haunted.gr",
         "metaDescription": "Tanagras' lecture on haunted houses in Mavrovo and Kozani: telekinesis outbreaks, the medium Kalliopi, and the need for a psychic research institute.",
         "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/erevnes-fainomena/stoicheiomena-spitia-erevnes-gspr",
         "keywords": [
@@ -900,7 +900,15 @@
           "value": "There is a widespread belief that deceased relatives appear at the moment of death to welcome their own."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Astynomika Chronika [Police Chronicles], 8 January 1955",
+          "title": "8 January 1955",
+          "year": "1955",
+          "pages": "2553-2554"
+        }
+      ],
       "tags": [
         "Neapoli - Crete",
         "Crete",
@@ -1044,7 +1052,15 @@
           "value": "Something spiritual, immaterial, immortal and incorruptible exists within him which — as is demonstrated — possesses superhuman qualities and at certain moments can act consciously outside his body."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 55",
+          "year": "1955",
+          "pages": "2650-2652"
+        }
+      ],
       "tags": [
         "Greece",
         "Telepathy",
@@ -1138,7 +1154,15 @@
           "value": "As we saw in a previous issue, however, the episodes of telepathy between human beings and animals are so probative that this phenomenon may be regarded as indisputable."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 64",
+          "year": "1956",
+          "pages": "3117"
+        }
+      ],
       "tags": [
         "Greece",
         "Telepathy",
@@ -1234,7 +1258,15 @@
           "value": "That is to say, that Skalaios received in his sleep the telepathic impression of his dog’s death, of her last movements, from the relatives who were present and watching her."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 64",
+          "year": "1956",
+          "pages": "3117-3118"
+        }
+      ],
       "tags": [
         "Greece",
         "Telepathy",
@@ -1322,7 +1354,15 @@
           "value": "The only difference was that it was not the islet of Vido but Othonoi. This, however, is of no importance, since Othonoi too belongs to the Corfu group."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 64",
+          "year": "1956",
+          "pages": "3118-3119"
+        }
+      ],
       "tags": [
         "Greece",
         "Telepathy",
@@ -1418,7 +1458,15 @@
           "value": "A third explanation is ectoplasm, which will be described later in Astynomika Chronika."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 64",
+          "year": "1956",
+          "pages": "3119"
+        }
+      ],
       "tags": [
         "Greece",
         "Telepathy",
@@ -1527,7 +1575,15 @@
           "value": "The latter, unable to pass it on clearly to the brain, produced a visual hallucination which symbolised the misfortune by the black cross."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 64",
+          "year": "1956",
+          "pages": "3120"
+        }
+      ],
       "tags": [
         "Asia Minor",
         "Athens",
@@ -1628,7 +1684,15 @@
           "value": "In this case we stand before one of the strangest forms of telepathy: the olfactory."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 55",
+          "year": "1955",
+          "pages": "2652"
+        }
+      ],
       "tags": [
         "Athens",
         "Constantinople",
@@ -1719,7 +1783,15 @@
           "value": "These examples show clairvoyance and dreams can act as warnings and save people from danger."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 77",
+          "year": "1956",
+          "pages": "3736"
+        }
+      ],
       "tags": [
         "Athens",
         "Greece",
@@ -1815,7 +1887,15 @@
           "value": "— Doctor!! What a calamity! My child, doctor! Save him, he has been seized by a fit. It was the lady of the dream, whose little one had suffered a paroxysm of malignant fever, while up to that moment he had been well."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 77",
+          "year": "1956",
+          "pages": "3736"
+        }
+      ],
       "tags": [
         "Athens",
         "Attica",
@@ -1921,7 +2001,15 @@
           "value": "The preservation of his life has three possible explanations: (1) the Turks wanted only to terrify him and force him to leave; (2) the coincidence of the stiletto’s point slipping on the pin; (3) the most difficult explanation concerns telepathic suggestion, in which one of the two spouses, most probably a powerful medium, acted unconsciously upon the assailant so as to deflect the blow."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 65",
+          "year": "1956",
+          "pages": "3156-3159"
+        }
+      ],
       "tags": [
         "Greece",
         "Telepathy",
@@ -2034,7 +2122,15 @@
           "value": "We are little gods whose superhuman faculties are stifled by material condensation. One day, when the energy we are returns through death to its source-whether or not it retained life's memories-it will recover them. Pythagoras was right in the 'Golden Verses' when he upheld this view."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 59",
+          "year": "1955",
+          "pages": "2850-2852"
+        }
+      ],
       "tags": [
         "Leonidio",
         "Telepathy",
@@ -2134,7 +2230,15 @@
           "value": "The episode is a characteristic case of somnambulistic telepathy, showing the marvelous capacities humans hide-suppressed by material existence but revealed in rare circumstances."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "type": "book",
+          "name": "Angelos Tanagras",
+          "title": "Astynomika Chronika [Police Chronicles], issue 59",
+          "year": "1955",
+          "pages": "2850-2852"
+        }
+      ],
       "tags": [
         "Athens",
         "Telepathy",
@@ -2677,8 +2781,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1952",
           "pages": "3"
         }
@@ -2686,8 +2790,8 @@
       "relatedArticles": [
         {
           "slug": "tilekinitika-fainomena-vythos-kozanis-1952",
-          "title": "Το Ρεπορτάζ για τα Τηλεκινητικά Φαινόμενα του Βυθού Κοζάνης - 1952",
-          "description": "Φωτο-ρεπορτάζ του συντάκτη της Ακρόπολης σχετικά με τα φαινόμενα"
+          "title": "The Report on the Telekinetic Phenomena of Vythos, Kozani - 1952",
+          "description": "Photo report on the phenomena by the Akropolis correspondent"
         }
       ],
       "tags": [
@@ -2775,7 +2879,7 @@
       },
       "content": [
         {
-          "type": "text",
+          "type": "heading",
           "value": "The Mysterious Phenomena of Thasos"
         },
         {
@@ -2850,8 +2954,8 @@
       "sources": [
         {
           "type": "newspaper",
-          "name": "Ακρόπολις",
-          "title": "Εφημερίδα Ακρόπολις",
+          "name": "Akropolis",
+          "title": "Akropolis newspaper",
           "year": "1938",
           "pages": "3"
         }
@@ -2965,7 +3069,7 @@
           "value": "Concerning this boy, rumours circulated yesterday that he had seen in his sleep the icon of the Panagia, and that it lies buried in some alley of the quarter; whereupon many devout people who believed the dream began digging at various points in the district to find the icon. It goes without saying that all their labour was in vain, for the icon was not found."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "What happened to our photographer"
         },
         {
@@ -2985,7 +3089,7 @@
           "value": "Yesterday, by contrast, the boy was in excellent spirits, for his crisis had passed, and he consented to pose to be sketched; indeed he declared that he wanted the sketch to be a fine one, and when he saw it he was entirely satisfied. Maritsa, who was likewise in good condition, also wanted to be sketched, but her parents would not allow it."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "The two young people’s day yesterday"
         },
         {
@@ -3005,7 +3109,7 @@
           "value": "He still remembers what he said, how his family behaved towards him, what each of them was doing at the time of his crisis — everything, with wonderful precision."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "I did not want to kill myself"
         },
         {
@@ -3021,7 +3125,7 @@
           "value": "As he was saying this, we pointed out to him that his right eye is a little scratched at the side, and that he bears other abrasions on various parts of his face, which show the truth of what he says. At the same time Christos affirms that he did indeed see the Panagia, and that he beat his head against the wall without knowing why."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "What Mr Tanagras says"
         },
         {
@@ -3041,7 +3145,7 @@
           "value": "Mr Tanagras told us, among other things, that it is possible for this condition to be transmitted to still more people, and that this ought to surprise nobody."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "Chorea and mimicry"
         },
         {
@@ -3654,7 +3758,7 @@
           "value": "The holes formed in the fabrics and the garments had, as in the case of the telekinetic experiments at General Mr Diamantopoulos’s house, an entirely regular shape, as though they had been made by a particular person with a pair of scissors — a fact which pointed to conscious action."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "THEY ARE DUE TO THE MAID"
         },
         {
@@ -3674,7 +3778,7 @@
           "value": "On Mr Tanagras’s recommendation, the young maid was removed from the house, and it is certain that the phenomena will cease entirely and that calm will be restored to the household."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "WHAT MR TANAGRAS SAYS"
         },
         {
@@ -3791,7 +3895,7 @@
         "Gargaretta"
       ],
       "image": {
-        "src": "/images/efimerides/aggelos-goulandris-1936.webp",
+        "src": "/images/efimerides/aggelos-goulandris-nekroi-1936.webp",
         "alt": "Angelos Goulandris talks with the dead (1936)"
       },
       "content": [
@@ -3804,7 +3908,7 @@
           "value": "Scientific circles were left astonished, not knowing to what to attribute this extraordinary phenomenon"
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "AND YET IT IS NO HOAX"
         },
         {
@@ -3872,7 +3976,7 @@
           "value": "What is scientifically interesting here is the question of the second voice. For we do not know whether this is unconscious ventriloquism, appearing at the moment of the trance in which the boy finds himself, or whether it is an ectoplasmic voice — a thing it would be scientifically interesting to establish."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "THE EXPLANATION OF THE PHENOMENA"
         },
         {
@@ -3896,7 +4000,7 @@
           "value": "On these phenomena I am collaborating with the president of the Society for Psychical Research, Mr Tanagras, who likewise gave it as his opinion that these are ordinary telekinetic phenomena, which appear in certain persons at the age of adolescence."
         },
         {
-          "type": "text",
+          "type": "heading",
           "value": "AND THE SOVEREIGN PEOPLE"
         },
         {
@@ -4012,6 +4116,615 @@
           }
         }
       }
+    },
+    {
+      "id": 717,
+      "slug": "mystiriodis-petropolemos-chalandri-areti-chroni-1933",
+      "title": "Mysterious stone-throwing at a house in Chalandri, Athens - 1933",
+      "author": "Eleftheros Anthropos / I Elliniki",
+      "date": "1933-08-04",
+      "excerpt": "Daily stone-throwing, slippers that move by themselves, bangs and sounds of music in a house of the refugee settlement of Chalandri. Angelos Tanagras attributes the phenomena to fourteen-year-old Areti Chroni from Kastri, Kynouria.",
+      "image": {
+        "src": "/images/efimerides/petropolemos-chalandri-1933.webp",
+        "alt": "The article “Mysterious stone-throwing at a house in Chalandri” in Eleftheros Anthropos, 4 August 1933"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "New astonishing phenomena"
+        },
+        {
+          "type": "text",
+          "value": "MYSTERIOUS STONE-THROWING AT A HOUSE IN CHALANDRI!"
+        },
+        {
+          "type": "text",
+          "value": "The neighbours are alarmed. The police have also intervened."
+        },
+        {
+          "type": "text",
+          "value": "The followers of spiritualism are in for a new thrill. The telekinetic phenomena that some time ago upset a village near Pyrgos and Tampouria in Piraeus have been repeated in Chalandri. For a week now the residents of the cool suburb — and especially the neighbours of the house where the “signs” take place — have lost their peace. The subject of general discussion is a daily battle of stones, waged before the eyes of the neighbours and the policemen. It goes without saying that the perpetrators of the stone-throwing remain and will remain unknown, since — as Mr Angelos Tanagras, who concerns himself with the world of mysteries, assures us — they do not exist!"
+        },
+        {
+          "type": "text",
+          "value": "But something else does exist: a little girl of fourteen, who is, as you will see, the cause of the strange phenomena. For besides the daily stone-throwing, a host of other mysterious things happen in the house in Chalandri. The master of the house's slippers, for example, move from one room to another as if they had wings. Also, out of the blue, deafening bangs and sounds of music are heard. Those of the neighbours who had the composure to follow the curious concert cross themselves."
+        },
+        {
+          "type": "text",
+          "value": "But this is not a new “miracle”. Mr Tanagras gave us yesterday the explanation of the mystery:"
+        },
+        {
+          "type": "text",
+          "value": "— To the offices of the Greek Society for Psychical Research — he told us — there came a week ago a man from the provinces with his daughter. “Mr Tanagras”, he said to me, “save me!”"
+        },
+        {
+          "type": "text",
+          "value": "The unexpected visitor who asked for Mr Tanagras's help lived in Kastri, Kynouria. He was forced to leave there, because his house had become haunted. The terrified provincial recounted his troubles in detail. He could not cross the yard of his house, because he was in danger of being killed by the falling stones. Who was throwing them? At first he thought that the stone-throwing was the work of some enemy. He lay in wait, but found no one suspicious. The man was going out of his mind. And he came to Athens together with his daughter, to consult the experts."
+        },
+        {
+          "type": "text",
+          "value": "— I noticed, Mr Tanagras went on, that the girl was not a normal type. The provincial, after renting a house in Chalandri, came and found me a few days later, beside himself. The telekinetic phenomena that took place in Kastri were being repeated here too! I told him plainly that the cause of everything was his girl. I had the greatest trouble convincing him."
+        },
+        {
+          "type": "text",
+          "value": "Telekinetic phenomena, according to the spiritualists, appear in boys and girls whose period of puberty does not go smoothly. Fourteen-year-old Areti Chroni is one of the mediums that show “activity” only for a certain length of time. Afterwards, when the functioning of the organism becomes regular, the telekinetic phenomena disappear."
+        },
+        {
+          "type": "text",
+          "value": "Two characteristic examples recounted to us by Mr Tanagras confirm the above. In Germany there was a young woman, a model of a telekinetic medium. One day, however, the telekinetic phenomena suddenly stopped. No one knew how to explain the change. What was happening was known only to a student with whom the young woman was having a love affair: the girl was quite simply soon to become a mother. The change that had taken place in her body had brought about this change too."
+        },
+        {
+          "type": "text",
+          "value": "Another medium, the famous Hilda, lost her property during the period of pregnancy and found it again after giving birth. But in her case the following incredible thing happened: one day her little child was found strangled. Do you know who had strangled it? The subconscious of Hilda who, because she was poor, lived constantly with the nightmare of how she would bring up her little one!"
+        },
+        {
+          "type": "text",
+          "value": "But let us not go far. Besides Areti Chroni, other girls of our provinces too have become mediums without wanting to and have caused an upheaval. One of them is fourteen-year-old Maria Chani from Trikala."
+        },
+        {
+          "type": "text",
+          "value": "It should be noted that in the “battle of stones” of Chalandri, which continues at another house of the refugee settlement too, we very nearly had victims as well. A man and two women only just escaped being hit on the head by massive stones — although, as Mr Tanagras says, stones that come from telekinetic phenomena are completely harmless."
+        },
+        {
+          "type": "text",
+          "value": "MR TANAGRAS AND THE STONE-THROWING IN CHALANDRI (“I Elliniki”, 7 August 1933)"
+        },
+        {
+          "type": "text",
+          "value": "The curious phenomena of the stoning of the houses of the refugee settlement of Chalandri still remain unexplained. Many hypotheses are being put forward. Some attribute the stone-throwing to mysterious psychical phenomena, others to ghosts and vampires, others to people who want to drive out of their homes the refugees who live there, and others, finally, to the admirers of the two beautiful widows. However, Mr Angelos Tanagras, who for years has been persistently engaged in the investigation of psychical phenomena and directs the work of the “Psychophysiological Society”, announced the following about the curious phenomena of Chalandri:"
+        },
+        {
+          "type": "text",
+          "value": "— The cause of all this is quite simply the abnormal functioning of the organism of a fourteen-year-old girl who lives in one of the houses being stoned."
+        },
+        {
+          "type": "text",
+          "value": "In Chalandri too, Mr Tanagras told us, there lives another little girl who presents telekinetic phenomena. This little girl suffers from the so-called “shock of puberty”, an illness that occurs very rarely. This little girl, named Areti Chroni, presented the same phenomena in their house in Kastri, Kynouria, too, from where her father brought her for treatment."
+        },
+        {
+          "type": "text",
+          "value": "There is therefore no question of any trickery, but of purely psychophysiological phenomena."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "Eleftheros Anthropos",
+          "title": "Eleftheros Anthropos newspaper",
+          "year": "1933",
+          "date": "04.08.1933",
+          "page": "p. 3"
+        },
+        {
+          "type": "newspaper",
+          "name": "I Elliniki",
+          "title": "I Elliniki newspaper",
+          "year": "1933",
+          "date": "07.08.1933",
+          "page": "p. 2"
+        },
+        {
+          "type": "newspaper",
+          "name": "Ethnikos Kiryx",
+          "title": "Ethnikos Kiryx newspaper",
+          "year": "1933",
+          "date": "14.09.1933",
+          "page": "p. 3",
+          "details": "Reprint of the same article, signed G.A."
+        }
+      ],
+      "tags": [
+        "telekinesis",
+        "poltergeist",
+        "stone-throwing",
+        "Chalandri",
+        "Areti Chroni",
+        "Angelos Tanagras",
+        "Kastri, Kynouria",
+        "Greek Society for Psychical Research",
+        "1933"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Chalandri"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Chalandri",
+      "lat": 38.0213,
+      "lng": 23.799,
+      "seo": {
+        "metaTitle": "The Chalandri poltergeist, Athens (1933) | haunted.gr",
+        "metaDescription": "Chalandri, Athens, 1933: stones fall on a house, slippers move and music sounds from nowhere. Tanagras links the poltergeist to a 14-year-old girl.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/erevnes-fainomena/mystiriodis-petropolemos-chalandri-areti-chroni-1933",
+        "keywords": [
+          "poltergeist Greece",
+          "Chalandri poltergeist",
+          "stone-throwing poltergeist",
+          "telekinesis Greece",
+          "Angelos Tanagras",
+          "haunted house Athens"
+        ]
+      }
+    },
+    {
+      "id": 721,
+      "slug": "ta-katapliktika-psychika-fainomena-tou-irakleiou-ekstrateia-epe-1925",
+      "title": "The astounding psychical phenomena of Heraklion: an expedition with the Greek Society for Psychical Research - 1925",
+      "author": "Ch. (I Vradyni)",
+      "date": "1925-06-07",
+      "excerpt": "June 1925: the Greek Society for Psychical Research sails on the Adriatikos to Heraklion to examine the phenomena in the house of the chemist Eleftherios Platon: tables that move, materialised hands and heads, automatic writing and drawing by an almost illiterate girl of 18. On deck Tanagras explains what ectoplasm is.",
+      "image": {
+        "src": "/images/efimerides/ta-katapliktika-psychika-fainomena-tou-irakleiou-ekstrateia-epe-1925.webp",
+        "alt": "The headline “The astounding psychical phenomena of Heraklion — Materialisation, telekinesis, ectoplasm” on the front page of I Vradyni, 7 June 1925"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE ASTOUNDING PSYCHICAL PHENOMENA OF HERAKLION"
+        },
+        {
+          "type": "text",
+          "value": "MATERIALISATION — TELEKINESIS — ECTOPLASM"
+        },
+        {
+          "type": "text",
+          "value": "AN EXPEDITION WITH THE “GREEK SOCIETY FOR PSYCHICAL RESEARCH”"
+        },
+        {
+          "type": "text",
+          "value": "HERAKLION, June (from our correspondent). — We set off on the Adriatikos together with the Greek Society for Psychical Research, to verify the famous ectoplasmic phenomena of Heraklion, which seem to have been achieved there. And the talk in the saloon of the Adriatikos naturally turns constantly around this subject."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras explains how mediums are compared with radium and radioactive bodies; how science has confirmed that what we call matter is simply a stable form of energy, or condensed dynamism, and that man too must be regarded in this way. But there is matter in which this energy is not stable and constantly emits radiations, such as radium, uranium, thallium and so on, although today it has been proved that all bodies are slightly radioactive."
+        },
+        {
+          "type": "text",
+          "value": "Some mediums, then, are like radium. Under conditions that are only now being studied, they emit a part of the dynamism that constitutes them; and this dynamism, when it condenses and takes shape outside the body, constitutes ectoplasm."
+        },
+        {
+          "type": "text",
+          "value": "Ectoplasm, according to the work of Professor Crawford of Belfast, can cause movements of objects, that is, telekinesis."
+        },
+        {
+          "type": "text",
+          "value": "And all these phenomena are properties of the mysterious subconscious, which is our real being, the “unknown guest within us”, as Maeterlinck says, that is, the human soul."
+        },
+        {
+          "type": "text",
+          "value": "Such phenomena, then, appear to be those that take place in Heraklion, in the house of the chemist Mr Elefth. Platon, who works together with the teacher of Natural Sciences Mr Georg. Kontonikolakis, with a new medium, an almost illiterate girl."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras even had the kindness to read me part of Mr Platon's letter, in which he described the phenomena — neither more nor less, if you please — as follows:"
+        },
+        {
+          "type": "text",
+          "value": "“Movements of heavy objects, tables, a lamp, many music books together, touches and contacts by materialised hands, heads and torsos, automatic writing by a hand that materialises, automatic drawing of strange miniatures, true works of art, under absolute control of the medium, who is a girl of about 18 years, almost illiterate, and so on.”"
+        },
+        {
+          "type": "text",
+          "value": "I asked in advance for his personal judgement on these, since the first impression is naturally that they are quite improbable."
+        },
+        {
+          "type": "text",
+          "value": "— These phenomena are not being observed for the first time… he told me. In the first book on psychophysics you open you will see them described in detail by investigators from all four corners of the civilised world. But this naturally does not mean that we should not have absolute reserve in checking them as we verify them. These phenomena had of course been observed since antiquity and formed the basis of most religions. They were certainly also the basis of the so-called magical arts and of the mysteries, especially the Eleusinian; otherwise the terror they inspired cannot be explained. Since the time of Crookes their examination has taken on a scientific character, as an examination of unknown forces of the human organism."
+        },
+        {
+          "type": "text",
+          "value": "“Already in all the Societies for Psychical Research and in all the books on psychophysics you will come across similar experiments, verified and signed by well-known local scientists."
+        },
+        {
+          "type": "text",
+          "value": "“I shall be happy if these phenomena can be certified in Greece too, under scientific control, because until now we have not had the luck to meet mediums for telekinesis and ectoplasm."
+        },
+        {
+          "type": "text",
+          "value": "— And what has the Society verified experimentally so far?"
+        },
+        {
+          "type": "text",
+          "value": "— Transmission of thought from the conscious and from the subconscious (that is, functions of the organism that take place without our knowing it and without our will), suggestion, precognition, telepathic phenomena, chromatoscopy and so on."
+        },
+        {
+          "type": "text",
+          "value": "Let us wish, then, that our expedition may bring to Greek science the golden fleece of telekinesis and ectoplasm."
+        },
+        {
+          "type": "text",
+          "value": "We have already passed the cape of Rogdia, and in a little while the Adriatikos was standing before the walls of Heraklion."
+        },
+        {
+          "type": "text",
+          "value": "We beheld the famous Venetian tower with the fierce lions of Saint Mark, where so much brave blood of heroes and martyrs was shed, the historic Koules, where the figure of Daskalogiannis still wanders."
+        },
+        {
+          "type": "text",
+          "value": "Ch."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
+          "year": "1925",
+          "date": "07.06.1925",
+          "page": "p. 1",
+          "details": "Report by the newspaper’s special envoy in Heraklion"
+        }
+      ],
+      "tags": [
+        "Heraklion",
+        "ectoplasm",
+        "telekinesis",
+        "materialisation",
+        "automatic writing",
+        "Eleftherios Platon",
+        "Georgios Kontonikolakis",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Crete",
+        "Heraklion"
+      ],
+      "mainArea": "Crete",
+      "subLocation": "Heraklion",
+      "lat": 35.3387,
+      "lng": 25.1442,
+      "seo": {
+        "metaTitle": "Ectoplasm and telekinesis in Heraklion, Crete (1925) | haunted.gr",
+        "metaDescription": "Crete, 1925: psychical researchers sail to Heraklion to examine a young medium: moving tables, materialised hands, automatic writing and ectoplasm.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/erevnes-fainomena/ta-katapliktika-psychika-fainomena-tou-irakleiou-ekstrateia-epe-1925",
+        "keywords": [
+          "paranormal Crete",
+          "ectoplasm Heraklion",
+          "materialisation medium",
+          "automatic writing",
+          "Greek Society for Psychical Research",
+          "telekinesis Crete"
+        ]
+      }
+    },
+    {
+      "id": 738,
+      "slug": "ta-tilekinitika-fainomena-pou-anastatosan-ti-thaso-katadiki-mias-oikogeneias-1938",
+      "title": "The telekinetic phenomena that shook Thasos: a whole family convicted - 1938",
+      "author": "G. Tzam-s (I Vradyni)",
+      "date": "1938-04-03",
+      "excerpt": "On Thasos stones strike the doors and windows of Antonios Giannakis's house and the furniture overturns. The police charge the family with spreading “false news” and the magistrate sentences them to 25 days in prison. Tanagras comes to the island, examines the 19-year-old maid Sevasti and, before doctors and notables, an iron shoehorn is hurled against the wall. At the second trial the family is acquitted.",
+      "image": {
+        "src": "/images/efimerides/ta-tilekinitika-fainomena-pou-anastatosan-ti-thaso-katadiki-mias-oikogeneias-1938.webp",
+        "alt": "The article “The telekinetic phenomena that shook Thasos” in I Vradyni, 3 April 1938, with photographs of the maid Sevasti"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE UNFATHOMABLE PSYCHIC POWERS OF MAN"
+        },
+        {
+          "type": "text",
+          "value": "THE TELEKINETIC PHENOMENA THAT SHOOK THASOS"
+        },
+        {
+          "type": "text",
+          "value": "A WHOLE FAMILY CONVICTED"
+        },
+        {
+          "type": "text",
+          "value": "Here, then, is a conviction of people who were called to answer to justice for the activity of… spirits! And without these people being at least magicians of the Middle Ages who, as was believed then, had power over the spirits. Thus might one describe — in an older age, of course, when psychical research had not made its present progress — the verdict delivered by the magistrate of Thasos, sentencing a whole family to imprisonment, because telekinetic phenomena had occurred in the house where they lived. The events, which in their general lines are known to the readers of I Vradyni, took place as follows:"
+        },
+        {
+          "type": "text",
+          "value": "A month ago various curious phenomena occurred in the house of a notable of Thasos, Mr Antonios Giannakis. Stones fell on the door and the windows, glasses and other glassware broke mysteriously, chairs were found overturned and other furniture, heavy pieces at that, was moved. At first they thought that some human hand was creating all this disorder and damage, and the attention of the whole family had turned to discovering the culprit. But all their efforts proved in vain. In the house lived the owner Mr Giannakis, his wife, an elderly aunt of his wife's and the maid Sevasti Spanokeli from Samothrace, 19 years old. Even when a room was locked, the furniture was again found moved and the chairs overturned. The only thing they managed to establish was that, when the maid Sevasti was away from the house, the phenomena stopped."
+        },
+        {
+          "type": "text",
+          "value": "The press has repeatedly dealt with phenomena of a similar kind from time to time. Thanks indeed to the explanations given by the Greek Society for Psychical Research, even our common people know today that these are telekinetic phenomena, which are caused not by spirits but, quite involuntarily, by various abnormal individuals, who are usually at the age of adolescence, and that they are temporary. With this in mind, Mr Giannakis too did not want to resort to blessings and exorcisms, but waited patiently for the unprecedented dance of the furniture of his house to end, trying only to limit the damage as much as he could."
+        },
+        {
+          "type": "text",
+          "value": "Before long, however, the matter became known all over Thasos and, as was natural, aroused the great curiosity and interest of the inhabitants, who now talked of nothing but the phenomena. But then came the turn of the police authority. As it was obliged to do, after the stir that had been created, it sought to verify what was happening, and the view it formed was that what the Giannakis family was spreading was lies, that is, that it was a hoax. It therefore charged the whole family with spreading false news. But since the phenomena continued and the stir all over Thasos went on, the police authority filed a second charge against the incorrigible Giannakis family."
+        },
+        {
+          "type": "text",
+          "value": "At the trial the magistrate Mr Vlasos Mastelos sentenced the master of the house, his wife and the maid Sevasti to twenty-five days' imprisonment each. Their protests, as well as the argument that they had no interest in causing so much damage to their house themselves, did not help them at all. The conviction caused displeasure among the inhabitants, mainly because the convicted family was well respected and was not thought capable of staging such hoaxes. All the inhabitants took the side of the convicted family, and the president of the Community, Mr Klonaris, telegraphed the Greek Society for Psychical Research, asking its president Mr Tanagras to come to Thasos to investigate the matter in person."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras, because of the seriousness of the case, did indeed accept the invitation, and on Thasos he was received with open arms by the victim, the president of the community and all the notables."
+        },
+        {
+          "type": "text",
+          "value": "The most probable cause of the phenomena was considered from the first moment to be the maid Sevasti. She was therefore immediately subjected to a medical examination by Mr Tanagras, the local physician Mr Xenakis and the physician Mrs Laganakou. It was established that she was an abnormal individual. Sevasti, although 19 years old, had no menstruation, bore evident stigmata of degeneration, such as missing teeth, flat feet and slow reaction to strong emotions, and was easily hypnotised, with complete upturning of the eyeballs. Since it is known that telekinetic phenomena are closely related to anomalies of the reproductive functions, the result of Sevasti's medical examination strengthened the view that she was the cause of the phenomena. It remained, however, to establish the matter by experiment as well: that is, for a spontaneous movement of objects to take place before Mr Tanagras and the two physicians too."
+        },
+        {
+          "type": "text",
+          "value": "For the experiment, then, various objects were placed on the mantelpiece of the room's fireplace, in such a way that any movement of theirs would be perceived by all those in the room. Among other things an iron shoehorn was placed on a nail of the fireplace, from which it came off with difficulty. No one was allowed to approach the spot where the objects of the experiment had been placed, and those present — the physician Mrs Laganakou, the physician Mr Xenakis, the president of the Community Mr Klonaris, the notables Mr Lamprinidis and Mr Nikolaris, Mr Petropoulos, director of the telegraph office, and Mr Tachogiannis, a journalist from Thessaloniki — were asked to speak to the medium about subjects unrelated to telekinetic phenomena, so as not to influence her. Mr Tanagras did not fail to warn those present that they might wait two or three days without the phenomena being repeated, since it is known that they depend on the subconscious and are unrelated to the will of the individual who causes them."
+        },
+        {
+          "type": "text",
+          "value": "Indeed an hour passed, an hour and a half, without anything extraordinary happening in the room. Everyone was waiting impatiently, when suddenly a loud metallic blow was heard. Those present saw with astonishment that it had been caused by the iron shoehorn, which had left its place and been hurled with force against the opposite wall. The physician Mr Xenakis even happened to see the shoehorn at the moment it was leaving the nail, and watched it trace in a flash a trajectory contrary to the laws of gravity and be hurled a considerable distance. This event, ascertained by all those we have mentioned, now gave the indisputable certainty that these were telekinetic phenomena and that Sevasti was their unconscious cause."
+        },
+        {
+          "type": "text",
+          "value": "But the phenomena, having manifested themselves once that day, then continued without pause and lasted from 5 in the afternoon until 2 after midnight. Glasses and cups broke before the eyes of those present, objects moved, a box of sugar fell and spilled its contents, a statuette broke, and the journalist Mr Tachogiannis and the physician Mrs Laganakou repeatedly ascertained, under their personal control, the spontaneous movement of chairs. Mr Tanagras at once telegraphed the Ministry of Justice and the Undersecretariat of Security, confirming the genuineness of the phenomena."
+        },
+        {
+          "type": "text",
+          "value": "In the meantime, on the 17th of the month, the second charge that had been filed against the Giannakis family was also tried before the same magistrate, Mr Mastelos. The trial lasted five hours. The courtroom and the forecourt were flooded with people, who awaited the verdict with interest. After the examination of the witnesses who had watched the experiments and the submission of documents by Mr Tanagras confirming them, the magistrate delivered a verdict of acquittal, although the public prosecutor, the sergeant Mr Papantonopoulos, asked for the conviction of the accused this time too."
+        },
+        {
+          "type": "text",
+          "value": "Meanwhile, as the master of the house where the telekinetic phenomena occurred writes to Mr Tanagras, the phenomena continue. The day before yesterday, he says, while he was going to the vineyard with the maid, small stones began to fall on him, and the stone-throwing continued the whole way. In one room of his house there is a small wardrobe with clothes, which more than twenty times has been found fallen behind the door, which they manage to open each time with difficulty. To put an end to this story, they were forced to nail and even tie the wardrobe to the wall."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras, on his return from Thasos, was invited by the medical associations of Kavala, Thessaloniki and Volos and gave lectures on the phenomena. In Volos, on this occasion, a branch of the Greek Society for Psychical Research was even founded."
+        },
+        {
+          "type": "text",
+          "value": "G. TZAM-S"
+        },
+        {
+          "type": "text",
+          "value": "Captions: Left: The medium Sevasti, who caused the phenomena. Right: Upturning of the medium's eyeballs, while she is in a hypnotic state."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
+          "year": "1938",
+          "date": "03.04.1938",
+          "page": "pp. 3–4",
+          "details": "Column “The unfathomable psychical powers of man”, with two photographs"
+        }
+      ],
+      "tags": [
+        "Thasos",
+        "telekinesis",
+        "poltergeist",
+        "stone-throwing",
+        "Sevasti the maid",
+        "trial",
+        "magistrates' court",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Eastern Macedonia and Thrace",
+        "Thasos"
+      ],
+      "mainArea": "Eastern Macedonia and Thrace",
+      "subLocation": "Thasos",
+      "lat": 40.7797,
+      "lng": 24.7093,
+      "seo": {
+        "metaTitle": "The poltergeist of Thasos on trial (1938) | haunted.gr",
+        "metaDescription": "Thasos, 1938: a family is jailed because their house is haunted by a poltergeist. Tanagras examines the maid Sevasti and a shoehorn flies across the room.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/erevnes-fainomena/ta-tilekinitika-fainomena-pou-anastatosan-ti-thaso-katadiki-mias-oikogeneias-1938",
+        "keywords": [
+          "Thasos poltergeist",
+          "poltergeist trial",
+          "telekinesis Greece",
+          "haunted house Thasos",
+          "Angelos Tanagras",
+          "Greek poltergeist cases"
+        ]
+      }
+    },
+    {
+      "id": 741,
+      "slug": "mystiriodi-chtypimata-se-ena-spiti-tis-athinas-zoodochou-pigis-105-1950",
+      "title": "Mysterious knocking in a house in Athens: 105 Zoodochou Pigis Street - 1950",
+      "author": "Pavlos Krinaios (I Vradyni)",
+      "date": "1950-01-19",
+      "excerpt": "For four nights an invisible hand pounds the doors of the house and dental surgery of V. Avgoustinos, at 105 Zoodochou Pigis Street. The maid Sofia Vlasarou from Naxos says that it is the soul of her brother, who was killed that same day falling down a precipice. The reporter visits the house and the neighbours, and Tanagras gives the explanation.",
+      "image": {
+        "src": "/images/efimerides/mystiriodi-chtypimata-se-ena-spiti-tis-athinas-zoodochou-pigis-105-1950.webp",
+        "alt": "The article “Mysterious knocking in a house in Athens” in I Vradyni, 19 January 1950, with a photograph of the door of the house"
+      },
+      "content": [
+        {
+          "type": "text",
+          "value": "THE WORLD OF THE SUBCONSCIOUS"
+        },
+        {
+          "type": "text",
+          "value": "MYSTERIOUS KNOCKING IN A HOUSE IN ATHENS"
+        },
+        {
+          "type": "text",
+          "value": "THE CAUSE, THE DEATH OF THE MAID'S BROTHER — THE NEIGHBOURS HEAR IT TOO — THE SCIENTIFIC EXPLANATION"
+        },
+        {
+          "type": "text",
+          "value": "Last Friday the president of the Greek Society for Psychical Research, Mr Tanagras, was visited by the dentist Mr V. Avgoustinos, of 105 Zoodochou Pigis Street, his brother and their maid from Naxos, Sofia Vlasarou, all frightened and shaken, who recounted to him an astonishing story of telepathy, begging him to explain the mysterious phenomena to them."
+        },
+        {
+          "type": "text",
+          "value": "— Since last night, Mr Avgoustinos began his account, immaterial and invisible forces have been pounding the two doors of our house, at the outer entrance and in the inner courtyard. At first we formed the impression that some criminal wanted to get his bearings before acting, or that someone was asking for information. We opened once, twice, three times. Silence and darkness. No one was waiting at the door. There was a pause, and then the blows on the first door, at the head of the stairs, were repeated, louder, nervous and irregular. Naturally we asked for the intervention of the police, and the neighbours were turned upside down, without result. Whenever it grew quiet, the blows continued. They were heard clearly by our fellow tenants in the courtyard, Charalampos Smparounis, his sister Dionysia, his cousin Sofia Gkiougia, and the policeman, who left in the end without reaching any conclusion. I must make clear to you that these strange and mysterious blows on our door, which continued after midnight too, became louder when our maid Sofia got up from her bed or when she coughed. The anguish and terror that seized us were indescribable. Sofia suddenly announced to us that it is the soul of her brother, who had perished so unjustly, killed that same day on Naxos, and that it was asking for mercy. “It is my brother's soul”, she lamented, “that is pounding on the door”."
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras understood at once that this was an unfamiliar telepathic phenomenon, created by the maid, a sensitive, and so he asked for more information about her brother's death."
+        },
+        {
+          "type": "text",
+          "value": "— My brother was killed on Naxos today, said Sofia Vlasarou, sobbing. He was a war invalid, with one arm, a shepherd. He was chasing a goat of his and fell into a chasm. He was dashed to pieces. The people of his village gathered him up in a sheet and brought him down to the town. They telegraphed the sad news to me and to my two sisters, Koula Gratsia and Polyxeni Giannopoulou, who live together in one house, in another neighbourhood."
+        },
+        {
+          "type": "text",
+          "value": "— And your sisters, asked Mr Tanagras, did they hear the same mysterious blows on their door?"
+        },
+        {
+          "type": "text",
+          "value": "Sofia Vlasarou burst into fresh tears and sobs."
+        },
+        {
+          "type": "text",
+          "value": "— Yes, on their door too the soul of my poor lost brother pounded, and Koula heard him say to her: “I am leaving… I am going to meet our mother, whom the Germans killed…”"
+        },
+        {
+          "type": "text",
+          "value": "Mr Tanagras at once explained to the Avgoustinos brothers what it was about, to calm them. “The pounding and the strange, the mysterious blows, as you call them, on your door will continue, because it is a matter of…”"
+        },
+        {
+          "type": "text",
+          "value": "But before we give the scientific explanation of this phenomenon, which belongs to the sphere and the interest of Psychical Research, we must describe our visit the day before yesterday to the dental surgery and house of Mr V. Avgoustinos, at 105 Zoodochou Pigis Street."
+        },
+        {
+          "type": "text",
+          "value": "I was accompanied by the photojournalist of I Vradyni. I ring the bell repeatedly, taking care not to cause… new alarm in the neighbourhood in the middle of the day. At length Mr Avgoustinos's brother opens the door, and I explain to him the purpose of my visit."
+        },
+        {
+          "type": "text",
+          "value": "— It is nothing, believe me, he says. Ordinary things! At night we hear pounding on our doors… nothing more."
+        },
+        {
+          "type": "text",
+          "value": "— But we are looking for Sofia Vlasarou, I insist. She knows the story well… she will tell us something…"
+        },
+        {
+          "type": "text",
+          "value": "— She can't…"
+        },
+        {
+          "type": "text",
+          "value": "At last, after our insistence and patience, Mr Avgoustinos calls his maid, who is shaking out the blankets in the winter sunshine on a small terrace. Sofia Vlasarou comes down, hesitant and angry. She is pale and spectral, with glassy, strange eyes. At first she denies that the blows on the door are heard continually, but then she confesses, crushed:"
+        },
+        {
+          "type": "text",
+          "value": "— For four days now, she tells us very quickly, we have been going out of our minds! From Thursday night until yesterday, Sunday. This terrible and incomprehensible sound of the door, struck nervously and imperiously by the hand that does not exist and cannot be seen, literally freezes our hearts. The blows pierce my ears, shake me and throw me into despair. It is as if they were nailing my hands and feet and I cannot move. On Thursday the blows came with pauses. On Friday they grew louder and roused the whole courtyard. Almost everyone stayed awake all night, huddled under the covers in terror. On Saturday the same, and yesterday, Sunday, worse. I pray to the Most High to take pity on me and to end the horrible torment that tortures me… I beg with tears and sobs, kneeling before the icon of the Virgin Mary, that she may put forth her hand and that this pounding on our doors may cease, which is a message from the Underworld."
+        },
+        {
+          "type": "text",
+          "value": "I ask her to let us take a photograph of her. She is unyielding and implacable. She hides her face, refuses, calls being photographed a sin and an abominable act that may cost her dear… And to confuse us, she claims that her brother who perished, or rather was dashed to pieces, in the chasm of Naxos, is well… She is afraid that, if she confesses, the pounding will go on until the Second Coming… and that the sin will be heavier."
+        },
+        {
+          "type": "text",
+          "value": "— Lord, Lord, she whispers, have mercy on me and lighten my sins, if they weigh upon my soul…"
+        },
+        {
+          "type": "text",
+          "value": "Naturally we insist no further and leave, or rather we visit the neighbouring family of Mr Ch. Smparounis and his sister Dionysia, who live in an apartment of the inner courtyard and are just as frightened, anxious and pale from four days without sleep."
+        },
+        {
+          "type": "text",
+          "value": "— This affair, they tell us, has become a nightmare. We are literally turned upside down by these events, for which there is no logical explanation! On the two doors of our neighbours, the Avgoustinos brothers, invisible hands of souls or angels strike mysteriously. On Friday we did not close our eyes almost all night. The blows were continuous, loud and threatening. My brother lay in wait in the dark and heard them. And he is a university student, he cannot be fooled. What can I tell you. May God put forth his hand to stop this incomprehensible wrath of his, this unearthly call from his heavens, this mysterious command from the other world."
+        },
+        {
+          "type": "heading",
+          "value": "THE SCIENTIFIC EXPLANATION"
+        },
+        {
+          "type": "text",
+          "value": "Finally we visited Mr Tanagras, who first recounted to us the visit of the Avgoustinos brothers and Sofia Vlasarou and then told us:"
+        },
+        {
+          "type": "text",
+          "value": "— Many times, in the houses the people call haunted, popular experience has observed that sometimes, indeed, either after a death in the family that lives there or after powerful psychic shocks or painful operations, curious phenomena have appeared, which the people attribute to spirits of the dead or to the influences of evil beings. These phenomena are bangs of every kind, especially of wood or metal, knocking on doors and walls, the overturning or destruction of furniture, items of clothing and so on. Today we know that, just as there are radioactive bodies among the elements of Chemistry, so sometimes from individuals with a shaken psychosomatic balance there is emitted a kind of energy which has the power to perform mechanical acts too, that is, movements and destruction of objects (telekinetic or psychokinetic phenomena), or to cause a vibration of the molecules of matter, so that bangs are heard of varying intensity, in proportion to the intensity of the psychic disturbance of the “radioactive” individual."
+        },
+        {
+          "type": "text",
+          "value": "— Are there experimental proofs of this radiation, Mr Tanagras?"
+        },
+        {
+          "type": "text",
+          "value": "— Yes. From the so-called telekinetic mediums, who are very rare indeed, because these phenomena do not depend on the reasoning consciousness. I had the rare luck to find such a medium, a girl of good family, Kleio Georgiou, who manages to turn the magnetic needle through whole revolutions and to stop it at will. A film of this psychodynamic ability of hers was shown and caused amazement at the International Congress of Psychical Research in Oslo in 1935. In the case of Sofia Vlasarou I tried to ascertain whether the bangs began exactly at the moment of her brother's death or later…"
+        },
+        {
+          "type": "text",
+          "value": "— What importance can this detail have for the phenomenon?"
+        },
+        {
+          "type": "text",
+          "value": "— It has great importance, because it has been observed that at the hour of death of certain people phenomena appear in the house of their relatives or friends, sometimes of a symbolic character, whose purpose is to announce the misfortune. These individuals are endowed with clairvoyant properties; sometimes, however, the phenomena are quite self-subsistent and consist in the breaking or falling of the picture of the dying person, of a mirror or of another object. But Sofia Vlasarou confessed to me that the bangs began 3 hours after her brother's death. Had they occurred at the same moment, they would have been phenomena of the telepathic thought of the dying man, which sometimes resorts to symbolic manifestations (the fall of a photograph, bangs and so on). In the case of Vlasarou, since the manifestations began after her brother's death, it must surely be a matter of the telepathic influence of one of her relatives on Naxos or of some person who learned of the misfortune and happened to be “in tune” with the three Vlasarou sisters. The subconscious of the three sisters became aware of the telepathic emission, but the subconscious cannot always transmit clearly the impressions it receives, as in the representational form of telepathy, and resorts to other ways: pounding on the door. Sofia Vlasarou and the neighbours hear these manifestations of the subconscious (Sofia's), while for her two sisters, Koula and Polyxeni, the bangs are also accompanied by visual and auditory hallucinations, since, as they confess, they heard their brother's voice bidding them farewell. The phenomena will in all probability continue until the disturbance of the three sisters' nervous system has passed."
+        },
+        {
+          "type": "text",
+          "value": "This, then, is the scientific explanation of the mysterious night-time blows on the door of Mr Avgoustinos's house, for which their maid Sofia is “responsible”, or rather her subconscious, which manifests itself in this unnerving way that throws the neighbours into panic and terror."
+        },
+        {
+          "type": "text",
+          "value": "PAVLOS KRINAIOS"
+        },
+        {
+          "type": "text",
+          "value": "Captions: The door of the main entrance of the house of the dentist Mr V. Avgoustinos, at 105 Zoodochou Pigis Street, where the mysterious powers of the subconscious of his maid Sofia Vlasarou manifest themselves in persistent, nervous and noisy blows. — The telekinetic medium Kleio Georgiou, whom Mr Tanagras discovered, in an experiment over the dial of the magnetic needle. Even the medium's approach to the dial forces the magnetic needle to turn."
+        }
+      ],
+      "sources": [
+        {
+          "type": "newspaper",
+          "name": "I Vradyni",
+          "title": "I Vradyni newspaper",
+          "year": "1950",
+          "date": "19.01.1950",
+          "page": "pp. 3–4",
+          "details": "Column “The world of the subconscious”, with photographs of the door and of Kleio Georgiou"
+        }
+      ],
+      "tags": [
+        "knocking",
+        "haunted house",
+        "Athens",
+        "Zoodochou Pigis",
+        "Naxos",
+        "telepathy",
+        "death omen",
+        "Kleio Georgiou",
+        "Angelos Tanagras",
+        "Greek Society for Psychical Research"
+      ],
+      "locationTags": [
+        "Greece",
+        "Attica",
+        "Athens (105 Zoodochou Pigis Street)"
+      ],
+      "mainArea": "Attica",
+      "subLocation": "Athens (105 Zoodochou Pigis Street)",
+      "lat": 37.9876,
+      "lng": 23.7397,
+      "seo": {
+        "metaTitle": "The haunted door of Zoodochou Pigis, Athens (1950) | haunted.gr",
+        "metaDescription": "Athens, 1950: an invisible hand pounds the doors of a house for four nights after the death of the maid's brother on Naxos. Tanagras gives his explanation.",
+        "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/erevnes-fainomena/mystiriodi-chtypimata-se-ena-spiti-tis-athinas-zoodochou-pigis-105-1950",
+        "keywords": [
+          "haunted house Athens",
+          "mysterious knocking",
+          "poltergeist Athens 1950",
+          "death omen Greece",
+          "Zoodochou Pigis 105",
+          "telepathy at death"
+        ]
+      }
     }
   ],
   "seo": {
@@ -4019,36 +4732,36 @@
     "metaDescription": "Archive material and studies on psychic phenomena and investigations from the Greek Society for Psychical Research.",
     "canonical": "https://haunted.gr/en/etaireia-psychikon-ereynon/erevnes-fainomena",
     "keywords": [
-      "Τηλεκινητικά Φαινόμενα",
-      "Εταιρεία Ψυχικών Ερευνών",
-      "Ψυχικά Φαινόμενα",
-      "Ελλάδα",
-      "Λαμία",
-      "Κρήτη",
-      "Φραγκοκάστελλο",
-      "Σφακιά",
-      "Αθήνα",
-      "Μαύροβο",
-      "Κοζάνη",
-      "Νεάπολη - Κρήτη",
-      "Νεάπολη",
-      "Μικρά Ασία",
-      "Αθήνα - Αττική",
-      "Κωνσταντινούπολη",
-      "Κηφισός Ποταμός",
-      "Μεταξουργείο - Αθήνα",
-      "Αττική",
-      "Λεωνίδιο",
-      "Πειραιάς",
-      "Πειραιώς",
-      "Καλλιθέα",
-      "Λευκάδα",
-      "Λαύριο",
-      "Ήπειρος",
-      "Γράμμος",
-      "Βυθός",
-      "Ανατολική Μακεδονία",
-      "Θάσος"
+      "Telekinetic phenomena",
+      "Greek Society for Psychical Research",
+      "Psychical phenomena",
+      "Greece",
+      "Lamia",
+      "Crete",
+      "Frangokastello",
+      "Sfakia",
+      "Athens",
+      "Mavrovo",
+      "Kozani",
+      "Neapoli - Crete",
+      "Neapoli",
+      "Asia Minor",
+      "Athens - Attica",
+      "Constantinople",
+      "Kifissos River",
+      "Metaxourgeio - Athens",
+      "Attica",
+      "Leonidio",
+      "Piraeus",
+      "Piraeus",
+      "Kallithea",
+      "Lefkada",
+      "Lavrio",
+      "Epirus",
+      "Grammos",
+      "Vythos",
+      "Eastern Macedonia",
+      "Thasos"
     ],
     "structuredData": {
       "@context": "https://schema.org",

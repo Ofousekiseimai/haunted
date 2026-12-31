@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 import { JsonLd, siteJsonLd } from "@/components/seo/json-ld";
 import { HomeHero, type ArchiveStats } from "@/components/home/hero";
@@ -17,30 +17,23 @@ import { getRequestLocale } from "@/lib/locale-server";
 
 export const revalidate = 3600;
 
-export const metadata: Metadata = {
-  title: {
-    absolute:
-      "haunted.gr – Ελληνική λαογραφία: νεράιδες, βρυκόλακες, στοιχειά, καλικάντζαροι",
-  },
-  description:
-    "Αρχείο ελληνικής λαογραφίας με πηγές: παραδόσεις για νεράιδες, βρυκόλακες, στοιχειά και καλικάντζαρους, παλιές εφημερίδες για παράξενα φαινόμενα και η Εταιρεία Ψυχικών Ερευνών.",
-  alternates: {
-    canonical: "https://haunted.gr",
-  },
-  openGraph: {
-    images: [DEFAULT_OG_IMAGE],
-    title: "haunted.gr – Ελληνική λαογραφία και παράξενα φαινόμενα",
+const META = {
+  el: {
+    title: "haunted.gr – Ελληνική λαογραφία: νεράιδες, βρυκόλακες, στοιχειά, καλικάντζαροι",
     description:
-      "Παραδόσεις, παραφυσικές μαρτυρίες και ιστορικά αρχεία από όλη την Ελλάδα.",
-    url: "https://haunted.gr",
+      "Αρχείο ελληνικής λαογραφίας με πηγές: παραδόσεις για νεράιδες, βρυκόλακες, στοιχειά και καλικάντζαρους, παλιές εφημερίδες για παράξενα φαινόμενα και η Εταιρεία Ψυχικών Ερευνών.",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Haunted Greece",
+  en: {
+    title: "Haunted Greece – Greek folklore, vampires and paranormal archive",
     description:
-      "Παραδόσεις, παραφυσικές μαρτυρίες και ιστορικά αρχεία από όλη την Ελλάδα.",
+      "An archive of Greek folklore and paranormal phenomena with sources: vampires, nereids, ghosts, old newspaper reports and the Greek Society for Psychical Research.",
   },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getRequestLocale();
+  return pageMetadata({ path: "/", locale, ...META[locale], absoluteTitle: true });
+}
 
 /**
  * One featured record plus a grid that divides exactly: six cards fill 3 × 2
@@ -206,9 +199,7 @@ export default async function HomePage() {
   return (
     <>
       <JsonLd
-        data={siteJsonLd(
-          "Αρχείο ελληνικής λαογραφίας με πηγές: νεράιδες, βρυκόλακες, στοιχειά, καλικάντζαροι, παλιές εφημερίδες για παράξενα φαινόμενα και η Εταιρεία Ψυχικών Ερευνών.",
-        )}
+        data={siteJsonLd(META[locale].description)}
       />
       <HomeHero stats={stats} locale={locale} />
 

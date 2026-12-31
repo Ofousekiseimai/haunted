@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/locale-link";
 import { useMemo, useState, useEffect, useRef, useCallback } from "react";
 
 export type TimelineItem = {
@@ -24,10 +24,10 @@ type ChronologioTimelineProps = {
 
 import { getTimelineCopy } from "@/lib/i18n/ui";
 
-function formatDate(value: string) {
+function formatDate(value: string, locale: "el" | "en") {
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return value;
-  return date.toLocaleDateString("el-GR", {
+  return date.toLocaleDateString(locale === "en" ? "en-GB" : "el-GR", {
     day: "2-digit",
     month: "2-digit",
     year: "numeric",
@@ -209,7 +209,7 @@ export function ChronologioTimeline({
                     {/* Date + subcategory row */}
                     <div className="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1">
                       <span className="text-xs tabular-nums text-zinc-500">
-                        {formatDate(item.date)}
+                        {formatDate(item.date, locale)}
                       </span>
                       <span aria-hidden className="text-zinc-700">·</span>
                       <span className="rounded-full border border-white/10 bg-white/5 px-2 py-0.5 text-[11px] uppercase tracking-[0.16em] text-zinc-400">

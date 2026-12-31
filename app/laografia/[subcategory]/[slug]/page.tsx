@@ -4,7 +4,8 @@ import { ArticleView } from "@/components/article/article-view";
 import { notFound } from "next/navigation";
 
 import { JsonLd, articleJsonLd } from "@/components/seo/json-ld";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { isTranslated } from "@/lib/content";
+import { pageMetadata } from "@/lib/seo";
 import { LocationDetails } from "@/components/article/location-details";
 import { ArticleSources, type ArticleSource } from "@/components/article/article-sources";
 import { RelatedArticles } from "@/components/article/related-articles";
@@ -14,8 +15,6 @@ import { getAllLaografiaArticleParams, getLaografiaArticle } from "@/lib/laograf
 import { getRequestLocale } from "@/lib/locale-server";
 import { translateCategoryLabel, translateSubcategoryLabel } from "@/lib/translations";
 
-const SITE_BASE_URL = "https://haunted.gr";
-
 type PageParams = {
   subcategory: string;
   slug: string;
@@ -24,28 +23,6 @@ type PageParams = {
 type PageProps = {
   params: Promise<PageParams>;
 };
-
-function toAbsoluteUrl(url?: string | null) {
-  if (!url) {
-    return undefined;
-  }
-
-  const trimmed = url.trim();
-
-  if (trimmed.startsWith("/")) {
-    return new URL(trimmed, SITE_BASE_URL).toString();
-  }
-
-  if (/^https?:\/\//.test(trimmed)) {
-    return trimmed;
-  }
-
-  try {
-    return new URL(trimmed, SITE_BASE_URL).toString();
-  } catch {
-    return undefined;
-  }
-}
 
 
 export async function generateStaticParams() {
@@ -68,12 +45,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     articleSeo.metaDescription ??
     article.excerpt ??
     subcategory.seo?.metaDescription ??
-    `Άρθρο από την ενότητα ${subcategory.subcategory}.`;
-  const canonicalUrl =
-    articleSeo.canonical ??
-    `/laografia/${subcategory.subcategorySlug}/${article.slug}`;
-  const absoluteCanonical = toAbsoluteUrl(canonicalUrl);
-  const imageUrl = toAbsoluteUrl(article.image?.src);
+    (locale === "en"
+      ? `A record from the collection ${subcategory.subcategory}.`
+      : `Άρθρο από την ενότητα ${subcategory.subcategory}.`);
   const keywords = articleSeo.keywords ?? subcategory.seo?.keywords;
 
   const mainArea = (article as { mainArea?: string }).mainArea;
@@ -92,30 +66,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     otherMeta["ICBM"] = `${latitude}, ${longitude}`;
   }
 
-  return {
+  return pageMetadata({
+    path: `/laografia/${subcategory.subcategorySlug ?? subcategory.slug}/${article.slug}`,
+    locale,
     title,
     description,
-    alternates: absoluteCanonical
-      ? {
-          canonical: absoluteCanonical,
-        }
-      : undefined,
+    type: "article",
+    image: article.image?.src?.trim() || undefined,
     keywords,
-    openGraph: {
-      type: "article",
-      title,
-      description,
-      url: absoluteCanonical,
-      images: [imageUrl ? { url: imageUrl } : DEFAULT_OG_IMAGE],
-    },
-    twitter: {
-      card: imageUrl ? "summary_large_image" : "summary",
-      title,
-      description,
-      images: imageUrl ? [imageUrl] : undefined,
-    },
+    translated: await isTranslated("laografia", subcategory.subcategorySlug ?? subcategory.slug, article.id),
     other: otherMeta,
-  };
+  });
 }
 
 export default async function LaografiaArticlePage({ params }: PageProps) {
@@ -140,7 +101,7 @@ export default async function LaografiaArticlePage({ params }: PageProps) {
     sources.push(article.source as ArticleSource);
   }
 
-  const localizedCategory = translateCategoryLabel(subcategory.category, subcategory.category, locale);
+  const localizedCategory = translateCategoryLabel("laografia", subcategory.category, locale);
   const localizedSubcategory = translateSubcategoryLabel(
     subcategory.subcategorySlug ?? subcategory.slug,
     subcategory.subcategory,
@@ -185,8 +146,12 @@ export default async function LaografiaArticlePage({ params }: PageProps) {
 
         <JsonLd
           data={articleJsonLd({
-            category: { slug: "laografia", name: "Λαογραφία" },
-            subcategory: { slug: collectionSlug, name: subcategory.subcategory },
+            category: { slug: "laografia", name: translateCategoryLabel("laografia", "Λαογραφία", locale) },
+            subcategory: {
+              slug: collectionSlug,
+              name: translateSubcategoryLabel(collectionSlug, subcategory.subcategory, locale),
+            },
+            locale,
             article,
             sources,
           })}

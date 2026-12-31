@@ -1,12 +1,12 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, type SVGProps } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/locale-link";
 import { usePathname } from "next/navigation";
 
 import { getNavigation } from "@/constants/navigation";
 import { LanguageSwitch } from "./language-switch";
-import type { Locale } from "@/lib/locale";
+import { stripLocale, type Locale } from "@/lib/locale";
 
 const SearchIcon = (props: SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} {...props}>
@@ -69,7 +69,8 @@ type HeaderProps = {
  * with anything, and it cost 5.25rem of vertical space on every page.
  */
 export function Header({ initialLocale }: HeaderProps) {
-  const pathname = usePathname();
+  const pathname = stripLocale(usePathname());
+  const english = initialLocale === "en";
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
@@ -134,10 +135,10 @@ export function Header({ initialLocale }: HeaderProps) {
       <div className="masthead__inner">
         <Link href="/" className="wordmark">
           <span className="wordmark__name">haunted</span>
-          <span className="wordmark__sub">Αρχείο</span>
+          <span className="wordmark__sub">{english ? "Archive" : "Αρχείο"}</span>
         </Link>
 
-        <nav className="nav hidden lg:flex" aria-label="Κύρια πλοήγηση">
+        <nav className="nav hidden lg:flex" aria-label={english ? "Main navigation" : "Κύρια πλοήγηση"}>
           {navItems.map((item) => {
             const isActive =
               item.url === "/" ? pathname === item.url : pathname.startsWith(item.url);
@@ -199,7 +200,7 @@ export function Header({ initialLocale }: HeaderProps) {
           <div className="hidden sm:block">
             <LanguageSwitch initialLocale={initialLocale} />
           </div>
-          <Link href="/search" aria-label="Αναζήτηση" className="util__btn">
+          <Link href="/search" aria-label={english ? "Search" : "Αναζήτηση"} className="util__btn">
             <SearchIcon className="h-4 w-4" />
           </Link>
           <a
@@ -214,7 +215,11 @@ export function Header({ initialLocale }: HeaderProps) {
 
           <button
             type="button"
-            aria-label={mobileOpen ? "Κλείσιμο μενού" : "Άνοιγμα μενού"}
+            aria-label={
+              mobileOpen
+                ? english ? "Close menu" : "Κλείσιμο μενού"
+                : english ? "Open menu" : "Άνοιγμα μενού"
+            }
             aria-expanded={mobileOpen}
             className="util__btn lg:hidden"
             onClick={toggleMobileMenu}

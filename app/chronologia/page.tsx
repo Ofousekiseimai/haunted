@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { pageMetadata } from "@/lib/seo";
+import Link from "@/components/ui/locale-link";
 
 import { Section } from "@/components/section";
 import { SectionHeader } from "@/components/section-header";
@@ -7,14 +8,23 @@ import { getAllChronologiaSubcategories, type ChronologiaSubcategory } from "@/l
 import { getRequestLocale } from "@/lib/locale-server";
 import { translateCategoryLabel } from "@/lib/translations";
 
-export const metadata: Metadata = {
-  title: "Χρονολόγια",
-  description:
-    "Οριζόντια χρονολόγια με τεκμήρια του ελληνικού Τύπου ταξινομημένα ανά θεματική.",
-  alternates: {
-    canonical: "https://haunted.gr/chronologia",
+const META = {
+  el: {
+    title: "Χρονολόγια του παραφυσικού στην Ελλάδα",
+    description:
+      "Χρονολόγια με δημοσιεύματα του ελληνικού Τύπου για παράξενα φαινόμενα, μαγεία, πνευματισμό και τις ψυχικές έρευνες, ανά θεματική.",
+  },
+  en: {
+    title: "Timelines of the paranormal in Greece",
+    description:
+      "Timelines of paranormal phenomena, magic, spiritualism and psychical research in Greece, built from dated newspaper reports.",
   },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getRequestLocale();
+  return pageMetadata({ path: "/chronologia", locale, ...META[locale] });
+}
 
 function getYearRange(sub: ChronologiaSubcategory): string | null {
   const years = sub.timeline.map((t) => t.year).filter((y) => typeof y === "number" && y > 0);
