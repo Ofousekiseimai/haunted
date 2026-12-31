@@ -232,11 +232,36 @@ async function _getSubcategoryData(
   };
 }
 
-export const getSubcategoryData = unstable_cache(
-  _getSubcategoryData,
+const cachedSubcategoryData = unstable_cache(
+  (
+    categoryKey: string,
+    subcategorySlug: string,
+    locale: Locale,
+    // Unused here, but it makes the arguments, and so the cache key, change.
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
+    _version: string,
+  ) => _getSubcategoryData(categoryKey, subcategorySlug, locale),
   ["subcategory-data"],
   { revalidate: 3600 },
 );
+
+/**
+ * The cache lives on disk and survives a new build, so without a version in the
+ * key a deploy kept serving the old articles for up to an hour.
+ */
+export async function getSubcategoryData(
+  categoryKey: string,
+  subcategorySlug: string,
+  locale: Locale = DEFAULT_LOCALE,
+): Promise<SubcategoryData | null> {
+  const base = path.join(DATA_ROOT, categoryKey, subcategorySlug);
+  const version = await Promise.all(
+    [`${base}.json`, `${base}.${locale}.json`, path.join(process.cwd(), ".next", "BUILD_ID")].map(
+      (file) => fs.stat(/*turbopackIgnore: true*/ file).then((stat) => stat.mtimeMs, () => 0),
+    ),
+  );
+  return cachedSubcategoryData(categoryKey, subcategorySlug, locale, version.join("-"));
+}
 
 export async function getArticleFromCategory(
   categoryKey: string,
@@ -349,7 +374,12 @@ export function cleanMetaTitle(title: string | undefined): string | undefined {
   if (typeof title !== "string") {
     return title;
   }
-  const stripped = title.replace(/(\s*\|\s*haunted\.gr\s*)+$/i, "").trim();
+  let stripped = title.replace(/(\s*\|\s*haunted\.gr\s*)+$/i, "").trim();
+  // "… | Βρυκόλακες" repeats the collection; drop it when it pushes the title
+  // past what a result page shows.
+  if (stripped.length > 50 && stripped.includes("|")) {
+    stripped = stripped.slice(0, stripped.lastIndexOf("|")).trim();
+  }
   if (!stripped) {
     return undefined;
   }

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 
 import { PlateImage } from "@/components/ui/plate-image";
@@ -9,6 +10,8 @@ type ArticleImage = { src: string; alt?: string };
 type ArticleViewProps = {
   categoryLabel: string;
   subcategoryLabel: string;
+  /** Path of the collection, e.g. /laografia/vrikolakes. */
+  collectionPath: string;
   title: string;
   author?: string;
   date?: string;
@@ -106,6 +109,7 @@ function ContentBlock({ block }: { block: ArticleContentBlock }) {
 export function ArticleView({
   categoryLabel,
   subcategoryLabel,
+  collectionPath,
   title,
   author,
   date,
@@ -123,12 +127,16 @@ export function ArticleView({
     <article className="article">
       <div className="frame">
         <header className="article__head">
-          <div className="article__kicker">
+          <nav className="article__kicker" aria-label="Breadcrumb">
             <span className="mark" aria-hidden="true" />
             <span className="mono">
-              {categoryLabel} · {subcategoryLabel}
+              <Link href={collectionPath.slice(0, collectionPath.lastIndexOf("/"))}>
+                {categoryLabel}
+              </Link>
+              {" · "}
+              <Link href={collectionPath}>{subcategoryLabel}</Link>
             </span>
-          </div>
+          </nav>
 
           <h1 className="article__title">{title}</h1>
 

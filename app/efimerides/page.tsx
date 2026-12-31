@@ -1,19 +1,22 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
+import { GuideLead } from "@/components/category/collection-guide";
 import { CollectionPreview } from "@/components/category/collection-preview";
 import { getAllEfimeridesSubcategories } from "@/lib/efimerides";
 import { getRequestLocale } from "@/lib/locale-server";
 import { translateSubcategoryLabel } from "@/lib/translations";
 
 export const metadata: Metadata = {
-  title: "Αρχείο Εφημερίδων",
+  title: "Παράξενα φαινόμενα και μαγεία σε παλιές εφημερίδες",
   description:
-    "Εξερευνήστε τεκμήρια από τον ελληνικό Τύπο για παράξενα φαινόμενα, εγκλήματα, τελετές και μαγεία.",
+    "Αρχείο δημοσιευμάτων του ελληνικού Τύπου για στοιχειωμένα σπίτια, φαντάσματα, μάγισσες, πνευματισμό και εγκλήματα, με την εφημερίδα και την ημερομηνία τους.",
   alternates: {
     canonical: "https://haunted.gr/efimerides",
   },
   openGraph: {
+    images: [DEFAULT_OG_IMAGE],
     title: "Αρχείο Εφημερίδων",
     description:
       "Αρχειακά δημοσιεύματα με παράξενα φαινόμενα, εγκλήματα και τελετές από όλη την Ελλάδα.",
@@ -70,6 +73,12 @@ export default async function EfimeridesIndexPage() {
           </p>
         </div>
       </div>
+
+      {locale === "el" && (
+        <div className="frame">
+          <GuideLead text="Μεταγραφές δημοσιευμάτων από τον ελληνικό Τύπο: [παράξενα φαινόμενα](/efimerides/fainomena) και στοιχειωμένα σπίτια, [μάγισσες και μαγεία](/efimerides/mageia), [πνευματισμός](/efimerides/pnevmatismos) και [εγκληματικές υποθέσεις](/efimerides/egklimata). Κάθε κείμενο έχει την εφημερίδα και την ημερομηνία του, και υπάρχει και στον [χάρτη των εφημερίδων](/chartis-efimerides)." />
+        </div>
+      )}
 
       <div className="frame">
         {subcategories.map((subcategory) => {

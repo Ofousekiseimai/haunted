@@ -1,75 +1,47 @@
-import { cleanMetaTitle } from "@/lib/content";
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
 import { CollectionPreview } from "@/components/category/collection-preview";
-import {
-  getAllEtaireiaSubcategories,
-  getEtaireiaOverview,
-  type EtaireiaOverview,
-} from "@/lib/etaireia";
+import { getAllEtaireiaSubcategories } from "@/lib/etaireia";
+import { GuideLead } from "@/components/category/collection-guide";
 import { getRequestLocale } from "@/lib/locale-server";
 import { translateSubcategoryLabel } from "@/lib/translations";
 
-function toMetadata(overview: EtaireiaOverview | null): Metadata {
-  if (!overview?.seo) {
-    return {
-      title: "Εταιρεία Ψυχικών Ερευνών",
-      description:
-        "Αρχειακό υλικό, πειράματα και δημοσιεύσεις της Εταιρείας Ψυχικών Ερευνών με τεκμήρια από την Ελλάδα και το εξωτερικό.",
-      alternates: {
-        canonical: "https://haunted.gr/etaireia-psychikon-ereynon",
-      },
-    };
-  }
+const TITLE = "Εταιρεία Ψυχικών Ερευνών: ιστορία και αρχείο";
+const DESCRIPTION =
+  "Η ελληνική Εταιρεία Ψυχικών Ερευνών του Άγγελου Τανάγρα (1923): μέντιουμ, πειράματα τηλεπάθειας, τηλεκίνηση και διαλέξεις μέσα από δημοσιεύματα της εποχής.";
 
-  const { seo } = overview;
-
-  return {
-    title: cleanMetaTitle(seo.metaTitle),
-    description: seo.metaDescription,
-    keywords: seo.keywords,
-    alternates: seo.canonical
-      ? {
-          canonical: seo.canonical,
-        }
-      : undefined,
-    openGraph: {
-      type: "website",
-      title: seo.metaTitle ?? "Εταιρεία Ψυχικών Ερευνών",
-      description:
-        seo.metaDescription ??
-        "Αρχειακό υλικό, πειράματα και δημοσιεύσεις της Εταιρείας Ψυχικών Ερευνών.",
-      url: seo.canonical,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: seo.metaTitle ?? "Εταιρεία Ψυχικών Ερευνών",
-      description:
-        seo.metaDescription ??
-        "Αρχειακό υλικό, πειράματα και δημοσιεύσεις της Εταιρείας Ψυχικών Ερευνών.",
-    },
-  };
-}
-
-export async function generateMetadata(): Promise<Metadata> {
-  const overview = await getEtaireiaOverview();
-  return toMetadata(overview);
-}
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: {
+    canonical: "https://haunted.gr/etaireia-psychikon-ereynon",
+  },
+  openGraph: {
+    type: "website",
+    images: [DEFAULT_OG_IMAGE],
+    title: TITLE,
+    description: DESCRIPTION,
+    url: "https://haunted.gr/etaireia-psychikon-ereynon",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
+};
 
 /** How many records each collection shows before the button through. */
 const PREVIEW = 3;
 
 export default async function EtaireiaIndexPage() {
   const locale = await getRequestLocale();
-  const [overview, subcategories] = await Promise.all([
-    getEtaireiaOverview(),
-    getAllEtaireiaSubcategories(locale),
-  ]);
-
-  const totalArticles =
-    overview?.totalArticles ??
-    subcategories.reduce((count, subcategory) => count + (subcategory.articles?.length ?? 0), 0);
+  const subcategories = await getAllEtaireiaSubcategories(locale);
+  const totalArticles = subcategories.reduce(
+    (count, subcategory) => count + (subcategory.articles?.length ?? 0),
+    0,
+  );
 
   return (
     <>
@@ -77,7 +49,7 @@ export default async function EtaireiaIndexPage() {
         data={collectionJsonLd({
           path: "/etaireia-psychikon-ereynon",
           name: "Εταιρεία Ψυχικών Ερευνών",
-          description: "Η ιστορία της Ελληνικής Εταιρείας Ψυχικών Ερευνών: μέντιουμ, πειράματα, διαλέξεις και έρευνες φαινομένων.",
+          description: DESCRIPTION,
           crumbs: [{ name: "Εταιρεία Ψυχικών Ερευνών", path: "/etaireia-psychikon-ereynon" }],
           items: subcategories.map((entry) => ({
             name: entry.subcategory,
@@ -108,6 +80,12 @@ export default async function EtaireiaIndexPage() {
         </div>
       </div>
 
+      {locale === "el" && (
+        <div className="frame">
+          <GuideLead text="Η Εταιρεία Ψυχικών Ερευνών (Ε.Ψ.Ε.) ιδρύθηκε στην Αθήνα το 1923, με πρωτεργάτη τον [Άγγελο Τανάγρα](/aggelos-tanagras), τον Παύλο Νιρβάνα και την Καλλιρρόη Παρρέν. Μελετούσε την τηλεπάθεια, τη διόραση, την ψυχομετρία και την τηλεκίνηση με [μέντιουμ](/etaireia-psychikon-ereynon/medium-etaireias) και [πειράματα](/etaireia-psychikon-ereynon/peiramata). Την ιστορία της αφηγείται ο ίδιος ο Τανάγρας σε [συνέντευξη του 1928](/etaireia-psychikon-ereynon/peiramata/ta-pente-chronia-tis-etaireias-psychikon-ereynon-synenteuxi-tanagra-1928)." />
+        </div>
+      )}
+
       <div className="frame">
         {subcategories.map((subcategory) => {
           const slug = subcategory.subcategorySlug ?? subcategory.slug;
@@ -125,15 +103,6 @@ export default async function EtaireiaIndexPage() {
         })}
       </div>
 
-      {overview?.seo?.structuredData && (
-        <script
-          type="application/ld+json"
-          suppressHydrationWarning
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(overview.seo.structuredData),
-          }}
-        />
-      )}
     </>
   );
 }

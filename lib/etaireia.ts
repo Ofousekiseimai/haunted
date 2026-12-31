@@ -1,12 +1,8 @@
-import { promises as fs } from "fs";
-import path from "path";
-
 import {
   getAllArticleParamsForCategory,
   getAllSubcategories,
   getArticleFromCategory,
   getSubcategoryData,
-  readJsonFile,
   DEFAULT_LOCALE,
   type Locale,
   type Article,
@@ -40,23 +36,6 @@ export type EtaireiaTimelineItem = {
   imageSrc?: string;
 };
 
-export type EtaireiaOverview = {
-  category: string;
-  slug: string;
-  subcategories?: Array<{
-    slug: string;
-    title: string;
-    count?: number;
-    canonical?: string;
-  }>;
-  totalArticles?: number;
-  keywords?: string[];
-  seo?: SubcategoryData["seo"];
-};
-
-const DATA_ROOT = path.join(process.cwd(), "public", "data", CATEGORY_KEY);
-const INDEX_FILE = path.join(DATA_ROOT, "index.json");
-
 function sortArticlesByInsertionOrder(articles: Article[]): EtaireiaArticle[] {
   return [...articles]
     .map((article, index) => {
@@ -69,16 +48,6 @@ function sortArticlesByInsertionOrder(articles: Article[]): EtaireiaArticle[] {
       return b.index - a.index;
     })
     .map(({ article }) => article as EtaireiaArticle);
-}
-
-export async function getEtaireiaOverview(): Promise<EtaireiaOverview | null> {
-  try {
-    await fs.access(INDEX_FILE);
-  } catch {
-    return null;
-  }
-
-  return readJsonFile<EtaireiaOverview>(INDEX_FILE);
 }
 
 export async function getEtaireiaSubcategory(

@@ -247,6 +247,7 @@ export default async function GenericCategoryArticlePage({ params }: PageProps) 
     <ArticleView
       categoryLabel={copy.label}
       subcategoryLabel={subcategoryData.subcategory}
+      collectionPath={`/${category}/${subcategorySlug}`}
       title={article.title}
       author={typeof article.author === "string" ? article.author : undefined}
       date={typeof article.date === "string" ? article.date : undefined}

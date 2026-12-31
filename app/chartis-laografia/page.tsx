@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 import { LaografiaMapShell } from "@/components/maps/laografia-map-shell";
 import { getLaografiaMapData } from "@/lib/maps";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     canonical: CANONICAL_URL,
   },
   openGraph: {
+    images: [DEFAULT_OG_IMAGE],
     type: "website",
     title: "Λαογραφικός Χάρτης Ελλάδας",
     description:

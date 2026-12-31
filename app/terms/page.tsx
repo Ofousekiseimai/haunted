@@ -1,3 +1,4 @@
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import type { Metadata } from "next";
 
 import { Section } from "@/components/section";
@@ -68,6 +69,7 @@ export const metadata: Metadata = {
     title: "Haunted.gr - Όροι Χρήσης",
     description: "Οι όροι λειτουργίας και χρήσης της πλατφόρμας Haunted.gr.",
     url: "https://haunted.gr/terms",
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
+import { GuideLead } from "@/components/category/collection-guide";
 import { CollectionPreview } from "@/components/category/collection-preview";
 import { getAllLaografiaSubcategories } from "@/lib/laografia";
 import { getRequestLocale } from "@/lib/locale-server";
@@ -10,15 +12,16 @@ import { translateSubcategoryLabel } from "@/lib/translations";
 const PREVIEW = 3;
 
 export const metadata: Metadata = {
-  title: "Λαογραφικές παραδόσεις της Ελλάδας",
+  title: "Ελληνική λαογραφία: παραδόσεις και θρύλοι",
   description:
-    "Εξερεύνησε κατηγορίες λαογραφικών ιστοριών από όλη την Ελλάδα: στοιχειά, νεράιδες, βρυκόλακες, καλικάντζαροι και πολλά ακόμη.",
+    "Βρυκόλακες, νεράιδες, στοιχειά, καλικάντζαροι, λάμιες και δράκοι: λαϊκές παραδόσεις από όλη την Ελλάδα, καθεμία με την πηγή και τον τόπο της.",
   alternates: {
     canonical: "https://haunted.gr/laografia",
   },
   openGraph: {
+    images: [DEFAULT_OG_IMAGE],
     type: "website",
-    title: "Λαογραφικές παραδόσεις της Ελλάδας",
+    title: "Ελληνική λαογραφία: παραδόσεις και θρύλοι",
     description:
       "Στοιχειά, νεράιδες, βρυκόλακες, καλικάντζαροι και άλλα όντα της ελληνικής παράδοσης, με πηγές και τόπους.",
     url: "https://haunted.gr/laografia",
@@ -55,7 +58,7 @@ export default async function LaografiaIndexPage() {
               <span className="mono">{locale === "en" ? "Folklore" : "Λαογραφία"}</span>
             </div>
             <h1 className="shead__title">
-              {locale === "en" ? "Folk traditions" : "Λαογραφικές παραδόσεις"}
+              {locale === "en" ? "Folk traditions" : "Ελληνικές λαϊκές παραδόσεις"}
             </h1>
           </div>
           <p className="shead__desc">
@@ -65,6 +68,12 @@ export default async function LaografiaIndexPage() {
           </p>
         </div>
       </div>
+
+      {locale === "el" && (
+        <div className="frame">
+          <GuideLead text="Αρχείο με παραδόσεις για τα πλάσματα της ελληνικής λαογραφίας, από βιβλία, περιηγητές και λαογραφικά περιοδικά. Οι μεγαλύτερες συλλογές αφορούν τους [βρυκόλακες](/laografia/vrikolakes), τα [στοιχειά](/laografia/stoixeia), τις [νεράιδες](/laografia/neraides) και τους [καλικάντζαρους](/laografia/kalikatzaroi). Κάθε ιστορία έχει την πηγή και τον τόπο της, και μπορείς να τις δεις όλες στον [χάρτη της λαογραφίας](/chartis-laografia)." />
+        </div>
+      )}
 
       <div className="frame">
         {subcategories.map((subcategory) => {

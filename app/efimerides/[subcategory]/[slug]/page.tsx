@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { ArticleView } from "@/components/article/article-view";
 import { notFound } from "next/navigation";
 
+import { JsonLd, articleJsonLd } from "@/components/seo/json-ld";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { LocationDetails } from "@/components/article/location-details";
 import { LinkedArticles } from "@/components/article/linked-articles";
 import { RelatedArticles } from "@/components/article/related-articles";
@@ -108,7 +110,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title,
       description,
       url: absoluteCanonical,
-      images: imageUrl ? [{ url: imageUrl }] : undefined,
+      images: [imageUrl ? { url: imageUrl } : DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: imageUrl ? "summary_large_image" : "summary",
@@ -134,7 +136,6 @@ export default async function EfimeridesArticlePage({ params }: PageProps) {
     typeof article.image?.src === "string" && article.image.src.trim().length > 0
       ? article.image.src.trim()
       : undefined;
-  const imageUrl = toAbsoluteUrl(rawImageSrc);
   const sources: ArticleSource[] = [];
   if (Array.isArray(article.sources)) {
     sources.push(...(article.sources as ArticleSource[]));
@@ -147,94 +148,13 @@ export default async function EfimeridesArticlePage({ params }: PageProps) {
   const mainArea = (article as { mainArea?: string }).mainArea;
   const subLocation = (article as { subLocation?: string }).subLocation;
   const subLocation2 = (article as { subLocation2?: string }).subLocation2;
-  const latRaw = (article as { lat?: number | string }).lat;
-  const lngRaw = (article as { lng?: number | string }).lng;
-  const latitude = typeof latRaw === "number" ? latRaw : typeof latRaw === "string" ? Number(latRaw) : undefined;
-  const longitude =
-    typeof lngRaw === "number" ? lngRaw : typeof lngRaw === "string" ? Number(lngRaw) : undefined;
-
-  const canonicalPath = `/efimerides/${subcategoryData.subcategorySlug ?? subcategoryData.slug}/${article.slug}`;
-  const canonicalUrl = toAbsoluteUrl(canonicalPath) ?? canonicalPath;
-
-  const breadcrumbStructuredData = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Αρχική",
-        item: "https://haunted.gr/",
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: subcategoryData.category,
-        item: `https://haunted.gr/${subcategoryData.category}`,
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: article.title,
-        item: canonicalUrl,
-      },
-    ],
-  };
-
-  const fallbackArticleStructuredData = article.seo?.structuredData
-    ? null
-    : {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        headline: article.title,
-        description:
-          article.excerpt ??
-          article.seo?.metaDescription ??
-          subcategoryData.seo?.metaDescription ??
-          undefined,
-        datePublished: article.date,
-        author: article.author
-          ? {
-              "@type": "Person",
-              name: article.author,
-            }
-          : undefined,
-        publisher: {
-          "@type": "Organization",
-          name: "haunted.gr",
-          logo: {
-            "@type": "ImageObject",
-            url: "https://haunted.gr/haunted-logo.webp",
-            width: 300,
-            height: 60,
-          },
-        },
-        image: imageUrl,
-        mainEntityOfPage: {
-          "@type": "WebPage",
-          "@id": canonicalUrl,
-        },
-        spatialCoverage:
-          typeof mainArea === "string" && mainArea.trim().length > 0
-            ? {
-                "@type": "Place",
-                name: mainArea,
-                geo:
-                  Number.isFinite(latitude) && Number.isFinite(longitude)
-                    ? {
-                        "@type": "GeoCoordinates",
-                        latitude,
-                        longitude,
-                      }
-                    : undefined,
-              }
-            : undefined,
-      };
+  const collectionSlug = subcategoryData.subcategorySlug ?? subcategoryData.slug;
 
   return (
     <ArticleView
       categoryLabel={subcategoryData.category}
       subcategoryLabel={subcategoryData.subcategory}
+      collectionPath={`/efimerides/${collectionSlug}`}
       title={article.title}
       author={typeof article.author === "string" ? article.author : undefined}
       date={typeof article.date === "string" ? article.date : undefined}
@@ -244,7 +164,6 @@ export default async function EfimeridesArticlePage({ params }: PageProps) {
       variant="plates"
       locale={locale}
     >
-
       {/* Sources, location and JSON-LD stay in the reading column;
           the card grids below are wider on purpose. */}
       <div className="article__col">
@@ -268,24 +187,14 @@ export default async function EfimeridesArticlePage({ params }: PageProps) {
           locale={locale}
         />
 
-        <script
-          type="application/ld+json"
-          suppressHydrationWarning
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(breadcrumbStructuredData),
-          }}
+        <JsonLd
+          data={articleJsonLd({
+            category: { slug: "efimerides", name: "Εφημερίδες" },
+            subcategory: { slug: collectionSlug, name: subcategoryData.subcategory },
+            article,
+            sources,
+          })}
         />
-
-        {fallbackArticleStructuredData && (
-          <script
-            type="application/ld+json"
-            suppressHydrationWarning
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify(fallbackArticleStructuredData),
-            }}
-          />
-        )}
-
       </div>
 
       <RelatedArticles
@@ -300,15 +209,6 @@ export default async function EfimeridesArticlePage({ params }: PageProps) {
 
       <RandomArticles currentArticleId={article.id} />
 
-      {article.seo?.structuredData && (
-        <script
-          type="application/ld+json"
-          suppressHydrationWarning
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(article.seo.structuredData),
-          }}
-        />
-      )}
     </ArticleView>
   );
 }

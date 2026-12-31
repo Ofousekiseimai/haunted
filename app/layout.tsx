@@ -10,6 +10,7 @@ import { GoogleAnalyticsTracker } from "@/components/analytics/google-analytics"
 import { ClientGuards } from "@/components/layout/client-guards";
 import { SmoothScroll } from "@/components/ui/smooth-scroll";
 import { getRequestLocale } from "@/lib/locale-server";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 // Greek is the primary language of this site, so every face here must ship a
 // Greek subset. Sora and Cormorant Garamond do not have one at all — they were
@@ -68,28 +69,14 @@ export const metadata: Metadata = {
     description: "Λαογραφία, μύθοι και στοιχειωμένες ιστορίες από κάθε γωνιά της Ελλάδας.",
     locale: "el_GR",
     url: "https://haunted.gr",
-    images: [
-      {
-        url: "/images/og-default-image.webp",
-        width: 1200,
-        height: 630,
-        alt: "haunted.gr",
-      },
-    ],
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: "haunted.gr",
     description:
       "Λαογραφία, μύθοι και στοιχειωμένες ιστορίες από κάθε γωνιά της Ελλάδας.",
-    images: [
-      {
-        url: "/images/og-default-image.webp",
-        width: 1200,
-        height: 630,
-        alt: "haunted.gr",
-      },
-    ],
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 import { JsonLd, siteJsonLd } from "@/components/seo/json-ld";
 import { HomeHero, type ArchiveStats } from "@/components/home/hero";
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
     canonical: "https://haunted.gr",
   },
   openGraph: {
+    images: [DEFAULT_OG_IMAGE],
     title: "haunted.gr – Ελληνική λαογραφία και παράξενα φαινόμενα",
     description:
       "Παραδόσεις, παραφυσικές μαρτυρίες και ιστορικά αρχεία από όλη την Ελλάδα.",

@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
+import { GuideLead, GuideSections } from "@/components/category/collection-guide";
+import { getCollectionGuide } from "@/lib/collection-guides";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { notFound, redirect } from "next/navigation";
 
 import { CategoryArticleCard } from "@/components/category/article-card";
@@ -60,10 +63,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {};
   }
 
+  const guide = getCollectionGuide(
+    "etaireia-psychikon-ereynon",
+    subcategory.subcategorySlug ?? subcategory.slug,
+    subcategory.articles.length,
+    locale,
+  );
   const title =
+    guide?.title ??
     subcategory.seo?.metaTitle ??
     translateSubcategoryLabel(subcategory.subcategorySlug ?? subcategory.slug, subcategory.subcategory, locale);
-  const description = formatCollectionDescription(
+  const description = guide?.description ?? formatCollectionDescription(
     subcategory.seo?.metaDescription,
     subcategory.articles.length,
     locale === "en"
@@ -88,6 +98,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title,
       description,
       url: canonical,
+      images: [subcategory.articles.find((entry) => entry.image?.src)?.image?.src ?? DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
@@ -118,13 +129,21 @@ export default async function EtaireiaSubcategoryPage({ params }: PageProps) {
     locale,
   );
 
+  const guide = getCollectionGuide(
+    "etaireia-psychikon-ereynon",
+    subcategory.subcategorySlug ?? subcategory.slug,
+    subcategory.articles.length,
+    locale,
+  );
+  const basePath = `/etaireia-psychikon-ereynon/${subcategory.subcategorySlug ?? subcategory.slug}`;
+
   return (
     <Section className="container space-y-12" customPaddings="py-12 lg:py-20">
       <JsonLd
         data={collectionJsonLd({
           path: `/etaireia-psychikon-ereynon/${subcategory.subcategorySlug}`,
           name: subcategory.subcategory,
-          description: subcategory.seo?.metaDescription,
+          description: guide?.description ?? subcategory.seo?.metaDescription,
           crumbs: [
             { name: "Εταιρεία Ψυχικών Ερευνών", path: "/etaireia-psychikon-ereynon" },
             { name: subcategory.subcategory, path: `/etaireia-psychikon-ereynon/${subcategory.subcategorySlug}` },
@@ -138,8 +157,8 @@ export default async function EtaireiaSubcategoryPage({ params }: PageProps) {
       />
       <SectionHeader
         eyebrow={categoryLabel}
-        title={subLabel}
-        description={formatCollectionDescription(
+        title={guide?.heading ?? subLabel}
+        description={guide?.description ?? formatCollectionDescription(
           subcategory.seo?.metaDescription,
           subcategory.articles.length,
           locale === "en"
@@ -147,6 +166,10 @@ export default async function EtaireiaSubcategoryPage({ params }: PageProps) {
             : `Συλλογή ${subcategory.articles.length} τεκμηρίων για ${subcategory.subcategory}.`,
         )}
       />
+
+      {guide && (
+        <GuideLead text={guide.lead} basePath={basePath} articles={subcategory.articles} />
+      )}
 
       <div className="clips">
         {subcategory.articles.map((article) => {
@@ -172,13 +195,11 @@ export default async function EtaireiaSubcategoryPage({ params }: PageProps) {
         })}
       </div>
 
-      {subcategory.seo?.structuredData && (
-        <script
-          type="application/ld+json"
-          suppressHydrationWarning
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(subcategory.seo.structuredData),
-          }}
+      {guide && (
+        <GuideSections
+          sections={guide.sections}
+          basePath={basePath}
+          articles={subcategory.articles}
         />
       )}
     </Section>

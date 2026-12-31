@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { JsonLd, collectionJsonLd } from "@/components/seo/json-ld";
+import { GuideLead, GuideSections } from "@/components/category/collection-guide";
+import { getCollectionGuide } from "@/lib/collection-guides";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { notFound } from "next/navigation";
 
 import { Section } from "@/components/section";
@@ -33,8 +36,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {};
   }
 
-  const title = subcategory.seo?.metaTitle ?? subcategory.subcategory;
-  const description = formatCollectionDescription(
+  const guide = getCollectionGuide(
+    "laografia",
+    subcategory.subcategorySlug ?? subcategory.slug,
+    subcategory.articles.length,
+    locale,
+  );
+  const title =
+    guide?.title ??
+    subcategory.seo?.metaTitle ?? subcategory.subcategory;
+  const description = guide?.description ?? formatCollectionDescription(
     subcategory.seo?.metaDescription,
     subcategory.articles.length,
     `Συλλογή ιστοριών για την ενότητα ${subcategory.subcategory}.`,
@@ -54,9 +65,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title,
       description,
       url: canonical,
+      images: [subcategory.articles.find((entry) => entry.image?.src)?.image?.src ?? DEFAULT_OG_IMAGE],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title,
       description,
     },
@@ -117,13 +129,21 @@ export default async function LaografiaSubcategoryPage({ params }: PageProps) {
     locale,
   );
 
+  const guide = getCollectionGuide(
+    "laografia",
+    subcategory.subcategorySlug ?? subcategory.slug,
+    subcategory.articles.length,
+    locale,
+  );
+  const basePath = `/laografia/${subcategory.subcategorySlug ?? subcategory.slug}`;
+
   return (
     <Section className="container space-y-12">
       <JsonLd
         data={collectionJsonLd({
           path: `/laografia/${subcategory.subcategorySlug}`,
           name: subcategory.subcategory,
-          description: subcategory.seo?.metaDescription,
+          description: guide?.description ?? subcategory.seo?.metaDescription,
           crumbs: [
             { name: "Λαογραφία", path: "/laografia" },
             { name: subcategory.subcategory, path: `/laografia/${subcategory.subcategorySlug}` },
@@ -137,8 +157,8 @@ export default async function LaografiaSubcategoryPage({ params }: PageProps) {
       />
       <SectionHeader
         eyebrow={localizedCategory}
-        title={localizedSubcategory}
-        description={formatCollectionDescription(
+        title={guide?.heading ?? localizedSubcategory}
+        description={guide?.description ?? formatCollectionDescription(
           subcategory.seo?.metaDescription,
           subcategory.articles.length,
           locale === "en"
@@ -146,6 +166,10 @@ export default async function LaografiaSubcategoryPage({ params }: PageProps) {
             : `Δες ${subcategory.articles.length} ιστορίες και μαρτυρίες για την ενότητα ${subcategory.subcategory}.`,
         )}
       />
+
+      {guide && (
+        <GuideLead text={guide.lead} basePath={basePath} articles={subcategory.articles} />
+      )}
 
       <div className="recs">
         {subcategory.articles.map((article) => (
@@ -164,6 +188,13 @@ export default async function LaografiaSubcategoryPage({ params }: PageProps) {
           />
         ))}
       </div>
+      {guide && (
+        <GuideSections
+          sections={guide.sections}
+          basePath={basePath}
+          articles={subcategory.articles}
+        />
+      )}
     </Section>
   );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 import { EfimeridesMapShell } from "@/components/maps/efimerides-map-shell";
 import { getEfimeridesMapData } from "@/lib/maps";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     canonical: CANONICAL_URL,
   },
   openGraph: {
+    images: [DEFAULT_OG_IMAGE],
     type: "website",
     title: "Διαδραστικός Χάρτης Εφημερίδων",
     description:

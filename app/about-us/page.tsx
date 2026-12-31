@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 import { Section } from "@/components/section";
 
@@ -151,6 +152,7 @@ export const metadata: Metadata = {
     canonical: "https://haunted.gr/about-us",
   },
   openGraph: {
+    images: [DEFAULT_OG_IMAGE],
     title: "Haunted.gr - Σχετικά με εμάς",
     description:
       "Ενημερωθείτε για την αποστολή και τα αρχεία της κοινότητας Haunted.gr.",

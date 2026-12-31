@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { translateCategoryLabel } from "@/lib/translations";
@@ -29,6 +30,7 @@ export function Footer({ locale }: FooterProps) {
   ];
 
   const resources = [
+    { href: "/aggelos-tanagras", label: locale === "en" ? "Angelos Tanagras" : "Άγγελος Τανάγρας" },
     { href: "/chartis-laografia", label: copy.folkloreMap },
     { href: "/chartis-efimerides", label: copy.articlesMap },
     { href: "/terms", label: copy.terms },
@@ -60,6 +62,14 @@ export function Footer({ locale }: FooterProps) {
 
           <div className="sm:col-span-2 lg:col-span-1">
             <p className="mono foot__head">{copy.brandLabel}</p>
+            <Image
+              src="/haunted-logo-mark.webp"
+              alt="Haunted Greece"
+              width={290}
+              height={251}
+              sizes="145px"
+              className="mb-5 h-auto w-[145px]"
+            />
             <p className="text-[var(--t-small)] leading-6 text-[var(--ink-2)]">
               {copy.brandDescription}
             </p>

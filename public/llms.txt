@@ -7,41 +7,42 @@ Greek archive of supernatural folklore, transcribed historical Greek newspaper a
 ## Λαογραφία (Greek folklore)
 
 - [Λαογραφία](https://haunted.gr/laografia): όλες οι κατηγορίες λαογραφίας
-- [Νεράιδες](https://haunted.gr/laografia/neraides)
-- [Στοιχειά](https://haunted.gr/laografia/stoixeia)
-- [Βρυκόλακες](https://haunted.gr/laografia/vrikolakes)
-- [Καλικάτζαροι](https://haunted.gr/laografia/kalikatzaroi)
-- [Δαίμονες](https://haunted.gr/laografia/daimones)
-- [Λάμιες](https://haunted.gr/laografia/lamies)
-- [Φαντάσματα](https://haunted.gr/laografia/fantasmata)
-- [Χαμοδράκια – Σμερδάκι](https://haunted.gr/laografia/xamodrakia)
-- [Δράκοντες](https://haunted.gr/laografia/drakontes)
-- [Αερικά](https://haunted.gr/laografia/aerika)
-- [Λίμνες – Ποτάμια](https://haunted.gr/laografia/limnes)
-- [Ζουδιάρηδες – Γητευτές](https://haunted.gr/laografia/zoudiaredes)
-- [Μοίρες](https://haunted.gr/laografia/moires)
-- [Τελώνια](https://haunted.gr/laografia/telonia)
-- [Γίγαντες](https://haunted.gr/laografia/gigantes)
-- [Ξωτικά](https://haunted.gr/laografia/ksotika)
-- [Δρακόσπιτα](https://haunted.gr/laografia/drakospita)
+- [Νεράιδες](https://haunted.gr/laografia/neraides): Ιστορίες για νεράιδες από όλη την Ελλάδα: 54 καταγραφές με πηγή και τόπο. Πού ζουν, τι κάνουν στους ανθρώπους, το μαντήλι της νεράιδας, τοπικές ονομασίες.
+- [Στοιχειά](https://haunted.gr/laografia/stoixeia): 55 παραδόσεις για στοιχειά στην Ελλάδα: στοιχειωμένα σπίτια, γεφύρια, πηγάδια και δέντρα, πόλεμοι στοιχειών και φύλακες θησαυρών, με πηγή και τόπο.
+- [Βρυκόλακες](https://haunted.gr/laografia/vrikolakes): Ιστορίες για βρυκόλακες από όλη την Ελλάδα: 66 καταγραφές με πηγή και τόπο. Πώς βρυκολακιάζει ένας νεκρός, πώς τον αποτρέπουν, τοπικές ονομασίες.
+- [Καλικάτζαροι](https://haunted.gr/laografia/kalikatzaroi): Καλικάντζαροι στην Ελλάδα: 36 καταγραφές με πηγή και τόπο. Πότε έρχονται, το δέντρο της γης, πώς τους έδιωχναν και πώς λέγονται σε κάθε περιοχή.
+- [Δαίμονες](https://haunted.gr/laografia/daimones): Δαίμονες της ελληνικής παράδοσης: 24 καταγραφές για τον Βραχνά, τη Μόρα, τις Ανεμικές, τα ζούζουλα και τους δαίμονες του ανεμοστρόβιλου, με πηγή.
+- [Λάμιες](https://haunted.gr/laografia/lamies): Λάμιες, λάμνες και στρίγκλες: 14 λαϊκές παραδόσεις από όλη την Ελλάδα, με πηγή και τόπο. Ποιες είναι, τι κάνουν και πού εμφανίζονται.
+- [Φαντάσματα](https://haunted.gr/laografia/fantasmata): Ιστορίες για φαντάσματα στην Ελλάδα: 11 λαογραφικές καταγραφές από την Αρκαδία, τη Μεσσηνία, τα Ιωάννινα και τον Έβρο, με πηγή και τόπο.
+- [Χαμοδράκια – Σμερδάκι](https://haunted.gr/laografia/xamodrakia): Τι είναι το χαμοδράκι και το σμερδάκι: δαίμονες των κοπαδιών, φλόγες της νύχτας και ψυχές αβάφτιστων παιδιών. 10 καταγραφές με πηγή και τόπο.
+- [Δράκοντες](https://haunted.gr/laografia/drakontes): Δράκοι στην Ελλάδα: 7 θρύλοι από Κεφαλονιά, Βοιωτία, Σύρο, Ρόδο και Ήπειρο, με πηγή και τόπο. Δράκοντες, δρακοκτόνοι και δρακοσπηλιές.
+- [Αερικά](https://haunted.gr/laografia/aerika): Τι είναι τα αερικά στην ελληνική λαογραφία: 6 καταγραφές από Εύβοια, Σέρρες, Γιαννιτσά, Χαλκιδική και Έβρο, με πηγή και τόπο.
+- [Λίμνες – Ποτάμια](https://haunted.gr/laografia/limnes): Το θηρίο της Τριχωνίδας, ο Ήταυρος της Κωπαΐδας, ο Αχελώος και η λίμνη Φενεού: 6 παραδόσεις για τέρατα σε ελληνικές λίμνες και ποτάμια, με πηγή.
+- [Ζουδιάρηδες – Γητευτές](https://haunted.gr/laografia/zoudiaredes): Οι άνθρωποι που πολεμούσαν στοιχειά και βρυκόλακες στην ελληνική παράδοση: ζουδιάρηδες της Ηλείας, Σαββατιανοί της Μακεδονίας, γητευτές της Σάμου.
+- [Μοίρες](https://haunted.gr/laografia/moires): Οι τρεις Μοίρες στη λαϊκή πίστη: πότε «μοιραίνουν» το νεογέννητο, πώς τις καλόπιαναν. Καταγραφές από Εύβοια, Αράχωβα, Αίγινα, Άμφισσα και Έβρο, με πηγή.
+- [Τελώνια](https://haunted.gr/laografia/telonia): Τι είναι τα τελώνια: δαιμονικά φώτα στα καράβια, αβάφτιστα παιδιά και πνεύματα της νύχτας. 5 καταγραφές από Σάμο, Τήνο, Αθήνα και Κρήτη, με πηγή.
+- [Γίγαντες](https://haunted.gr/laografia/gigantes): Παραδόσεις για γίγαντες στην Ελλάδα: οι Σαραντάπηχοι της Κρήτης και της Ρόδου και το Γιγαντοφώλι της Ζακύνθου, με πηγή και τόπο.
+- [Ξωτικά](https://haunted.gr/laografia/ksotika): Ξωτικά στην ελληνική λαογραφία: καταγραφές από την Εύβοια, τη Ζάκυνθο και το Λιδωρίκι, με πηγή και τόπο. Τι φοβούνταν οι παλιοί και πώς προστατεύονταν.
+- [Δρακόσπιτα](https://haunted.gr/laografia/drakospita): Τα δρακόσπιτα της Εύβοιας στη λαϊκή παράδοση: αφηγήσεις κατοίκων για το δρακόσπιτο της Όχης, το αχνάρι του δράκου και τα δύο αδέλφια με την υπεράνθρωπη δύναμη.
 - [Χάρτης λαογραφίας](https://haunted.gr/chartis-laografia): οι ιστορίες πάνω στον χάρτη της Ελλάδας
 
 ## Εφημερίδες (historical newspaper articles)
 
 - [Εφημερίδες](https://haunted.gr/efimerides): μεταγραφές άρθρων από ελληνικές εφημερίδες
-- [Παράξενα Φαινόμενα](https://haunted.gr/efimerides/fainomena)
-- [Μαγεία – Τελετές](https://haunted.gr/efimerides/mageia)
-- [Εγκληματικές Υποθέσεις](https://haunted.gr/efimerides/egklimata)
-- [Πνευματισμός](https://haunted.gr/efimerides/pnevmatismos)
+- [Παράξενα Φαινόμενα](https://haunted.gr/efimerides/fainomena): Στοιχειωμένα σπίτια, λιθοβολισμοί, φαντάσματα και τηλεκίνηση στην Ελλάδα: 49 δημοσιεύματα από το 1870 ως το 1967, με πηγή και ημερομηνία.
+- [Μαγεία – Τελετές](https://haunted.gr/efimerides/mageia): Μάγισσες, μάγοι, χαρτορίχτρες και τελετές μαύρης μαγείας στην Ελλάδα: 37 δημοσιεύματα από το 1893 ως σήμερα, με πηγή και ημερομηνία.
+- [Εγκληματικές Υποθέσεις](https://haunted.gr/efimerides/egklimata): Εγκληματικές υποθέσεις που ο ελληνικός Τύπος συνέδεσε με μάγια, αποκρυφισμό ή σατανισμό: 18 δημοσιεύματα από το 1924 ως σήμερα, με πηγή.
+- [Πνευματισμός](https://haunted.gr/efimerides/pnevmatismos): Ο πνευματισμός και η επικοινωνία με τους νεκρούς στον ελληνικό Τύπο από το 1884 ως το 1969: 6 δημοσιεύματα με πηγή και ημερομηνία.
 - [Χάρτης εφημερίδων](https://haunted.gr/chartis-efimerides): τα δημοσιεύματα πάνω στον χάρτη
 
 ## Εταιρεία Ψυχικών Ερευνών (Greek Society for Psychical Research)
 
 - [Εταιρεία Ψυχικών Ερευνών](https://haunted.gr/etaireia-psychikon-ereynon)
-- [Άρθρα & Διαλέξεις](https://haunted.gr/etaireia-psychikon-ereynon/arthra-dialexeis)
-- [Τηλεκινητικά Φαινόμενα](https://haunted.gr/etaireia-psychikon-ereynon/erevnes-fainomena)
-- [Τα Μέντιουμ της Ε.Ψ.Ε.](https://haunted.gr/etaireia-psychikon-ereynon/medium-etaireias)
-- [Πειράματα](https://haunted.gr/etaireia-psychikon-ereynon/peiramata)
+- [Άγγελος Τανάγρας](https://haunted.gr/aggelos-tanagras): γενικός αρχίατρος του ναυτικού και πρόεδρος της Εταιρείας, με όλα τα σχετικά τεκμήρια
+- [Άρθρα & Διαλέξεις](https://haunted.gr/etaireia-psychikon-ereynon/arthra-dialexeis): Τηλεπάθεια, διόραση, ψυχομετρία, υποβολή: 51 άρθρα, διαλέξεις και συνεντεύξεις του Άγγελου Τανάγρα και της Ε.Ψ.Ε. από τον ελληνικό Τύπο, με πηγή.
+- [Τηλεκινητικά Φαινόμενα](https://haunted.gr/etaireia-psychikon-ereynon/erevnes-fainomena): Τηλεκινητικά φαινόμενα, τηλεπάθεια και στοιχειωμένα σπίτια στην Ελλάδα: 31 υποθέσεις που ερεύνησε η Εταιρεία Ψυχικών Ερευνών, με πηγή και ημερομηνία.
+- [Τα Μέντιουμ της Ε.Ψ.Ε.](https://haunted.gr/etaireia-psychikon-ereynon/medium-etaireias): Τα μέντιουμ της Ε.Ψ.Ε. (1925–1964): Κωνσταντία Νικολαΐδου, Κλειώ Γεωργίου, Ελένη Κικίδου, Ελένη Ζακυνθινού. 30 δημοσιεύματα με πηγή και ημερομηνία.
+- [Πειράματα](https://haunted.gr/etaireia-psychikon-ereynon/peiramata): Πειράματα τηλεπάθειας ανάμεσα στην Αθήνα και το Λονδίνο, τη Βιέννη και την Τυβίγγη, ψυχομετρία και υποβολή: 11 δημοσιεύματα για την Ε.Ψ.Ε., με πηγή.
 
 ## Optional
 

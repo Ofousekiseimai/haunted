@@ -1134,6 +1134,28 @@
 
   /* Sources, location and structured data share the reading column; the
      card grids that follow are deliberately wider. */
+  .article__kicker a:hover { color: var(--ink); text-decoration: underline; }
+
+  /* ── Collection guide ───────────────────────────────────────────────────
+     The introduction to a collection, set like the reading page. */
+  .guide {
+    max-width: var(--measure-read);
+    font-family: var(--font-display);
+    font-size: var(--t-read);
+    font-weight: 500;
+    line-height: 1.72;
+    color: var(--ink-2);
+  }
+  .guide__p { margin-top: var(--s-5); }
+  .guide__link {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .guide__link:hover { text-decoration-thickness: 2px; }
+  .guide__list { margin-top: var(--s-5); display: grid; gap: var(--s-3); }
+
   .article__col {
     max-width: var(--measure-read);
     margin-inline: auto;
