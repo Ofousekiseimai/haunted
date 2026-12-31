@@ -1,6 +1,6 @@
 {
  "efimerides/egklimata/123": {
-  "modified": "2025-06-03"
+  "modified": "2026-12-31"
  },
  "efimerides/egklimata/124": {
   "modified": "2025-06-03"
@@ -9,10 +9,10 @@
   "modified": "2025-06-03"
  },
  "efimerides/egklimata/126": {
-  "modified": "2025-06-03"
+  "modified": "2026-12-31"
  },
  "efimerides/egklimata/127": {
-  "modified": "2025-06-03"
+  "modified": "2026-12-31"
  },
  "efimerides/egklimata/128": {
   "modified": "2025-06-03"
@@ -37,7 +37,7 @@
   "modified": "2026-01-06"
  },
  "efimerides/egklimata/256": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "efimerides/egklimata/388": {
   "published": "2025-07-08",
@@ -45,11 +45,11 @@
  },
  "efimerides/egklimata/453": {
   "published": "2025-11-24",
-  "modified": "2025-11-24"
+  "modified": "2026-12-31"
  },
  "efimerides/egklimata/477": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "efimerides/egklimata/505": {
   "published": "2026-04-02",
@@ -86,17 +86,17 @@
  },
  "efimerides/fainomena/141": {
   "published": "2025-06-23",
-  "modified": "2025-06-23"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/142": {
   "published": "2025-06-23",
-  "modified": "2025-06-23"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/143": {
   "modified": "2025-05-12"
  },
  "efimerides/fainomena/145": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/396": {
   "published": "2025-09-12",
@@ -112,7 +112,7 @@
  },
  "efimerides/fainomena/430": {
   "published": "2025-09-17",
-  "modified": "2025-09-17"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/433": {
   "published": "2025-09-17",
@@ -124,11 +124,11 @@
  },
  "efimerides/fainomena/435": {
   "published": "2025-09-17",
-  "modified": "2025-09-17"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/438": {
   "published": "2025-10-04",
-  "modified": "2025-10-04"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/440": {
   "published": "2025-10-04",
@@ -140,7 +140,7 @@
  },
  "efimerides/fainomena/449": {
   "published": "2025-10-11",
-  "modified": "2025-10-11"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/450": {
   "published": "2025-10-26",
@@ -152,23 +152,23 @@
  },
  "efimerides/fainomena/454": {
   "published": "2025-11-24",
-  "modified": "2025-11-24"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/455": {
   "published": "2025-11-24",
-  "modified": "2025-11-24"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/457": {
   "published": "2025-12-15",
-  "modified": "2025-12-15"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/458": {
   "published": "2025-12-15",
-  "modified": "2025-12-15"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/463": {
   "published": "2025-12-15",
-  "modified": "2025-12-15"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/464": {
   "published": "2025-12-30",
@@ -180,15 +180,15 @@
  },
  "efimerides/fainomena/466": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/468": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/470": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/474": {
   "published": "2025-12-30",
@@ -204,7 +204,7 @@
  },
  "efimerides/fainomena/485": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/486": {
   "published": "2026-01-06",
@@ -220,7 +220,7 @@
  },
  "efimerides/fainomena/490": {
   "published": "2026-03-29",
-  "modified": "2026-03-29"
+  "modified": "2026-12-31"
  },
  "efimerides/fainomena/491": {
   "published": "2026-03-29",
@@ -280,11 +280,11 @@
  },
  "efimerides/mageia/471": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/484": {
   "published": "2025-12-30",
-  "modified": "2026-04-02"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/489": {
   "published": "2026-01-14",
@@ -308,7 +308,7 @@
  },
  "efimerides/mageia/504": {
   "published": "2026-04-02",
-  "modified": "2026-04-02"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/506": {
   "published": "2026-04-02",
@@ -320,11 +320,11 @@
  },
  "efimerides/mageia/508": {
   "published": "2026-04-02",
-  "modified": "2026-04-05"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/510": {
   "published": "2026-04-05",
-  "modified": "2026-04-05"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/704": {
   "published": "2026-05-03",
@@ -348,15 +348,15 @@
  },
  "efimerides/mageia/742": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/743": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/745": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/746": {
   "published": "2026-12-16",
@@ -368,19 +368,19 @@
  },
  "efimerides/mageia/749": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/750": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/751": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/752": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "efimerides/mageia/755": {
   "published": "2026-12-16",
@@ -388,31 +388,2255 @@
  },
  "efimerides/mageia/757": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "efimerides/pnevmatismos/472": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "efimerides/pnevmatismos/473": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "efimerides/pnevmatismos/759": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "efimerides/pnevmatismos/760": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "efimerides/pnevmatismos/769": {
   "published": "2026-12-29",
-  "modified": "2026-12-29"
+  "modified": "2026-12-31"
  },
  "efimerides/pnevmatismos/770": {
   "published": "2026-12-29",
   "modified": "2026-12-29"
+ },
+ "en/efimerides/egklimata/123": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/124": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/125": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/126": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/egklimata/127": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/egklimata/128": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/129": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/130": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/131": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/159": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/160": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/161": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/256": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/egklimata/388": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/453": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/egklimata/477": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/egklimata/505": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/egklimata/511": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/132": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/133": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/134": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/135": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/136": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/137": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/138": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/140": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/141": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/142": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/143": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/145": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/396": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/398": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/399": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/430": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/433": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/434": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/435": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/438": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/440": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/447": {
+  "published": "2026-04-28",
+  "modified": "2026-09-02"
+ },
+ "en/efimerides/fainomena/449": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/450": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/452": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/454": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/455": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/457": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/458": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/463": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/464": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/465": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/466": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/468": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/470": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/474": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/478": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/481": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/485": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/486": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/487": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/488": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/490": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/fainomena/491": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/496": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/498": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/fainomena/705": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/efimerides/fainomena/708": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/efimerides/fainomena/768": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/146": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/147": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/148": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/149": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/150": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/162": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/163": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/164": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/165": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/166": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/471": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/484": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/489": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/499": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/501": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/efimerides/mageia/502": {
+  "published": "2026-04-28",
+  "modified": "2026-09-02"
+ },
+ "en/efimerides/mageia/503": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/504": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/506": {
+  "published": "2026-04-28",
+  "modified": "2026-09-02"
+ },
+ "en/efimerides/mageia/507": {
+  "published": "2026-04-28",
+  "modified": "2026-09-02"
+ },
+ "en/efimerides/mageia/508": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/510": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/704": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/efimerides/mageia/706": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/efimerides/mageia/707": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/efimerides/mageia/713": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/efimerides/mageia/714": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/742": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/743": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/745": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/746": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/748": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/749": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/750": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/751": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/752": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/755": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/mageia/757": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/pnevmatismos/472": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/pnevmatismos/473": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/pnevmatismos/759": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/pnevmatismos/760": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/pnevmatismos/769": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/efimerides/pnevmatismos/770": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/151": {
+  "published": "2026-04-25",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/152": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/154": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/156": {
+  "published": "2026-04-25",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/258": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/397": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/403": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/406": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/407": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/408": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/410": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/411": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/414": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/415": {
+  "published": "2026-04-25",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/416": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/417": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/418": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/420": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/421": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/423": {
+  "published": "2026-04-25",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/424": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/425": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/426": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/427": {
+  "published": "2026-04-25",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/431": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/445": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/446": {
+  "published": "2026-04-25",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/451": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/456": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/459": {
+  "published": "2026-04-25",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/461": {
+  "published": "2026-04-28",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/462": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/475": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/480": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/494": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/497": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/500": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/509": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/718": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/744": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/747": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/753": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/754": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/756": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/758": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/762": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/763": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/764": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/765": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/767": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/arthra-dialexeis/771": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/139": {
+  "published": "2026-01-06",
+  "modified": "2026-01-06"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/157": {
+  "published": "2026-01-06",
+  "modified": "2026-01-06"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/257": {
+  "published": "2026-01-06",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/389": {
+  "published": "2026-01-06",
+  "modified": "2026-01-06"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/390": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/391": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/392": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/393": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/394": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/395": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/404": {
+  "published": "2026-01-06",
+  "modified": "2026-01-06"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/405": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/409": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/412": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/413": {
+  "published": "2026-01-06",
+  "modified": "2026-01-06"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/419": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/422": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/429": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/437": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/439": {
+  "published": "2026-01-06",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/443": {
+  "published": "2026-01-06",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/444": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/448": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/479": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/481": {
+  "published": "2026-01-06",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/483": {
+  "published": "2026-01-06",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/689": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/717": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/721": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/738": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/erevnes-fainomena/741": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/155": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/259": {
+  "published": "2026-01-06",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/260": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/261": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/262": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/264": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/428": {
+  "published": "2026-01-06",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/432": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/436": {
+  "published": "2026-01-06",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/441": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/442": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/467": {
+  "published": "2026-01-06",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/493": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/495": {
+  "published": "2026-04-25",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/715": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/720": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/722": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/723": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/724": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/725": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/728": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/731": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/732": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/733": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/734": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/736": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/737": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/739": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/761": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/medium-etaireias/766": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/158": {
+  "published": "2025-12-30",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/460": {
+  "published": "2025-12-30",
+  "modified": "2026-04-25"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/476": {
+  "published": "2026-04-25",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/716": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/719": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/726": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/727": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/729": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/730": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/735": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/etaireia-psychikon-ereynon/peiramata/740": {
+  "published": "2026-12-31",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/aerika/1": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/aerika/310": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/aerika/311": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/aerika/312": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/aerika/313": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/aerika/384": {
+  "published": "2026-01-06",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/daimones/172": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/173": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/189": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/193": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/2": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/222": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/266": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/268": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/3": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/305": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/309": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/328": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/329": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/330": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/344": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/345": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/365": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/372": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/375": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/377": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/381": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/387": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/daimones/699": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/daimones/711": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/drakontes/177": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/drakontes/178": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/drakontes/316": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/drakontes/317": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/drakontes/4": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/drakontes/5": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/drakontes/6": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/drakospita/7": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/drakospita/8": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/fantasmata/292": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/fantasmata/293": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/fantasmata/334": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/fantasmata/341": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/fantasmata/349": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/fantasmata/358": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/fantasmata/362": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/fantasmata/363": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/fantasmata/380": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/fantasmata/382": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/fantasmata/385": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/gigantes/12": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/gigantes/13": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/gigantes/315": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/kalikatzaroi/200": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/201": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/202": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/204": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/205": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/291": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/304": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/322": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/332": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/kalikatzaroi/333": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/347": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/kalikatzaroi/348": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/357": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/kalikatzaroi/366": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/kalikatzaroi/367": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/kalikatzaroi/368": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/374": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/kalikatzaroi/378": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/kalikatzaroi/383": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/51": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/52": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/53": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/54": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/55": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/56": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/57": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/58": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/59": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/60": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/61": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/62": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/63": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/64": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/696": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/697": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/kalikatzaroi/700": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/ksotika/206": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/ksotika/269": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/ksotika/65": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/lamies/228": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/229": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/230": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/231": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/232": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/233": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/234": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/235": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/236": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/237": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/238": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/321": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/337": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/lamies/66": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/limnes/67": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/limnes/68": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/limnes/69": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/limnes/70": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/limnes/71": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/limnes/72": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/moires/239": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/moires/240": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/moires/241": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/moires/373": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/moires/73": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/neraides/168": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/169": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/170": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/171": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/208": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/209": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/210": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/211": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/212": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/213": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/214": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/215": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/216": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/217": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/218": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/219": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/220": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/221": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/223": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/224": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/225": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/226": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/227": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/270": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/272": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/298": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/299": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/300": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/318": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/319": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/320": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/326": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/327": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/331": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/335": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/336": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/342": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/353": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/354": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/356": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/376": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/379": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/701": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/709": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/712": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/74": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/75": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/76": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/77": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/78": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/79": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/80": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/81": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/neraides/82": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/100": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/101": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/102": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/167": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/stoixeia/176": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/179": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/180": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/181": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/182": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/183": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/stoixeia/184": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/185": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/186": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/188": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/190": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/191": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/192": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/stoixeia/207": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/265": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/267": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/271": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/273": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/274": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/275": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/276": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/277": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/278": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/279": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/283": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/288": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/289": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/290": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/stoixeia/323": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/324": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/325": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/351": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/359": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/371": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/650": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/703": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/83": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/84": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/stoixeia/85": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/stoixeia/86": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/87": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/88": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/89": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/90": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/91": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/92": {
+  "published": "2026-05-03",
+  "modified": "2026-12-31"
+ },
+ "en/laografia/stoixeia/93": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/94": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/95": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/98": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/stoixeia/99": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/telonia/103": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/telonia/104": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/telonia/174": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/telonia/175": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/telonia/197": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/vrikolakes/105": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/106": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/107": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/108": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/109": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/110": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/111": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/112": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/113": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/115": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/116": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/117": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/vrikolakes/203": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/vrikolakes/242": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/243": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/244": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/245": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/246": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/247": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/248": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/249": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/250": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/vrikolakes/251": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/vrikolakes/252": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/253": {
+  "published": "2026-05-03",
+  "modified": "2026-09-02"
+ },
+ "en/laografia/vrikolakes/254": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/255": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/280": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/281": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/282": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/285": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/286": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/287": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/294": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/295": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/296": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/297": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/301": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/302": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/303": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/306": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/314": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/338": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/339": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/340": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/346": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/350": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/352": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/355": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/360": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/361": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/364": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/369": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/370": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/386": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/486": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/492": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/690": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/691": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/692": {
+  "published": "2026-05-03",
+  "modified": "2026-05-14"
+ },
+ "en/laografia/vrikolakes/693": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/694": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/695": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/698": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/702": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/vrikolakes/710": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/xamodrakia/118": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/xamodrakia/119": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/xamodrakia/120": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/xamodrakia/121": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/xamodrakia/122": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/xamodrakia/194": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/xamodrakia/196": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/xamodrakia/198": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/xamodrakia/199": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/xamodrakia/284": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/laografia/zoudiaredes/114": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/zoudiaredes/187": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/zoudiaredes/307": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/zoudiaredes/308": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/zoudiaredes/96": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/laografia/zoudiaredes/97": {
+  "published": "2026-04-28",
+  "modified": "2026-04-28"
+ },
+ "en/vivlia/erevna/B201": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/vivlia/erevna/B202": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/vivlia/erevna/B203": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/vivlia/laografika-mythistorimata/B101": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/vivlia/laografika-mythistorimata/B102": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/vivlia/laografika-mythistorimata/B103": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/vivlia/skoteini-fantasia/B301": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/vivlia/skoteini-fantasia/B302": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
+ },
+ "en/vivlia/skoteini-fantasia/B303": {
+  "published": "2026-05-03",
+  "modified": "2026-05-03"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/151": {
   "modified": "2025-05-12"
@@ -422,11 +2646,11 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/154": {
   "published": "2025-09-17",
-  "modified": "2025-09-17"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/156": {
   "published": "2025-09-17",
-  "modified": "2025-09-17"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/258": {
   "published": "2025-05-29",
@@ -434,7 +2658,7 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/397": {
   "published": "2025-09-12",
-  "modified": "2025-09-12"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/403": {
   "published": "2025-09-12",
@@ -442,11 +2666,11 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/406": {
   "published": "2025-09-12",
-  "modified": "2025-09-12"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/407": {
   "published": "2025-09-12",
-  "modified": "2025-09-12"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/408": {
   "published": "2025-09-12",
@@ -466,7 +2690,7 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/415": {
   "published": "2025-09-13",
-  "modified": "2025-09-13"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/416": {
   "published": "2025-09-13",
@@ -490,7 +2714,7 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/423": {
   "published": "2025-09-13",
-  "modified": "2025-09-13"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/424": {
   "published": "2025-09-13",
@@ -506,7 +2730,7 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/427": {
   "published": "2025-09-13",
-  "modified": "2025-09-13"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/431": {
   "published": "2025-09-17",
@@ -518,7 +2742,7 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/446": {
   "published": "2025-10-11",
-  "modified": "2025-10-11"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/451": {
   "published": "2025-10-26",
@@ -530,11 +2754,11 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/459": {
   "published": "2025-12-15",
-  "modified": "2025-12-15"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/461": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/462": {
   "published": "2025-12-15",
@@ -570,11 +2794,11 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/744": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/747": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/753": {
   "published": "2026-12-16",
@@ -582,7 +2806,7 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/754": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/756": {
   "published": "2026-12-16",
@@ -590,27 +2814,27 @@
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/758": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/762": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/763": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/764": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/765": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/767": {
   "published": "2026-12-29",
-  "modified": "2026-12-29"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/arthra-dialexeis/771": {
   "published": "2026-12-29",
@@ -618,15 +2842,15 @@
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/139": {
   "published": "2025-09-17",
-  "modified": "2026-04-25"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/157": {
   "published": "2025-09-17",
-  "modified": "2025-09-17"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/257": {
   "published": "2025-05-29",
-  "modified": "2025-10-26"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/389": {
   "published": "2025-07-08",
@@ -662,7 +2886,7 @@
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/405": {
   "published": "2025-09-12",
-  "modified": "2025-09-12"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/409": {
   "published": "2025-09-12",
@@ -686,7 +2910,7 @@
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/429": {
   "published": "2025-09-17",
-  "modified": "2025-09-17"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/437": {
   "published": "2025-10-04",
@@ -694,11 +2918,11 @@
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/439": {
   "published": "2025-10-04",
-  "modified": "2025-12-15"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/443": {
   "published": "2025-10-11",
-  "modified": "2025-10-11"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/444": {
   "published": "2025-10-11",
@@ -714,11 +2938,11 @@
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/481": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/483": {
   "published": "2025-12-30",
-  "modified": "2025-12-30"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/689": {
   "published": "2025-10-28",
@@ -738,7 +2962,7 @@
  },
  "etaireia-psychikon-ereynon/erevnes-fainomena/741": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/155": {
   "published": "2025-09-17",
@@ -746,7 +2970,7 @@
  },
  "etaireia-psychikon-ereynon/medium-etaireias/259": {
   "published": "2025-06-03",
-  "modified": "2025-06-03"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/260": {
   "published": "2025-06-03",
@@ -766,7 +2990,7 @@
  },
  "etaireia-psychikon-ereynon/medium-etaireias/428": {
   "published": "2025-09-13",
-  "modified": "2025-09-13"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/432": {
   "published": "2025-09-17",
@@ -774,7 +2998,7 @@
  },
  "etaireia-psychikon-ereynon/medium-etaireias/436": {
   "published": "2025-09-17",
-  "modified": "2025-09-17"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/441": {
   "published": "2025-10-04",
@@ -798,7 +3022,7 @@
  },
  "etaireia-psychikon-ereynon/medium-etaireias/715": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/720": {
   "published": "2026-12-16",
@@ -814,15 +3038,15 @@
  },
  "etaireia-psychikon-ereynon/medium-etaireias/724": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/725": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/728": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/731": {
   "published": "2026-12-16",
@@ -830,7 +3054,7 @@
  },
  "etaireia-psychikon-ereynon/medium-etaireias/732": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/733": {
   "published": "2026-12-16",
@@ -842,7 +3066,7 @@
  },
  "etaireia-psychikon-ereynon/medium-etaireias/736": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/737": {
   "published": "2026-12-16",
@@ -850,15 +3074,15 @@
  },
  "etaireia-psychikon-ereynon/medium-etaireias/739": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/761": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/medium-etaireias/766": {
   "published": "2026-12-29",
-  "modified": "2026-12-29"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/peiramata/158": {
   "published": "2025-09-17",
@@ -882,19 +3106,19 @@
  },
  "etaireia-psychikon-ereynon/peiramata/726": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/peiramata/727": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/peiramata/729": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/peiramata/730": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "etaireia-psychikon-ereynon/peiramata/735": {
   "published": "2026-12-16",
@@ -902,7 +3126,7 @@
  },
  "etaireia-psychikon-ereynon/peiramata/740": {
   "published": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "laografia/aerika/1": {
   "modified": "2025-05-12"
@@ -943,7 +3167,7 @@
   "modified": "2025-05-12"
  },
  "laografia/daimones/222": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/daimones/266": {
   "published": "2025-06-03",
@@ -1037,7 +3261,7 @@
   "modified": "2025-05-12"
  },
  "laografia/drakontes/6": {
-  "modified": "2025-06-03"
+  "modified": "2026-12-31"
  },
  "laografia/drakospita/7": {
   "modified": "2025-05-12"
@@ -1063,11 +3287,11 @@
  },
  "laografia/fantasmata/349": {
   "published": "2025-06-23",
-  "modified": "2025-06-23"
+  "modified": "2026-12-31"
  },
  "laografia/fantasmata/358": {
   "published": "2025-07-08",
-  "modified": "2025-07-08"
+  "modified": "2026-12-31"
  },
  "laografia/fantasmata/362": {
   "published": "2025-07-08",
@@ -1093,7 +3317,7 @@
   "modified": "2026-04-20"
  },
  "laografia/gigantes/13": {
-  "modified": "2025-11-24"
+  "modified": "2026-12-31"
  },
  "laografia/gigantes/315": {
   "published": "2025-06-23",
@@ -1128,7 +3352,7 @@
  },
  "laografia/kalikatzaroi/332": {
   "published": "2025-06-23",
-  "modified": "2025-06-23"
+  "modified": "2026-12-31"
  },
  "laografia/kalikatzaroi/333": {
   "published": "2025-06-23",
@@ -1168,22 +3392,22 @@
  },
  "laografia/kalikatzaroi/383": {
   "published": "2025-07-08",
-  "modified": "2025-07-08"
+  "modified": "2026-12-31"
  },
  "laografia/kalikatzaroi/51": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/kalikatzaroi/52": {
-  "modified": "2025-05-28"
+  "modified": "2026-12-31"
  },
  "laografia/kalikatzaroi/53": {
   "modified": "2025-05-28"
  },
  "laografia/kalikatzaroi/54": {
-  "modified": "2025-05-28"
+  "modified": "2026-12-31"
  },
  "laografia/kalikatzaroi/55": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/kalikatzaroi/56": {
   "modified": "2026-12-31"
@@ -1198,7 +3422,7 @@
   "modified": "2025-05-12"
  },
  "laografia/kalikatzaroi/60": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/kalikatzaroi/61": {
   "modified": "2025-05-12"
@@ -1210,7 +3434,7 @@
   "modified": "2025-05-12"
  },
  "laografia/kalikatzaroi/64": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/kalikatzaroi/696": {
   "published": "2026-05-03",
@@ -1225,17 +3449,17 @@
   "modified": "2026-05-03"
  },
  "laografia/ksotika/206": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/ksotika/269": {
   "published": "2025-06-03",
-  "modified": "2025-06-03"
+  "modified": "2026-12-31"
  },
  "laografia/ksotika/65": {
-  "modified": "2026-04-20"
+  "modified": "2026-12-31"
  },
  "laografia/lamies/228": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/lamies/229": {
   "modified": "2025-05-12"
@@ -1244,7 +3468,7 @@
   "modified": "2025-05-12"
  },
  "laografia/lamies/231": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/lamies/232": {
   "modified": "2025-05-12"
@@ -1310,7 +3534,7 @@
   "modified": "2025-07-08"
  },
  "laografia/moires/73": {
-  "modified": "2026-04-20"
+  "modified": "2026-12-31"
  },
  "laografia/neraides/168": {
   "modified": "2025-05-12"
@@ -1319,7 +3543,7 @@
   "modified": "2025-05-12"
  },
  "laografia/neraides/170": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/neraides/171": {
   "modified": "2025-05-12"
@@ -1415,7 +3639,7 @@
  },
  "laografia/neraides/326": {
   "published": "2025-06-23",
-  "modified": "2025-09-12"
+  "modified": "2026-12-31"
  },
  "laografia/neraides/327": {
   "published": "2025-06-23",
@@ -1473,16 +3697,16 @@
   "modified": "2025-05-12"
  },
  "laografia/neraides/75": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/neraides/76": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/neraides/77": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/neraides/78": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/neraides/79": {
   "modified": "2025-05-12"
@@ -1500,7 +3724,7 @@
   "modified": "2025-05-12"
  },
  "laografia/stoixeia/101": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/stoixeia/102": {
   "modified": "2025-05-12"
@@ -1518,7 +3742,7 @@
   "modified": "2025-05-12"
  },
  "laografia/stoixeia/181": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/stoixeia/182": {
   "modified": "2025-05-12"
@@ -1556,7 +3780,7 @@
  },
  "laografia/stoixeia/267": {
   "published": "2025-06-03",
-  "modified": "2025-06-03"
+  "modified": "2026-12-31"
  },
  "laografia/stoixeia/271": {
   "published": "2025-06-03",
@@ -1580,7 +3804,7 @@
  },
  "laografia/stoixeia/277": {
   "published": "2025-06-09",
-  "modified": "2025-06-09"
+  "modified": "2026-12-31"
  },
  "laografia/stoixeia/278": {
   "published": "2025-06-09",
@@ -1624,7 +3848,7 @@
  },
  "laografia/stoixeia/359": {
   "published": "2025-07-08",
-  "modified": "2025-07-08"
+  "modified": "2026-12-31"
  },
  "laografia/stoixeia/371": {
   "published": "2025-07-08",
@@ -1642,7 +3866,7 @@
   "modified": "2025-05-12"
  },
  "laografia/stoixeia/84": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/stoixeia/85": {
   "modified": "2025-05-12"
@@ -1666,7 +3890,7 @@
   "modified": "2025-05-12"
  },
  "laografia/stoixeia/92": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/stoixeia/93": {
   "modified": "2025-05-12"
@@ -1699,10 +3923,10 @@
   "modified": "2025-05-12"
  },
  "laografia/vrikolakes/105": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/vrikolakes/106": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/vrikolakes/107": {
   "modified": "2025-05-12"
@@ -1720,7 +3944,7 @@
   "modified": "2025-05-12"
  },
  "laografia/vrikolakes/112": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/vrikolakes/113": {
   "modified": "2025-05-12"
@@ -1747,7 +3971,7 @@
   "modified": "2025-05-12"
  },
  "laografia/vrikolakes/245": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/vrikolakes/246": {
   "modified": "2025-05-12"
@@ -1774,7 +3998,7 @@
   "modified": "2025-05-12"
  },
  "laografia/vrikolakes/254": {
-  "modified": "2025-05-12"
+  "modified": "2026-12-31"
  },
  "laografia/vrikolakes/255": {
   "modified": "2025-05-12"
@@ -1865,7 +4089,7 @@
  },
  "laografia/vrikolakes/355": {
   "published": "2025-07-08",
-  "modified": "2025-07-08"
+  "modified": "2026-12-31"
  },
  "laografia/vrikolakes/360": {
   "published": "2025-07-08",
@@ -1881,7 +4105,7 @@
  },
  "laografia/vrikolakes/369": {
   "published": "2025-07-08",
-  "modified": "2025-07-08"
+  "modified": "2026-12-31"
  },
  "laografia/vrikolakes/370": {
   "published": "2025-07-08",
@@ -1893,7 +4117,7 @@
  },
  "laografia/vrikolakes/486": {
   "published": "2026-03-29",
-  "modified": "2026-03-29"
+  "modified": "2026-12-31"
  },
  "laografia/vrikolakes/492": {
   "published": "2026-03-29",
@@ -1978,7 +4202,7 @@
  },
  "laografia/zoudiaredes/308": {
   "published": "2025-06-23",
-  "modified": "2025-06-23"
+  "modified": "2026-12-31"
  },
  "laografia/zoudiaredes/96": {
   "modified": "2025-05-12"
